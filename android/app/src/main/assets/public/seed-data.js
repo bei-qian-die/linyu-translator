@@ -1300,7 +1300,7 @@ window.__SEED_DATA = {
     {
       "zh": "自己",
       "linyu": "本可",
-      "alias": "本可、本人家、本可儿、自家、己个儿、本可自己、自个儿可、本可本可",
+      "alias": "本可、本人家、本可儿、自家、己个儿、本可自己、自个儿可、本可本可、寄、寄",
       "slot": "第一人称自称",
       "sense": "反身代词在淋语里同样用\"本可\"系列承接，读起来像在强调\"就是本可本人\"。",
       "source": "https://zh.moegirl.org.cn/%E6%B7%8B%E8%AF%AD",
@@ -1399,7 +1399,8 @@ window.__SEED_DATA = {
       "linyu": "女银",
       "verify": "台湾腔谐音 / 淋化替换体系，见萌娘百科「淋语」用语表 https://zh.moegirl.org.cn/%E6%B7%8B%E8%AF%AD",
       "slot": "称呼类/基础谐音替换",
-      "pop": "低"
+      "pop": "低",
+      "alias": "女娃、女娃子"
     },
     {
       "zh": "男人",
@@ -6224,7 +6225,7 @@ window.__SEED_DATA = {
     {
       "zh": "样子",
       "linyu": "样柱",
-      "alias": "样柱、酱紫、这样柱",
+      "alias": "样柱、酱紫、这样柱、亚子、亚子、亚紫",
       "slot": "构词法",
       "sense": "\"子\"的台湾腔读作\"柱\"，\"样子\"写成\"样柱\"；\"这样\"则写成\"酱紫\"。",
       "source": "https://zh.moegirl.org.cn/%E6%B7%8B%E8%AF%AD",
@@ -26846,7 +26847,7 @@ window.__SEED_DATA = {
     {
       "zh": "弱点",
       "linyu": "弱点",
-      "alias": "怕的东西",
+      "alias": "怕的东西、弱迭、弱迭",
       "slot": "淋可梦 / 淋可梦属性质阶",
       "sense": "被克制的那一项属性。",
       "source": "https://search.bilibili.com/all?keyword=%E5%BC%B1%E7%82%B9",
@@ -34826,7 +34827,7 @@ window.__SEED_DATA = {
     {
       "zh": "自行车",
       "linyu": "自行车",
-      "alias": "单车",
+      "alias": "单车、竞车、骑竞车、竟车",
       "slot": "淋可梦 / 淋可梦图鉴版本",
       "sense": "地图上的代步工具。",
       "source": "https://search.bilibili.com/all?keyword=%E8%87%AA%E8%A1%8C%E8%BD%A6",
@@ -48721,6 +48722,3056 @@ window.__SEED_DATA = {
         "地图"
       ],
       "freshness": "new"
+    },
+    {
+      "zh": "巴啦啦小魔仙",
+      "linyu": "巴啦啦小摸仙",
+      "alias": "巴啦啦小摸仙、巴啦啦小魔淋、小摸仙",
+      "slot": "巴啦啦小摸仙 / 分区",
+      "sense": "该 IP 的淋语分区写法，「魔」统一谐成「摸」，与「摸仙堡」同一套命名法。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "高",
+      "rel": [
+        "魔仙",
+        "摸仙堡",
+        "分区"
+      ]
+    },
+    {
+      "zh": "魔仙",
+      "linyu": "摸仙",
+      "alias": "摸仙、魔鲜、摸鲜",
+      "slot": "巴啦啦小摸仙 / 分区",
+      "sense": "「魔仙」的空耳写法，2019 年口胡剪辑后取代原词，百度百科已单独立条。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "高",
+      "rel": [
+        "魔仙堡",
+        "摸仙女娃",
+        "摸仙彩石"
+      ]
+    },
+    {
+      "zh": "魔仙堡口音",
+      "linyu": "摸仙堡口音",
+      "alias": "摸仙堡口音、摸仙堡方言、魔仙堡方言",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "专指该剧角色因口误、吞音形成的发音体系，泛指一切发音不清。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "高",
+      "rel": [
+        "摸仙话",
+        "塑料普通话",
+        "口胡"
+      ]
+    },
+    {
+      "zh": "塑料普通话",
+      "linyu": "塑料普通话",
+      "alias": "塑普、烫嘴普通话",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "带方言底子的不标准普通话，该剧全员塑普是翻红的根因。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "高",
+      "rel": [
+        "摸仙堡口音",
+        "口胡"
+      ]
+    },
+    {
+      "zh": "口胡",
+      "linyu": "口胡",
+      "alias": "口糊、口胡合集",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "念错字、说错话；该 IP 语境下专指台词被听成另一个词。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "高",
+      "rel": [
+        "空耳",
+        "摸仙堡口音"
+      ]
+    },
+    {
+      "zh": "摸仙话",
+      "linyu": "摸仙话",
+      "alias": "摸仙语、摸仙堡语",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "社区对摸仙堡口音的另一种叫法，偏「语言」而非「口音」。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "中",
+      "rel": [
+        "摸仙堡口音",
+        "摸仙学"
+      ]
+    },
+    {
+      "zh": "摸仙学",
+      "linyu": "摸仙学",
+      "alias": "摸仙八级、摸仙语八级",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "把摸仙堡口音当学问研究的戏称，配套有八级真题。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "中",
+      "rel": [
+        "摸仙话",
+        "摸仙堡口音"
+      ]
+    },
+    {
+      "zh": "游乐王子",
+      "linyu": "游呢娃子",
+      "alias": "游呢娃子、游讷娃子、游ne娃子、口胡王子",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "魔仙堡王子的空耳名，连自己名字都念不对的代表。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "高",
+      "rel": [
+        "游乐",
+        "口胡王子",
+        "雨女无瓜"
+      ]
+    },
+    {
+      "zh": "游乐",
+      "linyu": "游呢",
+      "alias": "游呢娃子、游讷",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "单叫「游乐」时的空耳写法，二创标题常用短版。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "中",
+      "rel": [
+        "游乐王子"
+      ]
+    },
+    {
+      "zh": "魔仙小蓝",
+      "linyu": "摸仙小狼",
+      "alias": "摸仙小狼、摸仙小蓝、小篮",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "「小蓝」被念成「小狼」，n/l 不分的典型样本。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "高",
+      "rel": [
+        "小蓝",
+        "守护魔仙"
+      ]
+    },
+    {
+      "zh": "小蓝",
+      "linyu": "小狼",
+      "alias": "摸仙小狼、小篮、小蓝姐姐",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "短版空耳，二创里常写成「小狼姐姐」。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "高",
+      "rel": [
+        "魔仙小蓝"
+      ]
+    },
+    {
+      "zh": "凌美琪",
+      "linyu": "凌美琪",
+      "alias": "美琪、初代美琪",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "姐姐，武器魔仙竖笛，第一季由孙侨潞饰演。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "高",
+      "rel": [
+        "凌美雪",
+        "魔仙竖笛"
+      ]
+    },
+    {
+      "zh": "凌美雪",
+      "linyu": "凌美雪",
+      "alias": "美雪、初代美雪、摸仙堡翻译官",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "妹妹，武器魔仙竖琴，全员口胡时唯一说人话的人。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "高",
+      "rel": [
+        "凌美琪",
+        "魔仙竖琴"
+      ]
+    },
+    {
+      "zh": "魔仙女王",
+      "linyu": "摸仙女娃",
+      "alias": "摸仙女娃、摸仙女王、膜鲜女王、女汪",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "女王的空耳称谓，「女娃」来自「孩」塌音，「女汪」来自「王」塌音。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "高",
+      "rel": [
+        "摸仙堡",
+        "女王权杖"
+      ]
+    },
+    {
+      "zh": "占星魔仙",
+      "linyu": "扎心摸仙",
+      "alias": "扎心摸仙、占星摸仙",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "「占星」被听成「扎心」，自带攻击性的空耳，传播极广。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "高",
+      "rel": [
+        "占星师",
+        "芬芬妈妈"
+      ]
+    },
+    {
+      "zh": "古娜拉黑暗之神",
+      "linyu": "古娜拉黑暗之神",
+      "alias": "古娜拉、古辣辣、黑暗之神",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "黑魔法起手式兼最终 BOSS，「古辣辣」是笑声向的空耳。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "高",
+      "rel": [
+        "黑魔变身",
+        "黑仙魔光"
+      ]
+    },
+    {
+      "zh": "黑魔仙",
+      "linyu": "黑摸仙",
+      "alias": "黑摸仙、小喝喵仙",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "修炼黑魔法的魔仙统称，「黑魔仙」被空耳成「小喝喵仙」。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "高",
+      "rel": [
+        "小黑魔仙",
+        "古娜拉黑暗之神"
+      ]
+    },
+    {
+      "zh": "严莉莉",
+      "linyu": "严莉莉",
+      "alias": "莉莉、小黑魔仙、小月严选",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "由反派转为实习小魔仙，成长线最完整的角色。",
+      "source": "https://baike.baidu.com/item/%E4%B8%A5%E8%8E%89%E8%8E%89/2591035",
+      "pop": "高",
+      "rel": [
+        "黑魔提琴",
+        "小黑魔仙"
+      ]
+    },
+    {
+      "zh": "黑魔仙小月",
+      "linyu": "黑摸仙小月",
+      "alias": "小月、黑摸仙小月",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "第一季主要反派，因落选守护魔仙而黑化。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "高",
+      "rel": [
+        "黑魔法棒",
+        "魔仙考试"
+      ]
+    },
+    {
+      "zh": "玲珑",
+      "linyu": "李云龙",
+      "alias": "李云龙、玲珑姐姐",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "游乐的青梅竹马，被空耳成《亮剑》主角，最出名的角色名误读。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "高",
+      "rel": [
+        "魔蝎草",
+        "游乐王子"
+      ]
+    },
+    {
+      "zh": "哈莱王后",
+      "linyu": "哈莱王后",
+      "alias": "哈莱、哈莱女王",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "第二季反派，与女王对打戏贡献「无限闪现」梗。",
+      "source": "https://www.bilibili.com/video/BV1G4411M7qi",
+      "pop": "中",
+      "rel": [
+        "无限闪现",
+        "魔仙女王"
+      ]
+    },
+    {
+      "zh": "绿魔仙",
+      "linyu": "绿摸仙",
+      "alias": "绿摸仙、魔仙堡医生",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "魔仙堡医者，唯一获准进药草禁地采药。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "中",
+      "rel": [
+        "魔蝎草",
+        "药草禁地"
+      ]
+    },
+    {
+      "zh": "雪菲菲",
+      "linyu": "雪菲菲",
+      "alias": "百宝书精灵、魔仙百宝书守护精灵",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "魔仙百宝书守护精灵，全剧的「检索系统」。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "中",
+      "rel": [
+        "魔仙百宝书",
+        "守护精灵"
+      ]
+    },
+    {
+      "zh": "乌芝芝",
+      "linyu": "乌芝芝",
+      "alias": "黑魔传书精灵",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "黑魔传书守护精灵，雪菲菲的反派镜像。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "中",
+      "rel": [
+        "黑魔传书",
+        "守护精灵"
+      ]
+    },
+    {
+      "zh": "石小龙",
+      "linyu": "石小龙",
+      "alias": "小龙、小龙同学",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "美琪美雪的同学，剧里活宝，演员今昔对比的常客。",
+      "source": "https://www.bilibili.com/video/BV1HodAYoEV1",
+      "pop": "中",
+      "rel": [
+        "八音盒",
+        "今昔对比"
+      ]
+    },
+    {
+      "zh": "春风",
+      "linyu": "春风",
+      "alias": "春风姐姐、女王侍卫",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "魔仙女王的贴身侍卫之一，第二季起登场。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "秋雨",
+        "魔仙女王"
+      ]
+    },
+    {
+      "zh": "秋雨",
+      "linyu": "秋雨",
+      "alias": "秋雨姐姐、女王侍卫",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "魔仙女王的贴身侍卫之一，与春风成对出现。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "春风",
+        "魔仙女王"
+      ]
+    },
+    {
+      "zh": "教学魔仙",
+      "linyu": "教学摸仙",
+      "alias": "教学摸仙",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "魔仙堡负责教新人的魔仙，属设定里的职能角色。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "守护魔仙"
+      ]
+    },
+    {
+      "zh": "魔仙彩石",
+      "linyu": "摸仙彩石",
+      "alias": "摸仙彩石、摸仙踩石、彩石",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "全剧争夺的核心宝物，「彩」与「踩」同音衍生两版写法。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "高",
+      "rel": [
+        "魔仙堡大殿",
+        "黑魔仙小月"
+      ]
+    },
+    {
+      "zh": "魔仙堡大殿",
+      "linyu": "摸仙堡大殿",
+      "alias": "摸仙堡大殿、大殿",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "存放魔仙彩石的地方，小蓝的值守岗位。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "魔仙彩石",
+        "守护魔仙"
+      ]
+    },
+    {
+      "zh": "药草禁地",
+      "linyu": "药草禁地",
+      "alias": "魔蝎草禁地",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "魔仙堡唯一生长魔蝎草的地方，只许绿魔仙进入。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "魔蝎草",
+        "绿魔仙"
+      ]
+    },
+    {
+      "zh": "魔蝎草",
+      "linyu": "魔蝎草",
+      "alias": "蝎子草",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "划伤即中毒的毒草，解药配方千年前遗失，玲珑因此而死。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "中",
+      "rel": [
+        "药草禁地",
+        "玲珑"
+      ]
+    },
+    {
+      "zh": "芬芬妈妈",
+      "linyu": "芬芬妈妈",
+      "alias": "陈雪芬妈妈",
+      "slot": "巴啦啦小摸仙 / 角色淋名",
+      "sense": "占星魔仙兼演陈雪芬妈妈，二创长期考据的梗。",
+      "source": "https://www.bilibili.com/video/BV1yD66YaEiS",
+      "pop": "中",
+      "rel": [
+        "占星魔仙"
+      ]
+    },
+    {
+      "zh": "魔仙棒",
+      "linyu": "摸仙棒",
+      "alias": "小蓝魔法棒、炫动魔法棒",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "小蓝的武器，可单独施法或辅助变身。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "中",
+      "rel": [
+        "魔仙小蓝"
+      ]
+    },
+    {
+      "zh": "魔动枪",
+      "linyu": "魔动枪",
+      "alias": "古多娜—魔动枪",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "游乐的武器，装填魔法子弹后施展古他娜能量。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "中",
+      "rel": [
+        "游乐王子",
+        "古他娜"
+      ]
+    },
+    {
+      "zh": "魔仙竖笛",
+      "linyu": "摸仙竖笛",
+      "alias": "魔仙笛、魔仙箭笛",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "美琪的武器，可升级为魔仙箭笛。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "中",
+      "rel": [
+        "凌美琪",
+        "魔仙箭"
+      ]
+    },
+    {
+      "zh": "魔仙竖琴",
+      "linyu": "摸仙竖琴",
+      "alias": "魔仙琴、魔仙弓琴",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "美雪的武器，可升级为魔仙弓琴，与竖笛合体成魔仙箭。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "中",
+      "rel": [
+        "凌美雪",
+        "魔仙箭"
+      ]
+    },
+    {
+      "zh": "魔仙箭",
+      "linyu": "摸仙箭",
+      "alias": "魔仙弓箭",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "对付古娜拉的唯一有效武器，全剧终极法宝。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "中",
+      "rel": [
+        "魔仙竖笛",
+        "魔仙竖琴"
+      ]
+    },
+    {
+      "zh": "魔仙晶石链",
+      "linyu": "摸仙晶石链",
+      "alias": "变身项链",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "美琪美雪的变身器，蓝粉两色对应姐妹。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "凌美琪",
+        "凌美雪"
+      ]
+    },
+    {
+      "zh": "魔法八音盒",
+      "linyu": "魔法八音盒",
+      "alias": "魔仙能量盒",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "小蓝来到地球的载具，也是往返魔仙堡的通道。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "中",
+      "rel": [
+        "魔仙小蓝"
+      ]
+    },
+    {
+      "zh": "女王权杖",
+      "linyu": "女王权杖",
+      "alias": "魔仙权杖",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "魔仙堡最高统治者的权杖，可释放巴啦啦能量。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "魔仙女王"
+      ]
+    },
+    {
+      "zh": "魔仙百宝书",
+      "linyu": "摸仙百宝书",
+      "alias": "百宝书",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "记载 8888 种魔法的书，守护精灵是雪菲菲。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "中",
+      "rel": [
+        "雪菲菲"
+      ]
+    },
+    {
+      "zh": "黑魔传书",
+      "linyu": "黑魔传书",
+      "alias": "黑魔典",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "记载黑魔法与能量卡的宝典，守护精灵是乌芝芝。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "中",
+      "rel": [
+        "乌芝芝"
+      ]
+    },
+    {
+      "zh": "黑魔盒",
+      "linyu": "黑魔盒",
+      "alias": "严莉莉黑魔盒",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "严莉莉的变身器，力量弱于黑魔提琴。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "严莉莉"
+      ]
+    },
+    {
+      "zh": "黑魔提琴",
+      "linyu": "黑魔提琴",
+      "alias": "严莉莉黑魔提琴",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "严莉莉的武器，以琴声施法，力量强于黑魔盒。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "中",
+      "rel": [
+        "严莉莉",
+        "黑暗提琴"
+      ]
+    },
+    {
+      "zh": "黑魔法棒",
+      "linyu": "黑魔法棒",
+      "alias": "小月魔法棒、黑魔棒",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "小月的武器，可变身并施展黑魔法。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "黑魔仙小月"
+      ]
+    },
+    {
+      "zh": "游乐面具",
+      "linyu": "游乐面具",
+      "alias": "半脸面具",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "游乐从不摘下的面具，「雨女无瓜」名场面的道具。",
+      "source": "https://baike.baidu.com/item/%E9%9B%A8%E5%A5%B3%E6%97%A0%E7%93%9C",
+      "pop": "高",
+      "rel": [
+        "游乐王子",
+        "雨女无瓜"
+      ]
+    },
+    {
+      "zh": "能量卡",
+      "linyu": "能量卡",
+      "alias": "黑魔能量卡",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "黑魔传书里记载的能量卡，用于强化黑魔法。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "黑魔传书"
+      ]
+    },
+    {
+      "zh": "守护精灵",
+      "linyu": "守护精灵",
+      "alias": "书的精灵",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "魔法书守护者统称，雪菲菲与乌芝芝各守一本。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "雪菲菲",
+        "乌芝芝"
+      ]
+    },
+    {
+      "zh": "实习小魔仙",
+      "linyu": "实习小摸仙",
+      "alias": "实习魔仙",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "通过女王考验后的小魔仙身份，严莉莉改过后也是。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "中",
+      "rel": [
+        "严莉莉",
+        "女王考验"
+      ]
+    },
+    {
+      "zh": "女王考验",
+      "linyu": "女王考验",
+      "alias": "魔法的考验",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "女王对想学魔法的孩子的考核，第一季第 2—3 集主线。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "魔仙女王"
+      ]
+    },
+    {
+      "zh": "魔仙考试",
+      "linyu": "摸仙考试",
+      "alias": "魔仙考核",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "魔仙堡的晋级考试，小月次次赢小蓝却落选守护魔仙。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "中",
+      "rel": [
+        "黑魔仙小月"
+      ]
+    },
+    {
+      "zh": "魔仙堡大风暴",
+      "linyu": "摸仙堡大风暴",
+      "alias": "千年前的大风暴",
+      "slot": "巴啦啦小摸仙 / 法器设定",
+      "sense": "导致解药配方遗失的灾难，被用来比喻「资料全没了」。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "魔蝎草"
+      ]
+    },
+    {
+      "zh": "巴啦啦能量",
+      "linyu": "巴啦啦能酿",
+      "alias": "巴拉拉能量、芭拉拉能酿、巴啦啦能酿",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "正派施法总起手式，本 IP 最出圈的四个字。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "高",
+      "rel": [
+        "沙罗沙罗",
+        "魔仙变身"
+      ]
+    },
+    {
+      "zh": "沙罗沙罗",
+      "linyu": "莎罗莎罗",
+      "alias": "莎罗莎罗、沙罗沙罗",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "姐妹变身咒中段，配「小魔仙全身变」。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "高",
+      "rel": [
+        "小魔仙全身变"
+      ]
+    },
+    {
+      "zh": "小魔仙全身变",
+      "linyu": "小摸仙全身变",
+      "alias": "全身变",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "姐妹变身收尾句，四端演示动画的高频台词。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "高",
+      "rel": [
+        "沙罗沙罗"
+      ]
+    },
+    {
+      "zh": "呼尼拉",
+      "linyu": "呼尼拉",
+      "alias": "呼尼拉—魔仙变身",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "小蓝的变身咒中段，第二部换成卡多拉沙多啦。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "中",
+      "rel": [
+        "魔仙变身"
+      ]
+    },
+    {
+      "zh": "魔仙变身",
+      "linyu": "摸仙变身",
+      "alias": "变身为魔仙",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "通用变身收尾句，游乐在第二部也用。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "高",
+      "rel": [
+        "呼尼拉"
+      ]
+    },
+    {
+      "zh": "华沙加鲁",
+      "linyu": "华沙加鲁",
+      "alias": "华沙加鲁—起",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "让倒下的物体立起的咒语。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "中",
+      "rel": [
+        "起"
+      ]
+    },
+    {
+      "zh": "哗必必",
+      "linyu": "哗必必",
+      "alias": "哗哗必、哗哗必必",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "转移类咒语，把人和物瞬移。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "中",
+      "rel": [
+        "转移魔法"
+      ]
+    },
+    {
+      "zh": "鸣啦呜",
+      "linyu": "鸣啦呜",
+      "alias": "鸣啦呜—旋风",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "制造旋风的咒语。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "中",
+      "rel": [
+        "旋风"
+      ]
+    },
+    {
+      "zh": "乌特拉",
+      "linyu": "乌特拉",
+      "alias": "乌特啦、乌他拉、魔法鞋",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "变魔法鞋、提升魔仙力量的咒语，写法最乱的一条。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "中",
+      "rel": [
+        "魔法鞋"
+      ]
+    },
+    {
+      "zh": "沙罗吐",
+      "linyu": "沙罗吐",
+      "alias": "沙罗鲁、沙罗吐—动",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "让物体动起来的咒语。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "中",
+      "rel": [
+        "动"
+      ]
+    },
+    {
+      "zh": "索多卡拉",
+      "linyu": "索多卡拉",
+      "alias": "魔法驱动能量",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "给魔法装置供能的咒语。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "魔法驱动能量"
+      ]
+    },
+    {
+      "zh": "呼多沙",
+      "linyu": "呼多沙",
+      "alias": "月光能量、冰冻法",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "月光能量系咒语，常接冰冻法。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "月光能量",
+        "冰冻法"
+      ]
+    },
+    {
+      "zh": "呼拉呼",
+      "linyu": "呼拉呼",
+      "alias": "转移魔法",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "转移魔法，比哗必必偏长距离。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "转移魔法"
+      ]
+    },
+    {
+      "zh": "他尼尼",
+      "linyu": "他尼尼",
+      "alias": "光能量",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "光能量咒语，用于照明与破黑暗结界。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "光能量"
+      ]
+    },
+    {
+      "zh": "突托沙",
+      "linyu": "突托沙",
+      "alias": "魔仙望远镜",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "变出魔仙望远镜的咒语。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "魔仙望远镜"
+      ]
+    },
+    {
+      "zh": "他拉娜",
+      "linyu": "他拉娜",
+      "alias": "变、他啦—停",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "既表「变」也表「停」，同音造成理解混乱。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "变"
+      ]
+    },
+    {
+      "zh": "法尼拉拉",
+      "linyu": "法尼拉拉",
+      "alias": "法啦法依、消除之术",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "消除之术，撤销魔法效果。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "消除之术"
+      ]
+    },
+    {
+      "zh": "鲁他拉",
+      "linyu": "鲁他拉",
+      "alias": "魔仙极光",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "魔仙极光咒语，视觉效果最华丽。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "魔仙极光"
+      ]
+    },
+    {
+      "zh": "沙卡",
+      "linyu": "沙卡",
+      "alias": "魔法光粉",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "撒魔法光粉的咒语，用于显形与追踪。",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727",
+      "pop": "低",
+      "rel": [
+        "魔法光粉"
+      ]
+    },
+    {
+      "zh": "乌多沙",
+      "linyu": "乌多沙",
+      "alias": "跟踪魔法",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "跟踪魔法，留下可追踪标记。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "跟踪魔法"
+      ]
+    },
+    {
+      "zh": "卡啦啦",
+      "linyu": "卡啦啦",
+      "alias": "亮",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "让空间变亮的咒语，最短功能咒。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "亮"
+      ]
+    },
+    {
+      "zh": "木啦啦",
+      "linyu": "木啦啦",
+      "alias": "开",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "开锁咒语，专治打不开的门。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "开"
+      ]
+    },
+    {
+      "zh": "沙沙卡拉",
+      "linyu": "沙沙卡拉",
+      "alias": "魔仙显示器",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "变出魔仙显示器，用于远程查看。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "魔仙显示器"
+      ]
+    },
+    {
+      "zh": "卡拉卡奇",
+      "linyu": "卡拉卡奇",
+      "alias": "传声魔法",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "传声魔法，把声音送到远处。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "传声魔法"
+      ]
+    },
+    {
+      "zh": "雪妮拉",
+      "linyu": "雪妮拉",
+      "alias": "雪妮啦、魔法光环",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "魔法光环咒语，兼有解除效果。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "魔法光环"
+      ]
+    },
+    {
+      "zh": "拉得拉",
+      "linyu": "拉得拉",
+      "alias": "破除魔法",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "破除魔法，专门拆对手法术。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "破除魔法"
+      ]
+    },
+    {
+      "zh": "魔仙药粉",
+      "linyu": "摸仙药粉",
+      "alias": "拉巴拉—魔仙药粉",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "变出魔仙药粉，用于治疗恢复。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "赐魔仙灵药"
+      ]
+    },
+    {
+      "zh": "赐魔仙灵药",
+      "linyu": "赐摸仙灵药",
+      "alias": "啦吧啦—赐魔仙灵药",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "女王级赐药咒语，与魔仙药粉同源但权限更高。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "魔仙药粉"
+      ]
+    },
+    {
+      "zh": "声音变法",
+      "linyu": "声音变法",
+      "alias": "索尼拉—声音变法",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "改变声音的咒语，模仿他人声线时用。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "模仿"
+      ]
+    },
+    {
+      "zh": "粘贴魔法",
+      "linyu": "粘贴魔法",
+      "alias": "他多啦—粘贴魔法",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "把断裂的东西粘回去，修复类咒语。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "修复"
+      ]
+    },
+    {
+      "zh": "魔仙眼镜",
+      "linyu": "摸仙眼镜",
+      "alias": "呼尼拉—魔仙眼镜",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "变出魔仙眼镜，用于看穿伪装。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "魔仙显示器"
+      ]
+    },
+    {
+      "zh": "魔仙显示器",
+      "linyu": "摸仙显示器",
+      "alias": "沙沙卡拉—魔仙显示器",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "远程查看画面的法器。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "魔仙眼镜"
+      ]
+    },
+    {
+      "zh": "魔仙望远镜",
+      "linyu": "摸仙望远镜",
+      "alias": "突托沙—魔仙望远镜",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "远距离观察用的法器。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "望远镜"
+      ]
+    },
+    {
+      "zh": "魔仙极光",
+      "linyu": "摸仙极光",
+      "alias": "鲁他拉—魔仙极光",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "光系大法术，视觉效果最华丽。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "鲁他拉"
+      ]
+    },
+    {
+      "zh": "泡泡魔法",
+      "linyu": "泡泡魔法",
+      "alias": "多拉多—泡泡魔法",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "用泡泡困敌或护体。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "多拉多"
+      ]
+    },
+    {
+      "zh": "双子变身",
+      "linyu": "双子变身",
+      "alias": "滴哩鲁他他—双子变身",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "贝贝的专属变身咒收尾句。",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727",
+      "pop": "中",
+      "rel": [
+        "滴哩鲁他他",
+        "贝贝"
+      ]
+    },
+    {
+      "zh": "滴哩鲁他他",
+      "linyu": "滴哩鲁他他",
+      "alias": "滴哩鲁他他—双子变身",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "双子星公主的变身起手，自带节奏感。",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727",
+      "pop": "中",
+      "rel": [
+        "双子变身"
+      ]
+    },
+    {
+      "zh": "古他娜",
+      "linyu": "古他娜",
+      "alias": "古多娜、吉他娜",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "游乐的魔法能量系名，后接气墙、停、幻觉等。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "中",
+      "rel": [
+        "游乐王子"
+      ]
+    },
+    {
+      "zh": "气墙",
+      "linyu": "气墙",
+      "alias": "古他娜—气墙",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "游乐的防御技，用压缩空气挡攻击。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "古他娜"
+      ]
+    },
+    {
+      "zh": "天使之翼",
+      "linyu": "天使之翼",
+      "alias": "古他娜—天使之翼",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "游乐的飞行技，展开光翼位移。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "古他娜"
+      ]
+    },
+    {
+      "zh": "还原光束",
+      "linyu": "还原光束",
+      "alias": "古他娜—还原光束",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "把被魔法改变的东西还原的解咒光束。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "古他娜"
+      ]
+    },
+    {
+      "zh": "魔域鸳鸯刀",
+      "linyu": "魔域鸳鸯刀",
+      "alias": "古他娜—魔域鸳鸯刀",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "游乐的双刀技能，二创常吐槽像玩具。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "古他娜"
+      ]
+    },
+    {
+      "zh": "呜呼啦呼",
+      "linyu": "呜呼啦呼",
+      "alias": "乌呼拉呼、呼啦呼啦",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "黑魔变身的咒中段，标志音。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "高",
+      "rel": [
+        "黑魔变身"
+      ]
+    },
+    {
+      "zh": "黑魔变身",
+      "linyu": "黑魔变身",
+      "alias": "黑摸变身",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "黑魔仙统一变身收尾句。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "中",
+      "rel": [
+        "呜呼啦呼"
+      ]
+    },
+    {
+      "zh": "黑仙魔光",
+      "linyu": "黑仙魔光",
+      "alias": "呼呼拉—黑仙魔光",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "古娜拉的招牌攻击咒，紫黑光束。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "中",
+      "rel": [
+        "古娜拉"
+      ]
+    },
+    {
+      "zh": "黑气功",
+      "linyu": "黑气功",
+      "alias": "呼卡拉—黑气功",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "黑气功咒语，写法变体最多的一条。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "黑魔仙小月"
+      ]
+    },
+    {
+      "zh": "黑魔箭",
+      "linyu": "黑魔箭",
+      "alias": "乌拉乌拉—黑魔箭",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "射出黑魔箭，攻击距离远。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "古娜拉"
+      ]
+    },
+    {
+      "zh": "黑魔锁",
+      "linyu": "黑魔锁",
+      "alias": "彼拉呼啦—黑魔锁",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "封锁类黑魔法，锁住目标或封印空间。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "锁链"
+      ]
+    },
+    {
+      "zh": "黑暗提琴",
+      "linyu": "黑暗提琴",
+      "alias": "古卡拉罗—黑暗提琴",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "严莉莉的黑魔提琴召唤咒，以琴声施法。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "黑魔提琴"
+      ]
+    },
+    {
+      "zh": "影子魔法",
+      "linyu": "影子魔法",
+      "alias": "拉沙卡拉—影子魔法",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "操控影子的黑魔法，用于潜行偷袭。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "隐身"
+      ]
+    },
+    {
+      "zh": "黑动术",
+      "linyu": "黑动术",
+      "alias": "科多拉—黑动术",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "让物体在黑暗中移动，与正派沙罗吐对应。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "沙罗吐"
+      ]
+    },
+    {
+      "zh": "黑魔闪电",
+      "linyu": "黑魔闪电",
+      "alias": "摩沙卡—黑魔闪电",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "黑魔法里杀伤最直接的一条。",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727",
+      "pop": "低",
+      "rel": [
+        "黑魔箭"
+      ]
+    },
+    {
+      "zh": "幻觉魔法",
+      "linyu": "幻觉魔法",
+      "alias": "卡拉古拉—幻觉魔法",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "制造幻觉，常用来伪装成他人。",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727",
+      "pop": "低",
+      "rel": [
+        "影子魔法"
+      ]
+    },
+    {
+      "zh": "封闭魔法",
+      "linyu": "封闭魔法",
+      "alias": "即啦克啦—封闭魔法",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "封锁空间的魔法，雪菲菲也未必知道解法。",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727",
+      "pop": "低",
+      "rel": [
+        "黑魔锁"
+      ]
+    },
+    {
+      "zh": "锁链",
+      "linyu": "锁链",
+      "alias": "索多多—锁链",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "召唤黑锁链束缚目标。",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727",
+      "pop": "低",
+      "rel": [
+        "黑魔锁"
+      ]
+    },
+    {
+      "zh": "狂风",
+      "linyu": "狂风",
+      "alias": "汉索拉—狂风",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "召唤狂风的黑魔法，常与黑旋风混用。",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727",
+      "pop": "低",
+      "rel": [
+        "黑旋风"
+      ]
+    },
+    {
+      "zh": "改变之术",
+      "linyu": "改变之术",
+      "alias": "扑啦啦—改变之术",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "改变物体或外形的黑魔法。",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727",
+      "pop": "低",
+      "rel": [
+        "幻觉魔法"
+      ]
+    },
+    {
+      "zh": "绊倒",
+      "linyu": "绊倒",
+      "alias": "莫啦啦—绊倒",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "最不讲武德的一条黑魔法。",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727",
+      "pop": "低",
+      "rel": [
+        "攻击"
+      ]
+    },
+    {
+      "zh": "碎裂",
+      "linyu": "碎裂",
+      "alias": "利西卡—碎裂",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "让物体碎裂的黑魔法。",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727",
+      "pop": "低",
+      "rel": [
+        "攻击"
+      ]
+    },
+    {
+      "zh": "吸收",
+      "linyu": "吸收",
+      "alias": "利沙沙—吸收",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "吸收对手魔法能量的黑魔法。",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727",
+      "pop": "低",
+      "rel": [
+        "反射"
+      ]
+    },
+    {
+      "zh": "反射",
+      "linyu": "反射",
+      "alias": "利夫特—反射",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "把攻击反射回去的防御款黑魔法。",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727",
+      "pop": "低",
+      "rel": [
+        "吸收"
+      ]
+    },
+    {
+      "zh": "回溯追踪",
+      "linyu": "回溯追踪",
+      "alias": "卡拉比—回溯追踪",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "追踪施法痕迹，用于找人。",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727",
+      "pop": "低",
+      "rel": [
+        "跟踪魔法"
+      ]
+    },
+    {
+      "zh": "隐身",
+      "linyu": "隐身",
+      "alias": "汉得拉—隐身",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "隐身咒，黑魔仙潜入标配。",
+      "source": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727",
+      "pop": "低",
+      "rel": [
+        "影子魔法"
+      ]
+    },
+    {
+      "zh": "多嗦拉",
+      "linyu": "多嗦拉",
+      "alias": "多素拉、火焰",
+      "slot": "巴啦啦小摸仙 / 咒语体系",
+      "sense": "黑魔火焰咒，写法在嗦/素之间摇摆。",
+      "source": "https://m.aipiaxi.com/Index/post/id/94539",
+      "pop": "低",
+      "rel": [
+        "火焰"
+      ]
+    },
+    {
+      "zh": "这个亚子",
+      "linyu": "这个亚子",
+      "alias": "这个亚紫",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "整句空耳，用于吐槽对方的行为方式。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "高",
+      "rel": [
+        "亚子"
+      ]
+    },
+    {
+      "zh": "小朋友",
+      "linyu": "小pong友",
+      "alias": "小盆友、小pong友",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「朋友」的 pong 音是摸仙堡语招牌。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "高",
+      "rel": [
+        "小朋友的亚子"
+      ]
+    },
+    {
+      "zh": "小朋友的样子",
+      "linyu": "小pong友的亚子",
+      "alias": "小盆友的亚子",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "最高频的摸仙金句，用来教训人做好本分。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "高",
+      "rel": [
+        "小朋友",
+        "亚子"
+      ]
+    },
+    {
+      "zh": "与你无关",
+      "linyu": "雨女无瓜",
+      "alias": "雨女无寡、鱼女无瓜",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「与你无关」的空耳，2019 年度十大网络用语。",
+      "source": "https://baike.baidu.com/item/%E9%9B%A8%E5%A5%B3%E6%97%A0%E7%93%9C",
+      "pop": "高",
+      "rel": [
+        "有什么关系"
+      ]
+    },
+    {
+      "zh": "要你管",
+      "linyu": "要泥寡",
+      "alias": "要你寡",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「要你管」的空耳，与雨女无瓜并列的两大回怼句。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "高",
+      "rel": [
+        "多管闲事"
+      ]
+    },
+    {
+      "zh": "自知之明",
+      "linyu": "至知之迷",
+      "alias": "至知吱迷、至日之谜",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「自知之明」的空耳，劝人清醒的标准句。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "高",
+      "rel": [
+        "请你有点至知之迷"
+      ]
+    },
+    {
+      "zh": "请你有点自知之明",
+      "linyu": "请你有嗲至知之迷",
+      "alias": "请你有嗲至知吱迷",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "整句空耳，摸仙堡语例句篇的头号样本。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "高",
+      "rel": [
+        "自知之明",
+        "嗲"
+      ]
+    },
+    {
+      "zh": "有什么关系",
+      "linyu": "有什么瓜系",
+      "alias": "有什么瓜系",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「关系」空耳成「瓜系」，与雨女无瓜同源。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "高",
+      "rel": [
+        "与你无关"
+      ]
+    },
+    {
+      "zh": "多管闲事",
+      "linyu": "剁管先事",
+      "alias": "剁管先事",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「多管闲事」的空耳，常配「要泥寡」连用。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "要你管"
+      ]
+    },
+    {
+      "zh": "死伤惨重",
+      "linyu": "死三铲重",
+      "alias": "死三铲重",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "最难念顺的一句空耳，念对算入门。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "女汪"
+      ]
+    },
+    {
+      "zh": "好好读书",
+      "linyu": "好好毒树",
+      "alias": "好好读树",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「读书」空耳成「毒树」，教训小朋友的固定句。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "高",
+      "rel": [
+        "小朋友"
+      ]
+    },
+    {
+      "zh": "你住口",
+      "linyu": "你住吼",
+      "alias": "你住吼",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「住口」空耳成「住吼」，打断对方输出用。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "要你管"
+      ]
+    },
+    {
+      "zh": "蛮好玩的",
+      "linyu": "瞒好娃惹",
+      "alias": "蛮好玩惹",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「好玩」空耳成「好娃」，句尾加「惹」。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "好玩"
+      ]
+    },
+    {
+      "zh": "好玩",
+      "linyu": "好娃",
+      "alias": "好娃儿",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「好玩」的短版空耳，夸人说话有趣用。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "蛮好玩的"
+      ]
+    },
+    {
+      "zh": "贪婪",
+      "linyu": "汤狼",
+      "alias": "汤狼",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「贪婪」的空耳，罕见的反向加后鼻音案例。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "沈强"
+      ]
+    },
+    {
+      "zh": "逞强",
+      "linyu": "沈强",
+      "alias": "沈强",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「逞强」的空耳，前后鼻音互换样本。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "贪婪"
+      ]
+    },
+    {
+      "zh": "浪费",
+      "linyu": "拉菲",
+      "alias": "拉菲",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「浪费」的空耳，听起来像名酒。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "败家"
+      ]
+    },
+    {
+      "zh": "儿子",
+      "linyu": "阿子",
+      "alias": "阿紫、阿子",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「儿子」的空耳，「子」字固定处理。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "女儿"
+      ]
+    },
+    {
+      "zh": "上",
+      "linyu": "汕",
+      "alias": "汕",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「上」的空耳，用于「高高在汕」。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "低",
+      "rel": [
+        "女孩"
+      ]
+    },
+    {
+      "zh": "点",
+      "linyu": "嗲",
+      "alias": "嗲",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "「点」的空耳，程度副词，句尾固定搭配。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "高",
+      "rel": [
+        "至知之迷"
+      ]
+    },
+    {
+      "zh": "这样子对她",
+      "linyu": "站对她",
+      "alias": "站对她",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "三层省略压缩成三个字，摸仙堡语的极限样本。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "这样子"
+      ]
+    },
+    {
+      "zh": "是我做错了什么",
+      "linyu": "四火做错了什么",
+      "alias": "四火做错了什么",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "例句篇名句的空耳整句；不做单词级「是我」，否则会抢走「是」「我」的常规译法。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "弱点"
+      ]
+    },
+    {
+      "zh": "层次太低",
+      "linyu": "层次太低嗲",
+      "alias": "层次未免也太低了嗲",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "摸仙堡语例句篇的经典嘲讽句，句尾必挂「嗲」。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "点"
+      ]
+    },
+    {
+      "zh": "啰嗦老太婆",
+      "linyu": "啰搓老太婆",
+      "alias": "啰搓老太婆",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "游乐骂小蓝的固定称呼。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "游乐王子"
+      ]
+    },
+    {
+      "zh": "魔仙女王殿下",
+      "linyu": "摸仙女娃殿下",
+      "alias": "摸仙女王殿下",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "把女王称谓整体空耳的敬语写法，玩梗时显得又敬又欠。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "魔仙女王"
+      ]
+    },
+    {
+      "zh": "茶包王子",
+      "linyu": "茶包王子",
+      "alias": "茶包",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "2020 年茶包带货争议后给袁奇峰的讽刺称号。",
+      "source": "https://www.bilibili.com/video/BV1d3xNecEPH",
+      "pop": "中",
+      "rel": [
+        "袁奇峰"
+      ]
+    },
+    {
+      "zh": "本尊认证",
+      "linyu": "本尊认证",
+      "alias": "本尊下场",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "演员本人回应自己的空耳梗，项洪与袁奇峰都属此类。",
+      "source": "https://www.bilibili.com/video/BV1J4411N7Gv",
+      "pop": "中",
+      "rel": [
+        "项洪"
+      ]
+    },
+    {
+      "zh": "摸仙堡人",
+      "linyu": "摸仙堡人",
+      "alias": "摸仙煲自己人",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "自称掌握摸仙堡口音的人，也用来验明正身。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "摸仙话"
+      ]
+    },
+    {
+      "zh": "摸仙官",
+      "linyu": "摸仙官",
+      "alias": "摸仙官来了",
+      "slot": "巴啦啦小摸仙 / 摸仙堡口音",
+      "sense": "把魔仙堡管理者戏称为官，形容气场突然变正式。",
+      "source": "https://www.bilibili.com/video/BV1XP5W6ZE1C",
+      "pop": "低",
+      "rel": [
+        "摸仙女娃"
+      ]
+    },
+    {
+      "zh": "摸仙变身实操课",
+      "linyu": "摸仙变身实操课",
+      "alias": "变身实操课",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "真人复刻变身动作的固定栏目名。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "中",
+      "rel": [
+        "摸仙变身"
+      ]
+    },
+    {
+      "zh": "摸仙的N次口胡高能合集",
+      "linyu": "摸仙的N次口胡高能合集",
+      "alias": "口胡高能合集",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "B 站二创命名惯例，「摸仙」进入标题体系的标志。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "中",
+      "rel": [
+        "口胡"
+      ]
+    },
+    {
+      "zh": "口胡不完全收录",
+      "linyu": "口胡不完全收录",
+      "alias": "不完全收录",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "B 站口胡合集固定标题格式，系列化程度高。",
+      "source": "https://www.bilibili.com/video/BV1R4411v7rZ",
+      "pop": "中",
+      "rel": [
+        "口胡"
+      ]
+    },
+    {
+      "zh": "摸仙堡口音配音福利",
+      "linyu": "摸仙堡口音配音福利",
+      "alias": "配音福利",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "UP 主集体模仿摸仙堡口音的配音企划。",
+      "source": "https://www.bilibili.com/video/BV1LS12zsEEp",
+      "pop": "低",
+      "rel": [
+        "摸仙堡口音"
+      ]
+    },
+    {
+      "zh": "摸仙仿妆",
+      "linyu": "摸仙仿妆",
+      "alias": "黑魔仙仿妆",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "美妆区固定选题，黑魔仙小月的仿妆传播最广。",
+      "source": "https://www.bilibili.com/video/BV1eg411A7Mx",
+      "pop": "中",
+      "rel": [
+        "黑魔仙小月"
+      ]
+    },
+    {
+      "zh": "摸仙漫展",
+      "linyu": "摸仙漫展",
+      "alias": "小摸仙出街",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "漫展与万圣节的摸仙集体出街，常被拍成整活视频。",
+      "source": "https://www.bilibili.com/video/BV1fNxp6tEb7",
+      "pop": "低",
+      "rel": [
+        "摸仙变身"
+      ]
+    },
+    {
+      "zh": "摸仙卡点",
+      "linyu": "摸仙卡点",
+      "alias": "变身卡点",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "把变身镜头剪成卡点视频的玩法。",
+      "source": "https://www.bilibili.com/video/BV1H76TBxERE",
+      "pop": "低",
+      "rel": [
+        "摸仙变身"
+      ]
+    },
+    {
+      "zh": "摸仙配音挑战",
+      "linyu": "摸仙配音挑战",
+      "alias": "模仿挑战",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "模仿摸仙堡口音的挑战，是口音梗主要扩散形式。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "中",
+      "rel": [
+        "摸仙堡口音"
+      ]
+    },
+    {
+      "zh": "摸仙女王不洗脚",
+      "linyu": "摸仙女王不洗脚",
+      "alias": "女王不洗脚",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "B 站鬼畜歌名，用最不体面的方式解构女王威严。",
+      "source": "https://www.bilibili.com/video/BV174411N7yJ",
+      "pop": "中",
+      "rel": [
+        "魔仙女王"
+      ]
+    },
+    {
+      "zh": "摸仙堡的蒸汽波物语",
+      "linyu": "摸仙堡的蒸汽波物语",
+      "alias": "蒸汽波物语",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "把主题曲改成 CityPop 的二创企划。",
+      "source": "https://www.bilibili.com/video/BV152PMeEEoG",
+      "pop": "低",
+      "rel": [
+        "主题曲"
+      ]
+    },
+    {
+      "zh": "摸仙会馆",
+      "linyu": "摸仙会馆",
+      "alias": "摸仙会馆变身动画",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "二创对魔仙堡场景的戏称。",
+      "source": "https://www.bilibili.com/video/BV1derSBqEZ1",
+      "pop": "低",
+      "rel": [
+        "摸仙堡"
+      ]
+    },
+    {
+      "zh": "摸仙笑声",
+      "linyu": "摸仙笑声",
+      "alias": "小摸仙笑声",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "剧中角色的魔性笑声合集，常与别的作品做对比二创。",
+      "source": "https://www.bilibili.com/video/BV1VMFUzGEjA",
+      "pop": "低",
+      "rel": [
+        "黑魔仙小月"
+      ]
+    },
+    {
+      "zh": "摸仙文学",
+      "linyu": "摸仙文学",
+      "alias": "摸仙语文学",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "用摸仙堡口音改写经典文本的玩法。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "低",
+      "rel": [
+        "摸仙话"
+      ]
+    },
+    {
+      "zh": "摸仙浓度",
+      "linyu": "摸仙浓度",
+      "alias": "摸仙含量",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "形容一段话里摸仙梗的密集程度。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "低",
+      "rel": [
+        "摸仙话"
+      ]
+    },
+    {
+      "zh": "摸仙上头",
+      "linyu": "摸仙上头",
+      "alias": "越看越上头",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "形容摸仙堡口音听多了会不自觉模仿。",
+      "source": "https://www.163.com/dy/article/EIFD2VRQ051285EO.html",
+      "pop": "中",
+      "rel": [
+        "摸仙堡口音"
+      ]
+    },
+    {
+      "zh": "摸仙落泪",
+      "linyu": "摸仙落泪",
+      "alias": "摸仙泪",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "被摸仙梗戳中童年记忆时的感动，弹幕用语。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "童年回忆"
+      ]
+    },
+    {
+      "zh": "童年泥石流",
+      "linyu": "童年泥石流",
+      "alias": "一股泥石流",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "媒体对该剧的形容：童年回忆里的一股泥石流。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "中",
+      "rel": [
+        "童年回忆"
+      ]
+    },
+    {
+      "zh": "反精致",
+      "linyu": "反精致",
+      "alias": "可爱和真实",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "B 站 UP 主总结的翻红原因：不精致但真实。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "童年泥石流"
+      ]
+    },
+    {
+      "zh": "烂梗警示",
+      "linyu": "烂梗警示",
+      "alias": "网络黑话烂梗",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "2024 年 10 月人民网把「雨女无瓜」列为网络黑话烂梗。",
+      "source": "https://baike.baidu.com/item/%E9%9B%A8%E5%A5%B3%E6%97%A0%E7%93%9C",
+      "pop": "中",
+      "rel": [
+        "雨女无瓜"
+      ]
+    },
+    {
+      "zh": "十大网络用语",
+      "linyu": "十大网络用语",
+      "alias": "2019年度十大网络用语",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "「雨女无瓜」入选 2019 年度十大网络用语。",
+      "source": "https://baike.baidu.com/item/%E9%9B%A8%E5%A5%B3%E6%97%A0%E7%93%9C",
+      "pop": "中",
+      "rel": [
+        "雨女无瓜"
+      ]
+    },
+    {
+      "zh": "四倍口音四倍快乐",
+      "linyu": "四倍口音四倍快乐",
+      "alias": "全员口糊",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "形容全员塑普带来的叠加喜感。",
+      "source": "https://www.163.com/dy/article/EIFD2VRQ051285EO.html",
+      "pop": "低",
+      "rel": [
+        "塑料普通话"
+      ]
+    },
+    {
+      "zh": "塑料成分",
+      "linyu": "塑料成分",
+      "alias": "塑料普通话成分",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "口音里掺的方言成分：nl 不分、平翘舌不分。",
+      "source": "https://www.163.com/dy/article/EIFD2VRQ051285EO.html",
+      "pop": "低",
+      "rel": [
+        "塑料普通话"
+      ]
+    },
+    {
+      "zh": "刘奶奶送榴莲牛奶",
+      "linyu": "刘奶奶送榴莲牛奶",
+      "alias": "绕口令测试",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "摸仙堡语水平测试的经典绕口令。",
+      "source": "https://www.163.com/dy/article/EIFD2VRQ051285EO.html",
+      "pop": "低",
+      "rel": [
+        "摸仙堡口音"
+      ]
+    },
+    {
+      "zh": "摸仙经济学",
+      "linyu": "摸仙经济学",
+      "alias": "美琪一家原来这么有钱",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "网友考据美琪家境后造的词。",
+      "source": "https://www.bilibili.com/video/BV1cu411V73q",
+      "pop": "低",
+      "rel": [
+        "凌美琪"
+      ]
+    },
+    {
+      "zh": "玲珑没死",
+      "linyu": "玲珑没死",
+      "alias": "玲珑根本就没有死",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "长期流传的考据向说法，属粉丝二次解读。",
+      "source": "https://www.bilibili.com/video/BV168411M7JG",
+      "pop": "低",
+      "rel": [
+        "玲珑"
+      ]
+    },
+    {
+      "zh": "无限闪现",
+      "linyu": "无限闪现",
+      "alias": "女王无限闪现",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "吐槽魔仙女王在哈莱王后对打戏里反复瞬移。",
+      "source": "https://www.bilibili.com/video/BV1G4411M7qi",
+      "pop": "中",
+      "rel": [
+        "哈莱王后"
+      ]
+    },
+    {
+      "zh": "有点像",
+      "linyu": "有点像",
+      "alias": "有点像XX",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "淋语固定句式前缀，后接人物名形容气场。",
+      "source": "https://www.bilibili.com/video/BV18W421N7Yz",
+      "pop": "高",
+      "rel": [
+        "曼多拉"
+      ]
+    },
+    {
+      "zh": "局外人玩梗",
+      "linyu": "局外人玩梗",
+      "alias": "状况外",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "不懂梗的人被拉进玩梗现场，真实困惑更有传播力。",
+      "source": "https://ent.sina.cn/2026-11-15/detail-iniyucer3564209.d.html",
+      "pop": "中",
+      "rel": [
+        "陈瑶"
+      ]
+    },
+    {
+      "zh": "摸仙堡女王",
+      "linyu": "摸仙堡女王",
+      "alias": "魔仙堡女王",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "2026 年直播里被喊出来的称呼，该 IP 又一次公共回流。",
+      "source": "https://ent.sina.cn/2026-11-14/detail-iniytnhv2628271.d.html",
+      "pop": "中",
+      "rel": [
+        "陈瑶"
+      ]
+    },
+    {
+      "zh": "摸仙潜质",
+      "linyu": "摸仙潜质",
+      "alias": "老贺的潜质",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "二创里自夸「有摸仙潜质」的句式，用于自荐。",
+      "source": "https://www.bilibili.com/video/BV1CzEV6ZEui",
+      "pop": "低",
+      "rel": [
+        "摸仙堡"
+      ]
+    },
+    {
+      "zh": "摸仙敬仰",
+      "linyu": "摸仙敬仰",
+      "alias": "再收到敬仰",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "反讽「没资格再收到敬仰」，多见于二创台词。",
+      "source": "https://www.bilibili.com/video/BV1CzEV6ZEui",
+      "pop": "低",
+      "rel": [
+        "摸仙堡"
+      ]
+    },
+    {
+      "zh": "摸鱼事务所",
+      "linyu": "摸鱼事务所",
+      "alias": "摸仙｜摸鱼",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "把「摸仙」与「摸鱼」并列的文字游戏。",
+      "source": "https://www.bilibili.com/video/BV1EgRGBiEwV",
+      "pop": "低",
+      "rel": [
+        "摸仙"
+      ]
+    },
+    {
+      "zh": "摸仙普通话丢失",
+      "linyu": "摸仙普通话丢失",
+      "alias": "把普通话丢弃",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "为学摸仙堡口音主动放弃标准音的自嘲说法。",
+      "source": "https://www.bilibili.com/video/BV1CzEV6ZEui",
+      "pop": "低",
+      "rel": [
+        "摸仙堡口音"
+      ]
+    },
+    {
+      "zh": "善良的小摸仙",
+      "linyu": "善良的小摸仙",
+      "alias": "善良的小摸仙",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "用空格拉开的排版格式，B 站二创常见。",
+      "source": "https://www.bilibili.com/video/BV1cjLc6LEM9",
+      "pop": "低",
+      "rel": [
+        "摸仙"
+      ]
+    },
+    {
+      "zh": "魔仙堡联动",
+      "linyu": "摸仙堡联动",
+      "alias": "联动皮肤",
+      "slot": "巴啦啦小摸仙 / 分区",
+      "sense": "别的游戏出巴啦啦联动外观时，玩家用摸仙梗刷屏。",
+      "source": "https://www.bilibili.com/video/BV18F4m1F7sg",
+      "pop": "中",
+      "rel": [
+        "摸仙皮肤"
+      ]
+    },
+    {
+      "zh": "摸仙皮肤",
+      "linyu": "摸仙皮肤",
+      "alias": "联动外观",
+      "slot": "巴啦啦小摸仙 / 分区",
+      "sense": "泛指游戏里的巴啦啦联动外观。",
+      "source": "https://www.bilibili.com/video/BV18F4m1F7sg",
+      "pop": "低",
+      "rel": [
+        "魔仙堡联动"
+      ]
+    },
+    {
+      "zh": "摸仙上分",
+      "linyu": "摸仙上分",
+      "alias": "摸仙局",
+      "slot": "巴啦啦小摸仙 / 分区",
+      "sense": "把打游戏说成摸仙，形容操作离谱。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "低",
+      "rel": [
+        "摸仙队友"
+      ]
+    },
+    {
+      "zh": "摸仙队友",
+      "linyu": "摸仙队友",
+      "alias": "口胡队友",
+      "slot": "巴啦啦小摸仙 / 分区",
+      "sense": "形容队友操作像被摸仙堡口音附体。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "低",
+      "rel": [
+        "摸仙上分"
+      ]
+    },
+    {
+      "zh": "摸仙延迟",
+      "linyu": "摸仙延迟",
+      "alias": "卡成摸仙",
+      "slot": "巴啦啦小摸仙 / 分区",
+      "sense": "网络卡顿时自嘲「卡成摸仙」。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "低",
+      "rel": [
+        "摸仙队友"
+      ]
+    },
+    {
+      "zh": "摸仙语音包",
+      "linyu": "摸仙语音包",
+      "alias": "口音语音包",
+      "slot": "巴啦啦小摸仙 / 分区",
+      "sense": "玩家自制或期待的摸仙堡口音语音包。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "低",
+      "rel": [
+        "摸仙堡口音"
+      ]
+    },
+    {
+      "zh": "摸仙煲",
+      "linyu": "摸仙煲",
+      "alias": "摸仙堡",
+      "slot": "巴啦啦小摸仙 / 分区",
+      "sense": "把「堡」写成「煲」，更土更接地气。",
+      "source": "https://www.163.com/dy/article/EIFD2VRQ051285EO.html",
+      "pop": "低",
+      "rel": [
+        "摸仙堡"
+      ]
+    },
+    {
+      "zh": "摸仙队",
+      "linyu": "摸仙队",
+      "alias": "扎心摸仙队",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "现实里直接把「扎心摸仙」当队名，梗进入命名层的证据。",
+      "source": "https://www.bilibili.com/video/BV1j1421U7Db",
+      "pop": "低",
+      "rel": [
+        "扎心摸仙"
+      ]
+    },
+    {
+      "zh": "摸仙骑士",
+      "linyu": "摸仙骑士",
+      "alias": "摸仙骑士从入门到入土",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "把游乐的魔动枪玩法与骑士并称，专指玩枪骚操作。",
+      "source": "https://www.bilibili.com/video/BV1N4bXz2E4C",
+      "pop": "低",
+      "rel": [
+        "魔动枪"
+      ]
+    },
+    {
+      "zh": "摸仙板蓝根",
+      "linyu": "摸仙板蓝根",
+      "alias": "小摸仙板蓝根",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "UP 主昵称级别的摸仙化，形容像板蓝根一样常备。",
+      "source": "https://www.bilibili.com/video/BV1fu4y1G7L7",
+      "pop": "低",
+      "rel": [
+        "摸仙"
+      ]
+    },
+    {
+      "zh": "摸仙魔法会",
+      "linyu": "摸仙魔法会",
+      "alias": "摸仙魔法",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "把抽卡强化等玄学行为说成摸仙魔法。",
+      "source": "https://www.bilibili.com/video/BV1q7411r7GC",
+      "pop": "低",
+      "rel": [
+        "摸仙"
+      ]
+    },
+    {
+      "zh": "摸仙话rap",
+      "linyu": "摸仙话rap",
+      "alias": "摸仙话听力测试",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "把摸仙堡口音当外语听力考，rap 版语速更快。",
+      "source": "https://www.bilibili.com/video/BV1Dx411d7bw",
+      "pop": "低",
+      "rel": [
+        "摸仙话"
+      ]
+    },
+    {
+      "zh": "摸仙英语",
+      "linyu": "摸仙英语",
+      "alias": "摸仙英语主题曲",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "用英语翻唱主题曲并保留摸仙堡口音，梗的跨语言版本。",
+      "source": "https://www.bilibili.com/video/BV164411H7H5",
+      "pop": "低",
+      "rel": [
+        "摸仙堡口音"
+      ]
+    },
+    {
+      "zh": "摸仙暖王",
+      "linyu": "摸仙暖王",
+      "alias": "摸仙暖王和游乐喵子",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "换装游戏二创把女王叫「摸仙暖王」。",
+      "source": "https://www.bilibili.com/video/BV1uC411t7pn",
+      "pop": "低",
+      "rel": [
+        "魔仙女王"
+      ]
+    },
+    {
+      "zh": "摸仙女王达令",
+      "linyu": "摸仙女王达令",
+      "alias": "达令",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "把「达令」接在女王后面，亲昵化玩法。",
+      "source": "https://www.bilibili.com/video/BV154421c7JJ",
+      "pop": "低",
+      "rel": [
+        "魔仙女王"
+      ]
+    },
+    {
+      "zh": "摸仙女王月读",
+      "linyu": "摸仙女王月读",
+      "alias": "黑摸仙女王月读老师",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "把《火影》月读接到摸仙女王身上，跨作品缝合梗。",
+      "source": "https://www.bilibili.com/video/BV1Vx4y147aN",
+      "pop": "低",
+      "rel": [
+        "魔仙女王"
+      ]
+    },
+    {
+      "zh": "摸仙女王强制爱",
+      "linyu": "摸仙女王强制爱",
+      "alias": "强制爱",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "借霸总文套路写女王，反差感是笑点。",
+      "source": "https://www.bilibili.com/video/BV1S3UkBREiY",
+      "pop": "低",
+      "rel": [
+        "魔仙女王"
+      ]
+    },
+    {
+      "zh": "摸仙龟",
+      "linyu": "摸仙龟",
+      "alias": "摸仙龟迎福气",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "游戏里给龟形收集物起的外号，语音巧合。",
+      "source": "https://www.bilibili.com/video/BV1z6421g7jK",
+      "pop": "低",
+      "rel": [
+        "摸仙"
+      ]
+    },
+    {
+      "zh": "邪恶陷阱",
+      "linyu": "黑摸仙的邪恶陷阱",
+      "alias": "邪恶陷阱",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "卡牌游戏用「黑摸仙」形容控场卡组。",
+      "source": "https://www.bilibili.com/video/BV1Af4y147Ap",
+      "pop": "低",
+      "rel": [
+        "黑魔仙"
+      ]
+    },
+    {
+      "zh": "扎心摸仙预定",
+      "linyu": "扎心摸仙预定",
+      "alias": "下一届扎心摸仙",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "预言某人将成为下一个口音担当，选拔式玩梗。",
+      "source": "https://www.bilibili.com/video/BV1KK411T7pV",
+      "pop": "低",
+      "rel": [
+        "扎心摸仙"
+      ]
+    },
+    {
+      "zh": "摸仙话最标准的人",
+      "linyu": "摸仙话最标准的人",
+      "alias": "摸仙堡中摸仙话最标准",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "反向评比，实际是比谁口胡得最像。",
+      "source": "https://www.bilibili.com/video/BV1Z6HU6REkV",
+      "pop": "低",
+      "rel": [
+        "摸仙话"
+      ]
+    },
+    {
+      "zh": "妈系英雄",
+      "linyu": "妈系英雄",
+      "alias": "问候你妈妈",
+      "slot": "巴啦啦小摸仙 / 二创术语",
+      "sense": "把占星魔仙台词剪成「问候你妈妈」，封她为妈系英雄。",
+      "source": "https://www.bilibili.com/video/BV1QcYUzQEL5",
+      "pop": "低",
+      "rel": [
+        "占星魔仙"
+      ]
+    },
+    {
+      "zh": "单词篇",
+      "linyu": "单词篇",
+      "alias": "摸仙堡单词篇",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "教程第一层：单字词空耳对照，如亚子、嗲、汤狼。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "摸仙堡口音教程"
+      ]
+    },
+    {
+      "zh": "称谓篇",
+      "linyu": "称谓篇",
+      "alias": "摸仙堡称谓篇",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "教程第二层：角色名空耳对照，如游呢娃子、扎心摸仙。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "摸仙堡口音教程"
+      ]
+    },
+    {
+      "zh": "短语篇",
+      "linyu": "短语篇",
+      "alias": "摸仙堡短语篇",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "教程第三层：整句短语空耳，如要泥寡、死三铲重。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "摸仙堡口音教程"
+      ]
+    },
+    {
+      "zh": "例句篇",
+      "linyu": "例句篇",
+      "alias": "摸仙堡例句篇",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "教程第四层：长句空耳示范，最难还原。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "摸仙堡口音教程"
+      ]
+    },
+    {
+      "zh": "摸仙真题",
+      "linyu": "摸仙真题",
+      "alias": "摸仙八级真题",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "仿考试形式的空耳测试题，属二创玩法。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "低",
+      "rel": [
+        "摸仙八级"
+      ]
+    },
+    {
+      "zh": "摸仙听力测试",
+      "linyu": "摸仙听力测试",
+      "alias": "摸仙话听力",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "把口胡音频当听力题，rap 版难度最高。",
+      "source": "https://www.bilibili.com/video/BV1Dx411d7bw",
+      "pop": "中",
+      "rel": [
+        "摸仙话rap"
+      ]
+    },
+    {
+      "zh": "摸仙口音测试",
+      "linyu": "摸仙口音测试",
+      "alias": "口音测试",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "让网友自测摸仙堡口音掌握度。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "低",
+      "rel": [
+        "摸仙八级"
+      ]
+    },
+    {
+      "zh": "摸仙配音",
+      "linyu": "摸仙配音",
+      "alias": "模仿配音",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "UP 主集体模仿摸仙堡口音的配音企划。",
+      "source": "https://www.bilibili.com/video/BV1LS12zsEEp",
+      "pop": "中",
+      "rel": [
+        "摸仙堡口音"
+      ]
+    },
+    {
+      "zh": "摸仙cos",
+      "linyu": "摸仙cos",
+      "alias": "摸仙仿妆",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "cos 与仿妆区的固定选题，黑魔仙小月最出圈。",
+      "source": "https://www.bilibili.com/video/BV1eg411A7Mx",
+      "pop": "中",
+      "rel": [
+        "摸仙仿妆"
+      ]
+    },
+    {
+      "zh": "摸仙表情包",
+      "linyu": "摸仙表情包",
+      "alias": "雨女无瓜表情包",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "雨女无瓜系列表情包，2019 年社交平台的主力扩散物。",
+      "source": "https://baike.baidu.com/item/%E9%9B%A8%E5%A5%B3%E6%97%A0%E7%93%9C",
+      "pop": "高",
+      "rel": [
+        "雨女无瓜"
+      ]
+    },
+    {
+      "zh": "摸仙周边",
+      "linyu": "摸仙周边",
+      "alias": "摸仙手办",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "泛指该 IP 的周边产品，玩家晒图时的统称。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "摸仙"
+      ]
+    },
+    {
+      "zh": "魔仙堡普通话",
+      "linyu": "摸仙堡普通话",
+      "alias": "摸仙堡普通话",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "把摸仙堡口音称为「普通话」的反讽说法。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "中",
+      "rel": [
+        "摸仙堡口音"
+      ]
+    },
+    {
+      "zh": "摸仙口音教程",
+      "linyu": "摸仙口音教程",
+      "alias": "摸仙堡口音教程",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "网友整理的发音教程总称，分四层推进。",
+      "source": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948",
+      "pop": "中",
+      "rel": [
+        "单词篇",
+        "称谓篇"
+      ]
+    },
+    {
+      "zh": "摸仙语速成",
+      "linyu": "摸仙语速成",
+      "alias": "摸仙堡口音速成",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "一分钟速成类教程的统称，豆瓣版流传最广。",
+      "source": "https://www.toutiao.com/a6697183261849813511",
+      "pop": "中",
+      "rel": [
+        "摸仙口音教程"
+      ]
+    },
+    {
+      "zh": "摸仙话翻译",
+      "linyu": "摸仙话翻译",
+      "alias": "摸仙话对照",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "把摸仙话翻回标准普通话的行为。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "低",
+      "rel": [
+        "摸仙话"
+      ]
+    },
+    {
+      "zh": "摸仙梗百科",
+      "linyu": "摸仙梗百科",
+      "alias": "摸仙资料库",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "把摸仙梗做成条目化资料的说法。",
+      "source": "https://baike.baidu.com/item/%E6%91%B8%E4%BB%99/23786337",
+      "pop": "低",
+      "rel": [
+        "摸仙"
+      ]
+    },
+    {
+      "zh": "魔仙王",
+      "linyu": "摸仙王",
+      "alias": "摸仙王、魔仙堡首任王",
+      "slot": "巴啦啦小摸仙 / 角色本名",
+      "sense": "魔仙堡首任魔仙女王，只在设定里出现。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "摸仙女王"
+      ]
+    },
+    {
+      "zh": "希索娜女王",
+      "linyu": "希索娜女王",
+      "alias": "希索娜、前任女王",
+      "slot": "巴啦啦小摸仙 / 角色本名",
+      "sense": "魔仙堡前任女王，千年前大风暴时期在位。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "摸仙女王"
+      ]
+    },
+    {
+      "zh": "姬丝美莎",
+      "linyu": "姬丝美莎",
+      "alias": "姬丝美莎、女王本名",
+      "slot": "巴啦啦小摸仙 / 角色本名",
+      "sense": "现任魔仙女王的本名，剧中被点名次数极少。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "魔仙女王"
+      ]
+    },
+    {
+      "zh": "凌爸爸",
+      "linyu": "凌爸爸",
+      "alias": "美琪美雪爸爸",
+      "slot": "巴啦啦小摸仙 / 角色本名",
+      "sense": "凌家父亲，家庭线的背景角色。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "凌美琪",
+        "凌美雪"
+      ]
+    },
+    {
+      "zh": "凌妈妈",
+      "linyu": "凌妈妈",
+      "alias": "美琪美雪妈妈",
+      "slot": "巴啦啦小摸仙 / 角色本名",
+      "sense": "凌家母亲，负责日常戏份的家长角色。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "凌美琪",
+        "凌美雪"
+      ]
+    },
+    {
+      "zh": "秦老师",
+      "linyu": "秦老师",
+      "alias": "美琪美雪的班主任",
+      "slot": "巴啦啦小摸仙 / 角色本名",
+      "sense": "美琪美雪的班主任，校园线的固定配角。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "凌美琪"
+      ]
+    },
+    {
+      "zh": "李静怡",
+      "linyu": "李静怡",
+      "alias": "静怡",
+      "slot": "巴啦啦小摸仙 / 角色本名",
+      "sense": "美琪美雪的同学，手工与设计出色。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "凌美琪"
+      ]
+    },
+    {
+      "zh": "潘小圆",
+      "linyu": "潘小圆",
+      "alias": "小圆",
+      "slot": "巴啦啦小摸仙 / 角色本名",
+      "sense": "美琪美雪的同学，溜冰大赛线的角色。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "凌美雪"
+      ]
+    },
+    {
+      "zh": "陈雪芬",
+      "linyu": "陈雪芬",
+      "alias": "芬芬、芬芬妈妈女儿",
+      "slot": "巴啦啦小摸仙 / 角色本名",
+      "sense": "占星魔仙在人间对应的女儿，母女同演员。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "中",
+      "rel": [
+        "占星魔仙"
+      ]
+    },
+    {
+      "zh": "郭茵茵",
+      "linyu": "郭茵茵",
+      "alias": "茵茵",
+      "slot": "巴啦啦小摸仙 / 角色本名",
+      "sense": "破坏黑板报后被发现、又被魔法笔治愈的同学。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "凌美琪"
+      ]
+    },
+    {
+      "zh": "方珍妮",
+      "linyu": "方珍妮",
+      "alias": "珍妮",
+      "slot": "巴啦啦小摸仙 / 角色本名",
+      "sense": "严莉莉的好朋友，跟班二人组之一。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "严莉莉"
+      ]
+    },
+    {
+      "zh": "林小君",
+      "linyu": "林小君",
+      "alias": "小君",
+      "slot": "巴啦啦小摸仙 / 角色本名",
+      "sense": "严莉莉的另一位好朋友。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "严莉莉"
+      ]
+    },
+    {
+      "zh": "陈志聪",
+      "linyu": "陈志聪",
+      "alias": "志聪",
+      "slot": "巴啦啦小摸仙 / 角色本名",
+      "sense": "美琪美雪的同学，校园群像之一。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "凌美琪"
+      ]
+    },
+    {
+      "zh": "小捷",
+      "linyu": "小捷",
+      "alias": "美琪美雪的同学小捷",
+      "slot": "巴啦啦小摸仙 / 角色本名",
+      "sense": "美琪美雪的同学，出场较少的群像角色。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "凌美雪"
+      ]
+    },
+    {
+      "zh": "黄安仪",
+      "linyu": "黄安仪",
+      "alias": "美雪扮演者",
+      "slot": "巴啦啦小摸仙 / 演员",
+      "sense": "凌美雪的扮演者，剧中的粉裙小魔仙。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "中",
+      "rel": [
+        "凌美雪"
+      ]
+    },
+    {
+      "zh": "徐燕",
+      "linyu": "徐燕",
+      "alias": "春风扮演者",
+      "slot": "巴啦啦小摸仙 / 演员",
+      "sense": "魔仙女王贴身侍卫春风的扮演者。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "春风"
+      ]
+    },
+    {
+      "zh": "余璇",
+      "linyu": "余璇",
+      "alias": "秋雨扮演者",
+      "slot": "巴啦啦小摸仙 / 演员",
+      "sense": "魔仙女王贴身侍卫秋雨的扮演者。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "秋雨"
+      ]
+    },
+    {
+      "zh": "郗席曼",
+      "linyu": "郗席曼",
+      "alias": "古娜拉扮演者",
+      "slot": "巴啦啦小摸仙 / 演员",
+      "sense": "古娜拉黑暗之神的扮演者。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "古娜拉黑暗之神"
+      ]
+    },
+    {
+      "zh": "玉倪蜜",
+      "linyu": "玉倪蜜",
+      "alias": "秦老师扮演者",
+      "slot": "巴啦啦小摸仙 / 演员",
+      "sense": "秦老师的扮演者。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "秦老师"
+      ]
+    },
+    {
+      "zh": "吴木木",
+      "linyu": "吴木木",
+      "alias": "摸仙梗解说 UP 主",
+      "slot": "巴啦啦小摸仙 / 二创人物",
+      "sense": "B 站 UP 主，指出摸仙梗走红关键是「可爱和真实」。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "中",
+      "rel": [
+        "摸仙堡口音"
+      ]
+    },
+    {
+      "zh": "从前有个魔仙堡",
+      "linyu": "从前有个摸仙堡",
+      "alias": "传说有个摸仙堡",
+      "slot": "巴啦啦小摸仙 / 主题歌",
+      "sense": "主题歌首句，被改成「传说有个摸仙堡，有个女王不得了」。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "高",
+      "rel": [
+        "巴啦啦小魔仙"
+      ]
+    },
+    {
+      "zh": "巴啦啦小魔仙之漂亮宝贝",
+      "linyu": "巴啦啦小摸仙之漂亮宝贝",
+      "alias": "漂亮宝贝、第一季",
+      "slot": "巴啦啦小摸仙 / 系列",
+      "sense": "第一季正式片名，2008 年 4 月 12 日首播。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "中",
+      "rel": [
+        "巴啦啦小魔仙"
+      ]
+    },
+    {
+      "zh": "彩虹心石",
+      "linyu": "彩虹心石",
+      "alias": "第二季",
+      "slot": "巴啦啦小摸仙 / 系列",
+      "sense": "系列第二季，游乐一角改由配音演员配音。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "巴啦啦小魔仙"
+      ]
+    },
+    {
+      "zh": "奇迹舞步",
+      "linyu": "奇迹舞步",
+      "alias": "第三季",
+      "slot": "巴啦啦小摸仙 / 系列",
+      "sense": "系列第三季，真人转动画的过渡期作品。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "巴啦啦小魔仙"
+      ]
+    },
+    {
+      "zh": "梦幻旋律",
+      "linyu": "梦幻旋律",
+      "alias": "第四季",
+      "slot": "巴啦啦小摸仙 / 系列",
+      "sense": "系列第四季，动画化程度进一步加深。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "巴啦啦小魔仙"
+      ]
+    },
+    {
+      "zh": "精灵之境",
+      "linyu": "精灵之境",
+      "alias": "系列新作",
+      "slot": "巴啦啦小摸仙 / 系列",
+      "sense": "系列后续作品，游乐由杨昕燃配音。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "游乐王子"
+      ]
+    },
+    {
+      "zh": "快乐的扑满",
+      "linyu": "快乐的扑满",
+      "alias": "片尾曲",
+      "slot": "巴啦啦小摸仙 / 主题歌",
+      "sense": "第一季片尾曲，怀旧剪辑常用 BGM。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "巴啦啦小魔仙"
+      ]
+    },
+    {
+      "zh": "奥飞娱乐",
+      "linyu": "奥飞娱乐",
+      "alias": "奥飞、出品方",
+      "slot": "巴啦啦小摸仙 / 系列",
+      "sense": "该 IP 的出品公司，广东奥飞。",
+      "source": "https://baike.baidu.com/item/%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E4%B9%8B%E6%BC%82%E4%BA%AE%E5%AE%9D%E8%B4%9D/9402229",
+      "pop": "低",
+      "rel": [
+        "巴啦啦小魔仙"
+      ]
+    },
+    {
+      "zh": "摸仙堡语言",
+      "linyu": "摸仙堡语言",
+      "alias": "摸仙堡语",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "把摸仙堡口音当独立语言讨论的写法。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "中",
+      "rel": [
+        "摸仙话"
+      ]
+    },
+    {
+      "zh": "摸仙腔",
+      "linyu": "摸仙腔",
+      "alias": "摸仙口音腔调",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "指说话带摸仙堡调子，贬褒皆可。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "中",
+      "rel": [
+        "摸仙堡口音"
+      ]
+    },
+    {
+      "zh": "摸仙味",
+      "linyu": "摸仙味",
+      "alias": "摸仙味儿",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "形容一句话「很有摸仙味」，即口音到位。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "中",
+      "rel": [
+        "摸仙腔"
+      ]
+    },
+    {
+      "zh": "摸仙体",
+      "linyu": "摸仙体",
+      "alias": "摸仙文体",
+      "slot": "巴啦啦小摸仙 / 口音教程",
+      "sense": "用空耳写法整段行文的文体，多见于二创文案。",
+      "source": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038",
+      "pop": "低",
+      "rel": [
+        "摸仙话"
+      ]
     }
   ],
   "rules": [
@@ -55937,9 +58988,969 @@ window.__SEED_DATA = {
       "scene": "游戏",
       "examples": "我拉试用新款电动玩具中",
       "src": "https://www.bilibili.com/video/BV1jKyQzKEse"
+    },
+    {
+      "pattern": "与你无关",
+      "template": "雨女无瓜",
+      "note": "「与你无关」整体空耳，回怼第一句",
+      "scene": "摸仙堡口音",
+      "examples": "你为什么一直单身？雨女无瓜！；他在哪里？雨女无瓜。",
+      "src": "https://baike.baidu.com/item/%E9%9B%A8%E5%A5%B3%E6%97%A0%E7%93%9C"
+    },
+    {
+      "pattern": "要你管(?!闲事)",
+      "template": "要泥寡",
+      "note": "「要你管」空耳，比雨女无瓜更冲",
+      "scene": "摸仙堡口音",
+      "examples": "你为什么减不了肥？要泥寡！；我的事要泥寡！",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "请你有点自知之明",
+      "template": "请你有嗲至知之迷",
+      "note": "整句空耳，例句篇头号样本",
+      "scene": "摸仙堡口音",
+      "examples": "请你有点至知之迷！；请你有嗲至知之迷。",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "多管闲事",
+      "template": "剁管先事",
+      "note": "「多管闲事」空耳，常与要泥寡连用",
+      "scene": "摸仙堡口音",
+      "examples": "好好毒树，不要剁管先事；你别剁管先事。",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "死伤惨重",
+      "template": "死三铲重",
+      "note": "「死伤惨重」空耳，公认最难念顺",
+      "scene": "摸仙堡口音",
+      "examples": "魔仙堡的死三铲重，女汪也束手无策。",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "好好读书",
+      "template": "好好毒树",
+      "note": "「读书」空耳成「毒树」",
+      "scene": "摸仙堡口音",
+      "examples": "小pong友要好好毒树！",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "你住口",
+      "template": "你住吼",
+      "note": "「住口」空耳成「住吼」",
+      "scene": "摸仙堡口音",
+      "examples": "你住吼！听我讲完。",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "蛮好玩的",
+      "template": "瞒好娃惹",
+      "note": "「蛮好玩的」整句空耳，句尾加惹",
+      "scene": "摸仙堡口音",
+      "examples": "这个游戏瞒好娃惹！",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "有什么关系",
+      "template": "有什么瓜系",
+      "note": "「关系」空耳成「瓜系」，与雨女无瓜同。",
+      "scene": "摸仙堡口音",
+      "examples": "可这与我又有什么瓜系？",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "这个样子",
+      "template": "这个亚子",
+      "note": "「样子」空耳成「亚子」，后鼻音塌陷样。",
+      "scene": "摸仙堡口音",
+      "examples": "你怎么这个亚子！",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "小孩子要有小孩子的样子",
+      "template": "小pong友要有小pong友的亚子",
+      "note": "金句整句空耳，教训人专用",
+      "scene": "摸仙堡口音",
+      "examples": "小pong友就要有小pong友的亚子。",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "骑自行车",
+      "template": "骑竞车",
+      "note": "「自行车」空耳成「竞车」",
+      "scene": "摸仙堡口音",
+      "examples": "想不到你连旧的竞车也不放过。",
+      "src": "https://baike.baidu.com/item/%E9%9B%A8%E5%A5%B3%E6%97%A0%E7%93%9C"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?沙罗沙罗[—\\-－·]?小魔仙全身变",
+      "template": "巴啦啦能酿—莎罗莎罗—小摸仙全身变",
+      "note": "姐妹变身咒整条转写",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—沙罗沙罗—小魔仙全身变；巴啦啦能量沙罗沙罗小魔仙全身变。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?沙罗沙罗",
+      "template": "巴啦啦能酿—莎罗莎罗",
+      "note": "姐妹变身咒中段，只写半句也命中",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—沙罗沙罗；巴啦啦能量 沙罗沙罗。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?呼尼拉[—\\-－·]?魔仙变身",
+      "template": "巴啦啦能酿—呼尼拉—摸仙变身",
+      "note": "小蓝变身咒整条转写",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—呼尼拉—魔仙变身。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?呼尼拉",
+      "template": "巴啦啦能酿—呼尼拉",
+      "note": "小蓝变身咒中段",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—呼尼拉；巴啦啦能量 呼尼拉。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?华沙加鲁[—\\-－·]?起",
+      "template": "巴啦啦能酿—华沙加鲁—起",
+      "note": "让物体立起的咒语",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—华沙加鲁—起！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?哗(?:哗)?必(?:必)?[—\\-－·]?转移",
+      "template": "巴啦啦能酿—哗必必—转移",
+      "note": "转移咒，写法有哗哗必等变体",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—哗必必—转移。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?鸣啦呜[—\\-－·]?旋风",
+      "template": "巴啦啦能酿—鸣啦呜—旋风",
+      "note": "造风咒语",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—鸣啦呜—旋风。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?乌特(?:拉|啦)[—\\-－·]?(?:魔法鞋|魔仙力量提升)",
+      "template": "巴啦啦能酿—乌特拉—魔法鞋",
+      "note": "加速鞋咒，一词多义写法最乱",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—乌特拉—魔法鞋。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?沙罗(?:吐|鲁)[—\\-－·]?(?:动|定)",
+      "template": "巴啦啦能酿—沙罗吐—动",
+      "note": "操控物体的咒语",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—沙罗吐—动。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?他尼尼[—\\-－·]?光能量",
+      "template": "巴啦啦能酿—他尼尼—光能量",
+      "note": "光能量咒",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—他尼尼—光能量。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?突托沙[—\\-－·]?魔仙望远镜",
+      "template": "巴啦啦能酿—突托沙—摸仙望远镜",
+      "note": "望远咒",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—突托沙—魔仙望远镜。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?鲁他拉[—\\-－·]?魔仙极光",
+      "template": "巴啦啦能酿—鲁他拉—摸仙极光",
+      "note": "极光咒，视觉最华丽",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—鲁他拉—魔仙极光！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?多拉多[—\\-－·]?泡泡魔法",
+      "template": "巴啦啦能酿—多拉多—泡泡魔法",
+      "note": "泡泡困敌咒",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—多拉多—泡泡魔法。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?法(?:尼|啦)拉拉[—\\-－·]?消除之术",
+      "template": "巴啦啦能酿—法尼拉拉—消除之术",
+      "note": "消除之术，撤销魔法",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—法尼拉拉—消除之术。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?古拉罗[—\\-－·]?魔仙百宝书",
+      "template": "巴啦啦能酿—古拉罗—摸仙百宝书",
+      "note": "召唤百宝书",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—古拉罗—魔仙百宝书。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?乌他[—\\-－·]?净化",
+      "template": "巴啦啦能酿—乌他—净化",
+      "note": "高级净化咒，女王专属",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—乌他—净化。",
+      "src": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727"
+    },
+    {
+      "pattern": "古娜拉[黑]?暗?之神[—\\-－·]?呜呼啦呼[—\\-－·]?黑魔变身",
+      "template": "古娜拉黑暗之神—呜呼啦呼—黑摸变身",
+      "note": "黑魔变身整条咒语",
+      "scene": "咒语连缀",
+      "examples": "古娜拉黑暗之神—呜呼啦呼—黑魔变身！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "古娜拉[黑]?暗?之神[—\\-－·]?呼(?:呼|啦)拉[—\\-－·]?黑仙魔光",
+      "template": "古娜拉黑暗之神—呼呼拉—黑仙魔光",
+      "note": "古娜拉招牌攻击咒",
+      "scene": "咒语连缀",
+      "examples": "古娜拉黑暗之神—呼呼拉—黑仙魔光！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "古娜拉[黑]?暗?之神[—\\-－·]?竟拉拉[—\\-－·]?黑旋风",
+      "template": "古娜拉黑暗之神—竟拉拉—黑旋风",
+      "note": "小月常用攻击咒",
+      "scene": "咒语连缀",
+      "examples": "古娜拉黑暗之神—竟拉拉—黑旋风！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "古娜拉[黑]?暗?之神[—\\-－·]?呼卡拉[—\\-－·]?黑气功",
+      "template": "古娜拉黑暗之神—呼卡拉—黑气功",
+      "note": "黑气功咒，写法变体最多",
+      "scene": "咒语连缀",
+      "examples": "古娜拉黑暗之神—呼卡拉—黑气功！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "古娜拉[黑]?暗?之神[—\\-－·]?乌拉乌拉[—\\-－·]?黑魔箭",
+      "template": "古娜拉黑暗之神—乌拉乌拉—黑魔箭",
+      "note": "黑魔箭咒语",
+      "scene": "咒语连缀",
+      "examples": "古娜拉黑暗之神—乌拉乌拉—黑魔箭！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "古娜拉[黑]?暗?之神[—\\-－·]?古卡拉罗[—\\-－·]?黑暗提琴",
+      "template": "古娜拉黑暗之神—古卡拉罗—黑暗提琴",
+      "note": "严莉莉黑魔提琴召唤咒",
+      "scene": "咒语连缀",
+      "examples": "古娜拉黑暗之神—古卡拉罗—黑暗提琴。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "古娜拉[黑]?暗?之神[—\\-－·]?达(?:啦|拉)古(?:啦|拉)[—\\-－·]?黑魔传书",
+      "template": "古娜拉黑暗之神—达啦古啦—黑魔传书",
+      "note": "召唤黑魔传书",
+      "scene": "咒语连缀",
+      "examples": "古娜拉黑暗之神—达啦古啦—黑魔传书。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "古娜拉[黑]?暗?之神[—\\-－·]?多(?:嗦|素|索)拉[—\\-－·]?火焰",
+      "template": "古娜拉黑暗之神—多嗦拉—火焰",
+      "note": "黑魔火焰咒",
+      "scene": "咒语连缀",
+      "examples": "古娜拉黑暗之神—多嗦拉—火焰！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "古娜拉[黑]?暗?之神[—\\-－·]?拉沙卡拉[—\\-－·]?影子魔法",
+      "template": "古娜拉黑暗之神—拉沙卡拉—影子魔法",
+      "note": "影子魔法",
+      "scene": "咒语连缀",
+      "examples": "古娜拉黑暗之神—拉沙卡拉—影子魔法。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "古娜拉[黑]?暗?之神[—\\-－·]?彼拉呼啦[—\\-－·]?黑魔锁",
+      "template": "古娜拉黑暗之神—彼拉呼啦—黑魔锁",
+      "note": "封锁类黑魔法",
+      "scene": "咒语连缀",
+      "examples": "古娜拉黑暗之神—彼拉呼啦—黑魔锁！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "古娜拉[黑]?暗?之神[—\\-－·]?科多拉[—\\-－·]?黑动术",
+      "template": "古娜拉黑暗之神—科多拉—黑动术",
+      "note": "让物体在暗中移动",
+      "scene": "咒语连缀",
+      "examples": "古娜拉黑暗之神—科多拉—黑动术。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "古娜拉[黑]?暗?之神[—\\-－·]?扑啦啦[—\\-－·]?改变之术",
+      "template": "古娜拉黑暗之神—扑啦啦—改变之术",
+      "note": "改变外形的黑魔法",
+      "scene": "咒语连缀",
+      "examples": "古娜拉黑暗之神—扑啦啦—改变之术。",
+      "src": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727"
+    },
+    {
+      "pattern": "古娜拉[黑]?暗?之神[—\\-－·]?汉得拉[—\\-－·]?隐身",
+      "template": "古娜拉黑暗之神—汉得拉—隐身",
+      "note": "隐身咒",
+      "scene": "咒语连缀",
+      "examples": "古娜拉黑暗之神—汉得拉—隐身。",
+      "src": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727"
+    },
+    {
+      "pattern": "古娜拉[黑]?暗?之神[—\\-－·]?索多多[—\\-－·]?锁链",
+      "template": "古娜拉黑暗之神—索多多—锁链",
+      "note": "召唤黑锁链",
+      "scene": "咒语连缀",
+      "examples": "古娜拉黑暗之神—索多多—锁链！",
+      "src": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727"
+    },
+    {
+      "pattern": "古(?:多娜|他娜|他娜)[—\\-－·]?魔动枪",
+      "template": "古多娜—魔动枪",
+      "note": "游乐召唤魔动枪",
+      "scene": "咒语连缀",
+      "examples": "古多娜—魔动枪！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "古他娜[—\\-－·]?气墙",
+      "template": "古他娜—气墙",
+      "note": "游乐防御技",
+      "scene": "咒语连缀",
+      "examples": "古他娜—气墙！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "古他娜[—\\-－·]?天使之翼",
+      "template": "古他娜—天使之翼",
+      "note": "游乐飞行技",
+      "scene": "咒语连缀",
+      "examples": "古他娜—天使之翼。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "古他娜[—\\-－·]?还原光束",
+      "template": "古他娜—还原光束",
+      "note": "解咒光束",
+      "scene": "咒语连缀",
+      "examples": "古他娜—还原光束！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "滴(?:哩|里)鲁他他[—\\-－·]?双子变身",
+      "template": "滴哩鲁他他—双子变身",
+      "note": "贝贝专属变身咒",
+      "scene": "咒语连缀",
+      "examples": "滴哩鲁他他—双子变身！",
+      "src": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727"
+    },
+    {
+      "pattern": "巴(?:啦|拉)+能(?:量)?[—\\-－·]?卡多拉沙多啦[—\\-－·]?魔仙变身",
+      "template": "巴啦啦能酿—卡多拉沙多啦—摸仙变身",
+      "note": "第二部小蓝变身咒",
+      "scene": "咒语连缀",
+      "examples": "巴啦啦能量—卡多拉沙多啦—魔仙变身。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "^魔仙女王(?:殿下)?$",
+      "template": "摸仙女娃",
+      "note": "女王的空耳称谓，单独作称呼时命中",
+      "scene": "称呼",
+      "examples": "参见魔仙女王；魔仙女王殿下。",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "^游乐王子$",
+      "template": "游呢娃子",
+      "note": "游乐的空耳名，单独作称呼时命中",
+      "scene": "称呼",
+      "examples": "游乐王子来啦；我就是游乐王子。",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "^魔仙小蓝$",
+      "template": "摸仙小狼",
+      "note": "小蓝的空耳名",
+      "scene": "称呼",
+      "examples": "魔仙小蓝在吗？；魔仙小蓝来了。",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "^占星魔仙$",
+      "template": "扎心摸仙",
+      "note": "占星魔仙的空耳名",
+      "scene": "称呼",
+      "examples": "占星魔仙又扎心了。",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "^黑魔仙小月$",
+      "template": "黑摸仙小月",
+      "note": "小月的空耳名",
+      "scene": "称呼",
+      "examples": "黑魔仙小月来了，快跑。",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "^小黑魔仙$",
+      "template": "小喝喵仙",
+      "note": "严莉莉的空耳身份名",
+      "scene": "称呼",
+      "examples": "小黑魔仙变身！",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "^魔仙堡$",
+      "template": "摸仙堡",
+      "note": "地点名的空耳写法",
+      "scene": "称呼",
+      "examples": "欢迎来到魔仙堡。",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "^魔仙彩石$",
+      "template": "摸仙彩石",
+      "note": "宝物的空耳写法",
+      "scene": "称呼",
+      "examples": "我得到了魔仙彩石！",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "^玲珑(?:死了)?$",
+      "template": "李云龙",
+      "note": "玲珑的空耳名，本 IP 最出名的角色。",
+      "scene": "称呼",
+      "examples": "玲珑死了，你现在开心了吧！",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "^魔仙变身$",
+      "template": "摸仙变身",
+      "note": "变身的空耳写法",
+      "scene": "称呼",
+      "examples": "巴啦啦能量—呼尼拉—魔仙变身。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "^小魔仙全身变$",
+      "template": "小摸仙全身变",
+      "note": "姐妹变身收尾句的空耳",
+      "scene": "称呼",
+      "examples": "巴啦啦能量—沙罗沙罗—小魔仙全身变。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "^黑魔变身$",
+      "template": "黑摸变身",
+      "note": "黑魔仙变身收尾句的空耳",
+      "scene": "称呼",
+      "examples": "古娜拉黑暗之神—呜呼啦呼—黑魔变身。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "^魔仙百宝书$",
+      "template": "摸仙百宝书",
+      "note": "魔法书的空耳写法",
+      "scene": "称呼",
+      "examples": "巴啦啦能量—古拉罗—魔仙百宝书。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "^魔仙棒$",
+      "template": "摸仙棒",
+      "note": "小蓝武器的空耳写法",
+      "scene": "称呼",
+      "examples": "魔仙棒在手，随时施法。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "^魔仙竖笛$",
+      "template": "摸仙竖笛",
+      "note": "美琪武器的空耳写法",
+      "scene": "称呼",
+      "examples": "美琪吹响魔仙竖笛。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "^魔仙竖琴$",
+      "template": "摸仙竖琴",
+      "note": "美雪武器的空耳写法",
+      "scene": "称呼",
+      "examples": "美雪拨动魔仙竖琴。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "^魔仙箭$",
+      "template": "摸仙箭",
+      "note": "终极法宝的空耳写法",
+      "scene": "称呼",
+      "examples": "魔仙箭出，黑暗退散。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "^药草禁地$",
+      "template": "药草禁地",
+      "note": "禁地名的固定写法，语义不变只标分区",
+      "scene": "称呼",
+      "examples": "药草禁地不许进。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "为什么(?:你)?总是戴着面具",
+      "template": "为什么你老是戴着面具啊？雨女无瓜",
+      "note": "「雨女无瓜」名场面的问句版，可整段接。",
+      "scene": "调侃",
+      "examples": "为什么你老是戴着面具啊？——雨女无瓜。",
+      "src": "https://baike.baidu.com/item/%E9%9B%A8%E5%A5%B3%E6%97%A0%E7%93%9C"
+    },
+    {
+      "pattern": "你怎么可以这样子对她",
+      "template": "你怎么可以站对她！！！",
+      "note": "例句篇整句，三层省略压缩",
+      "scene": "调侃",
+      "examples": "你怎么可以站对她！！！",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "这跟我有什么关系",
+      "template": "这与我又有什么瓜系",
+      "note": "雨女无瓜的配套句",
+      "scene": "调侃",
+      "examples": "这与我又有什么瓜系？",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "你是不是觉得自己层次很高",
+      "template": "你这个黑魔仙的层次未免也太低了嗲",
+      "note": "例句篇嘲讽句，句尾必挂嗲",
+      "scene": "调侃",
+      "examples": "你这个黑魔仙的层次未免也太低了嗲。",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "说话可真好玩",
+      "template": "你说话可真好娃",
+      "note": "夸人有趣的摸仙说法",
+      "scene": "调侃",
+      "examples": "你说话可真好娃。",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "天天摸鱼",
+      "template": "整天摸言摸语",
+      "note": "把摸鱼说成摸言摸语，双关摸仙",
+      "scene": "调侃",
+      "examples": "你们整天摸言摸语，像什么亚子？",
+      "src": "https://www.toutiao.com/a6697183261849813511"
+    },
+    {
+      "pattern": "是我做错了什么",
+      "template": "四火做错了什么",
+      "note": "「是我」空耳成「四火」",
+      "scene": "调侃",
+      "examples": "四火做错了什么…",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "原来是她的弱点",
+      "template": "原来脱发真是她的弱迭",
+      "note": "「弱点」空耳成「弱迭」",
+      "scene": "调侃",
+      "examples": "原来脱发真是她的弱迭。",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "你怎么这个样子",
+      "template": "你怎么这个亚子",
+      "note": "「这样子」空耳成「亚子」",
+      "scene": "调侃",
+      "examples": "你怎么这个亚子！",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "不要多管闲事",
+      "template": "不要剁管先事",
+      "note": "「多管闲事」空耳",
+      "scene": "调侃",
+      "examples": "小朋友要好好毒树，不要剁管先事。",
+      "src": "https://baike.baidu.com/item/%E9%9B%A8%E5%A5%B3%E6%97%A0%E7%93%9C"
+    },
+    {
+      "pattern": "你别管我",
+      "template": "要泥寡",
+      "note": "回怼式短句",
+      "scene": "调侃",
+      "examples": "你别管我！——要泥寡！",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "我不想解释",
+      "template": "雨女无瓜",
+      "note": "把「不想解释」直接转成梗",
+      "scene": "调侃",
+      "examples": "你为什么要这样？——我不想解释。",
+      "src": "https://baike.baidu.com/item/%E9%9B%A8%E5%A5%B3%E6%97%A0%E7%93%9C"
+    },
+    {
+      "pattern": "这个也太土了",
+      "template": "这个也太摸仙了",
+      "note": "用摸仙形容土味",
+      "scene": "调侃",
+      "examples": "这个也太摸仙了嗲。",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "你听得懂吗",
+      "template": "你听得懂摸仙话吗",
+      "note": "用摸仙话形容听不懂",
+      "scene": "调侃",
+      "examples": "你听得懂摸仙话吗？",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "像什么样子",
+      "template": "像什么亚子",
+      "note": "「样子」空耳，反问句式",
+      "scene": "调侃",
+      "examples": "你们整天摸言摸语，像什么亚子？",
+      "src": "https://www.toutiao.com/a6697183261849813511"
+    },
+    {
+      "pattern": "这也太离谱了",
+      "template": "这也太摸仙了嗲",
+      "note": "用摸仙形容离谱",
+      "scene": "调侃",
+      "examples": "这也太摸仙了嗲。",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "谁是你儿子",
+      "template": "游乐是谁？我有儿子了吗",
+      "note": "2026 年直播反问名场面",
+      "scene": "调侃",
+      "examples": "游乐是谁？我有儿子了吗？",
+      "src": "https://ent.sina.cn/2026-11-15/detail-iniyucer3564209.d.html"
+    },
+    {
+      "pattern": "参见女王",
+      "template": "参见摸仙堡女王",
+      "note": "2026 年直播梗的敬语版",
+      "scene": "调侃",
+      "examples": "参见魔仙堡女王！",
+      "src": "https://ent.sina.cn/2026-11-14/detail-iniytnhv2628271.d.html"
+    },
+    {
+      "pattern": "有点像她",
+      "template": "有点像曼多拉靴靴",
+      "note": "淋语固定句式，形容气场阴狠",
+      "scene": "调侃",
+      "examples": "有点像曼多拉靴靴。",
+      "src": "https://www.bilibili.com/video/BV18W421N7Yz"
+    },
+    {
+      "pattern": "我不管了",
+      "template": "我雨女无瓜了",
+      "note": "把雨女无瓜当动词用的进阶玩法",
+      "scene": "调侃",
+      "examples": "这事我雨女无瓜了。",
+      "src": "https://baike.baidu.com/item/%E9%9B%A8%E5%A5%B3%E6%97%A0%E7%93%9C"
+    },
+    {
+      "pattern": "你在说什么",
+      "template": "你在说什么摸仙话",
+      "note": "听不懂时的调侃句",
+      "scene": "调侃",
+      "examples": "你在说什么摸仙话？",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "口音太重了",
+      "template": "这一口摸仙堡口音",
+      "note": "形容口音重",
+      "scene": "调侃",
+      "examples": "他这一口摸仙堡口音，我一个字没听懂。",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "变身吧",
+      "template": "巴啦啦能酿—莎罗莎罗—小摸仙全身变",
+      "note": "把日常「变身」接成完整咒语",
+      "scene": "场景",
+      "examples": "变身吧！；该变身了。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "黑化吧",
+      "template": "古娜拉黑暗之神—呜呼啦呼—黑摸变身",
+      "note": "把「黑化」接成黑魔法咒语",
+      "scene": "场景",
+      "examples": "黑化吧！；要黑化了。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "给我起来",
+      "template": "巴啦啦能酿—华沙加鲁—起",
+      "note": "把「起来」接成咒语",
+      "scene": "场景",
+      "examples": "给我起来！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "把门打开",
+      "template": "巴啦啦能酿—木啦啦—开",
+      "note": "把「开门」接成咒语",
+      "scene": "场景",
+      "examples": "把门打开。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "亮一点",
+      "template": "巴啦啦能酿—卡啦啦—亮",
+      "note": "把「开灯」接成咒语",
+      "scene": "场景",
+      "examples": "亮一点。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "让他停下",
+      "template": "巴啦啦能酿—他啦—停",
+      "note": "把「停下」接成咒语",
+      "scene": "场景",
+      "examples": "让他停下！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "帮我治疗一下",
+      "template": "巴啦啦能酿—拉巴拉—摸仙药粉",
+      "note": "把「治疗」接成药粉咒",
+      "scene": "场景",
+      "examples": "帮我治疗一下。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "看看远处",
+      "template": "巴啦啦能酿—突托沙—摸仙望远镜",
+      "note": "把「望远」接成咒语",
+      "scene": "场景",
+      "examples": "看看远处发生了什么。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "给我消失",
+      "template": "古娜拉黑暗之神—多鲁多—消失",
+      "note": "把「消失」接成黑魔法",
+      "scene": "场景",
+      "examples": "给我消失！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "烧起来",
+      "template": "古娜拉黑暗之神—多嗦拉—火焰",
+      "note": "把「着火」接成黑魔火焰咒",
+      "scene": "场景",
+      "examples": "烧起来！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "捆住他",
+      "template": "古娜拉黑暗之神—索多多—锁链",
+      "note": "把「捆住」接成锁链咒",
+      "scene": "场景",
+      "examples": "捆住他！",
+      "src": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727"
+    },
+    {
+      "pattern": "看不见我",
+      "template": "古娜拉黑暗之神—汉得拉—隐身",
+      "note": "把「隐身」接成咒语",
+      "scene": "场景",
+      "examples": "看不见我。",
+      "src": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727"
+    },
+    {
+      "pattern": "把攻击反弹回去",
+      "template": "古娜拉黑暗之神—利夫特—反射",
+      "note": "把「反弹」接成反射咒",
+      "scene": "场景",
+      "examples": "把攻击反弹回去！",
+      "src": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727"
+    },
+    {
+      "pattern": "别绊我",
+      "template": "古娜拉黑暗之神—莫啦啦—绊倒",
+      "note": "最不讲武德的一条黑魔法",
+      "scene": "场景",
+      "examples": "别绊我！",
+      "src": "https://mooc1.chaoxing.com/mooc-ans/nodedetailcontroller/visitnodedetail?courseId=211203902&knowledgeId=293412727"
+    },
+    {
+      "pattern": "这局纯摸仙操作",
+      "template": "这局纯摸仙操作",
+      "note": "游戏打崩时的自嘲，标分区不换词",
+      "scene": "场景",
+      "examples": "这局纯摸仙操作。",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "网卡成摸仙了",
+      "template": "网卡成摸仙了",
+      "note": "卡顿自嘲，借摸仙堡语的不流畅",
+      "scene": "场景",
+      "examples": "网卡成摸仙了。",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "求摸仙堡口音语音包",
+      "template": "求摸仙堡口音语音包",
+      "note": "二创需求句式，标分区不换词",
+      "scene": "场景",
+      "examples": "求摸仙堡口音语音包。",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "摸仙壳",
+      "template": "摸仙壳",
+      "note": "把「魔仙堡」说成「摸仙壳」的再变体，。",
+      "scene": "场景",
+      "examples": "摸仙壳的老家。",
+      "src": "https://baike.baidu.com/item/%E9%AD%94%E4%BB%99%E5%A0%A1%E5%8F%A3%E9%9F%B3/23726038"
+    },
+    {
+      "pattern": "传说有个魔仙堡有个女王不得了",
+      "template": "传说有个摸仙堡，有个女王不得了",
+      "note": "主题歌首句淋化",
+      "scene": "歌词",
+      "examples": "传说有个魔仙堡，有个女王不得了。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "传说有个魔仙堡",
+      "template": "传说有个摸仙堡",
+      "note": "主题歌首句前半",
+      "scene": "歌词",
+      "examples": "传说有个魔仙堡。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "有个女王不得了",
+      "template": "有个摸仙女娃不得了",
+      "note": "主题歌第二句",
+      "scene": "歌词",
+      "examples": "有个女王不得了。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "咒语一呼喊就展开正义的一战",
+      "template": "咒语一呼喊，就展开正义的一战",
+      "note": "主题歌原句，标点规范",
+      "scene": "歌词",
+      "examples": "咒语一呼喊，就展开正义的一战。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "我有个好提议就约定在一起",
+      "template": "我有个好提议，就约定在一起",
+      "note": "主题歌邀约句",
+      "scene": "歌词",
+      "examples": "我有个好提议，就约定在一起。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "去寻找魔法的秘密",
+      "template": "去寻找摸仙的秘密",
+      "note": "主题歌收尾意象淋化",
+      "scene": "歌词",
+      "examples": "去寻找魔法的秘密。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "从前有个魔仙堡",
+      "template": "从前有个摸仙堡",
+      "note": "主题歌另一版称呼",
+      "scene": "歌词",
+      "examples": "从前有个魔仙堡。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "快乐的扑满",
+      "template": "快乐的扑满",
+      "note": "片尾曲名，标分区不改词",
+      "scene": "歌词",
+      "examples": "片尾曲《快乐的扑满》。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "快跑",
+      "template": "巴啦啦能酿—哗必必—转移",
+      "note": "把「快跑」接成位移咒",
+      "scene": "场景",
+      "examples": "快跑！；快点跑。",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "别过来",
+      "template": "古娜拉黑暗之神—呼卡拉—黑气功",
+      "note": "把「别过来」接成黑气功",
+      "scene": "场景",
+      "examples": "别过来！",
+      "src": "https://m.aipiaxi.com/Index/post/id/94539"
+    },
+    {
+      "pattern": "把嘴闭上",
+      "template": "你住吼",
+      "note": "用「住吼」代替「闭嘴」",
+      "scene": "调侃",
+      "examples": "把嘴闭上！；你闭嘴。",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "我不理解",
+      "template": "我不理解嗲",
+      "note": "句尾挂「嗲」，摸仙堡语固定收尾",
+      "scene": "调侃",
+      "examples": "我不理解嗲。",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "你听我解释",
+      "template": "你听我解释嗲",
+      "note": "句尾挂「嗲」，示弱时用",
+      "scene": "调侃",
+      "examples": "你听我解释嗲。",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "(?<!求)求你了",
+      "template": "求你了嗲",
+      "note": "句尾挂「嗲」，撒娇版；加负向前置避免。",
+      "scene": "调侃",
+      "examples": "求你了嗲。",
+      "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
     }
   ]
 }
 ;
-window.LINYU_VERSION = "1.41.0";
-window.LINYU_CONTENT_HASH = "b648c8963a1c49a6";
+window.LINYU_VERSION = "1.42.0";
+window.LINYU_CONTENT_HASH = "0b0fab27742a1021";

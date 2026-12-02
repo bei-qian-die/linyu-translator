@@ -677,6 +677,7 @@ const extra24 = unpack((typeof require === 'function') ? require('./lore-extra24
 const extra25 = unpack((typeof require === 'function') ? require('./lore-extra25') : (typeof window !== 'undefined' ? window.LORE_EXTRA25 : {}));
 const extra26 = unpack((typeof require === 'function') ? require('./lore-extra26') : (typeof window !== 'undefined' ? window.LORE_EXTRA26 : {}));
 const extra27 = unpack((typeof require === 'function') ? require('./lore-extra27') : (typeof window !== 'undefined' ? window.LORE_EXTRA27 : {}));
+const extra28 = unpack((typeof require === 'function') ? require('./lore-extra28') : (typeof window !== 'undefined' ? window.LORE_EXTRA28 : {}));
 const COLS = {
 cards: ['term', 'type', 'meaning', 'detail', 'example', 'source', 'verify', 'hero', 'aliases', 'rel'],
 quotes: ['text', 'author', 'hero', 'src', 'scene', 'rel'],
@@ -749,7 +750,7 @@ return Object.assign({}, h, { rank: title ? zone + ' · ' + title : zone });
 });
 const allCards = uniq(
 keep(
-flashcards.concat(extraCards, extraCards2, extra3.cards, extra4.cards, extra5.cards, extra6.cards, extra7.cards, extra8.cards, extra9.cards, extra10.cards, extra11.cards, extra12.cards, extra13.cards, extra14.cards, extra15.cards, extra16.cards, extra18.cards, extra19.cards, extra20.cards, extra21.cards, extra23.cards, extra24.cards, extra25.cards, extra26.cards, extra27.cards),
+flashcards.concat(extraCards, extraCards2, extra3.cards, extra4.cards, extra5.cards, extra6.cards, extra7.cards, extra8.cards, extra9.cards, extra10.cards, extra11.cards, extra12.cards, extra13.cards, extra14.cards, extra15.cards, extra16.cards, extra18.cards, extra19.cards, extra20.cards, extra21.cards, extra23.cards, extra24.cards, extra25.cards, extra26.cards, extra27.cards, extra28.cards),
 'term',
 dropCards
 ),
@@ -757,7 +758,7 @@ dropCards
 );
 const allHeroes = uniq(
 keep(
-rezoned(heroes.concat(extraHeroes, extra3.heroes, extra4.heroes, extra5.heroes, extra7.heroes, extra8.heroes, extra9.heroes, extra10.heroes, extra11.heroes, extra12.heroes, extra13.heroes, extra14.heroes, extra15.heroes, extra16.heroes, extra18.heroes, extra19.heroes, extra20.heroes, extra21.heroes, extra23.heroes, extra24.heroes, extra25.heroes, extra26.heroes, extra27.heroes)),
+rezoned(heroes.concat(extraHeroes, extra3.heroes, extra4.heroes, extra5.heroes, extra7.heroes, extra8.heroes, extra9.heroes, extra10.heroes, extra11.heroes, extra12.heroes, extra13.heroes, extra14.heroes, extra15.heroes, extra16.heroes, extra18.heroes, extra19.heroes, extra20.heroes, extra21.heroes, extra23.heroes, extra24.heroes, extra25.heroes, extra26.heroes, extra27.heroes, extra28.heroes)),
 'name',
 extra5.dropHeroes
 ),
@@ -765,7 +766,7 @@ extra5.dropHeroes
 );
 const allQuotes = uniq(
 keep(
-quotes.concat(extraQuotes, extraQuotes2, extra3.quotes, extra4.quotes, extra5.quotes, extra6.quotes, extra7.quotes, extra8.quotes, extra9.quotes, extra10.quotes, extra11.quotes, extra12.quotes, extra13.quotes, extra14.quotes, extra15.quotes, extra16.quotes, extra18.quotes, extra19.quotes, extra20.quotes, extra21.quotes, extra23.quotes, extra24.quotes, extra25.quotes, extra26.quotes, extra27.quotes),
+quotes.concat(extraQuotes, extraQuotes2, extra3.quotes, extra4.quotes, extra5.quotes, extra6.quotes, extra7.quotes, extra8.quotes, extra9.quotes, extra10.quotes, extra11.quotes, extra12.quotes, extra13.quotes, extra14.quotes, extra15.quotes, extra16.quotes, extra18.quotes, extra19.quotes, extra20.quotes, extra21.quotes, extra23.quotes, extra24.quotes, extra25.quotes, extra26.quotes, extra27.quotes, extra28.quotes),
 'text',
 dropQuotes
 ),
@@ -871,6 +872,7 @@ const GAME_OF_ZONE = {
 守望淋锋: '守望先锋',
 淋物大战阴尸: '植物大战僵尸',
 星淋铁道: '崩坏：星穹铁道',
+巴啦啦小摸仙: '巴啦啦小魔仙',
 };
 const ROUND27_IMG_FIX = {
 可丽希亚: 'img/hero-1013.png',
@@ -1078,4 +1080,4 @@ return inferHero(quote && quote.src, QUOTE_SOURCE_HERO, __export.heroNames);
 heroSourceRules: HERO_SOURCE_RULES.map((r) => ({ hero: r.hero, pattern: String(r.re.source) })),
 };
 if (typeof module === 'object' && module.exports) module.exports = __export;
-else if (typeof window !== 'undefined') window.LORE_DATA = __export;
+else if (typeof window !== 'undefined') window.LORE_DATA = __export;
