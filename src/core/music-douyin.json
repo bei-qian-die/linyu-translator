@@ -1,7 +1,7 @@
 {
   "source": "douyin",
-  "batch": 5,
-  "collected_at": "2026-11-15",
+  "batch": 6,
+  "collected_at": "2026-12-08",
   "platforms": [
     "douyin",
     "bilibili",
@@ -7440,6 +7440,2094 @@
           "duration": 1421,
           "meme_point": "把 cupcakke 的互联网现象讲成考据向科普，弹幕边笑边记笔记",
           "music_used": "BLACKPINK - GO（ft. jiafei, cupcakKe）"
+        }
+      ]
+    },
+    {
+      "id": "yhx6_bamei_shange",
+      "source": "douyin",
+      "name": "@八妹音乐创作的原声",
+      "author": "八妹音乐",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "山歌改编",
+        "DJ",
+        "土味"
+      ],
+      "music_url": "https://www.douyin.com/music/7575320698923551539",
+      "music_id": "7575320698923551539",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "野花香 二创",
+      "usage_count": "9780",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "家花没有野花香，是个男人他都想要尝一尝……#山歌热门推送#现实版山歌#句句大实话太现实了",
+          "author": "淑雯",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7587654403948055857",
+          "aweme_id": "7587654403948055857",
+          "play_count": null,
+          "like_count": "8301",
+          "duration": 46,
+          "meme_point": "把野花香改成山歌调，「是个男人他都想尝一尝」唱得一本正经",
+          "music_used": "@八妹音乐创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_tinggeng_jiafei",
+      "source": "douyin",
+      "name": "@账号已停更勿关创作的原声",
+      "author": "账号已停更勿关",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "Jiafei",
+        "meme",
+        "剪辑"
+      ],
+      "music_url": "https://www.douyin.com/music/7451102956444732170",
+      "music_id": "7451102956444732170",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "jiafei",
+      "usage_count": "25549",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "#cupcakke #meme #jiafei #cupcakke杯糕姐 当我闺蜜变成了一只可爱的鸭子🥰",
+          "author": "Jiafei Juice",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7453015121556704570",
+          "aweme_id": "7453015121556704570",
+          "play_count": null,
+          "like_count": "179706",
+          "duration": 9,
+          "meme_point": "cupcakke 的 gulp 卡点配上 jiafei 尖叫表情，一帧一个表情包",
+          "music_used": "@账号已停更勿关创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_maowang_diwurenge",
+      "source": "douyin",
+      "name": "@猫王创作的原声",
+      "author": "猫王",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "第五人格",
+        "游戏整活",
+        "gulp"
+      ],
+      "music_url": "https://www.douyin.com/music/7421879706227182372",
+      "music_id": "7421879706227182372",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "gulp 卡点",
+      "usage_count": "3759",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "#第五人格#cupcakke #人机评论#gulp #杯糕姐",
+          "author": "猫王",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7421879871888051475",
+          "aweme_id": "7421879871888051475",
+          "play_count": null,
+          "like_count": "13217",
+          "duration": 31,
+          "meme_point": "第五人格对局里硬塞 gulp 音效，人机队友的反应比音效还离谱",
+          "music_used": "@猫王创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_sunkaxi_shili",
+      "source": "douyin",
+      "name": "@孙卡西创作的原声",
+      "author": "孙卡西",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "Jiafei",
+        "抽象",
+        "字幕"
+      ],
+      "music_url": "https://www.douyin.com/music/7424100167262571283",
+      "music_id": "7424100167262571283",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "jiafei gulp",
+      "usage_count": "8128",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "疑似失去所有的力气和手段#cupcakke #jiafei #illit",
+          "author": "致爱丽丝",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7433769847806364940",
+          "aweme_id": "7433769847806364940",
+          "play_count": null,
+          "like_count": "23270",
+          "duration": 22,
+          "meme_point": "「疑似失去所有的力气和手段」配杯糕姐表情，摆烂专用字幕模板",
+          "music_used": "@孙卡西创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "yg6_yanlili_bgm",
+      "source": "douyin",
+      "name": "严莉莉变身BGM",
+      "author": "巴啦啦小魔仙超话团长",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香+Gulp",
+      "style": [
+        "巴啦啦小魔仙",
+        "跨IP",
+        "变身"
+      ],
+      "music_url": "https://www.douyin.com/music/7079381666282834696",
+      "music_id": "7079381666282834696",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "野花香 gulp",
+      "usage_count": "1377262",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "瞧瞧这三个人 #血观音 #王夫人 #小剧场 #cupcakke #杯糕姐",
+          "author": "洋滇女王（霍尼艺术家）",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7693521272797985893",
+          "aweme_id": "7693521272797985893",
+          "play_count": null,
+          "like_count": "15065",
+          "duration": 15,
+          "meme_point": "严莉莉变身 BGM 被换成野花香×gulp，童年名场面当场变味",
+          "music_used": "严莉莉变身BGM"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_niumao_tianqi",
+      "source": "douyin",
+      "name": "@牛毛创作的原声",
+      "author": "牛毛",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "Jiafei",
+        "卡点",
+        "语病梗"
+      ],
+      "music_url": "https://www.douyin.com/music/7676766213434919716",
+      "music_id": "7676766213434919716",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "gulp 梗",
+      "usage_count": "10568",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "姐姐，今天的天气好好哦，万里晴空，乌云密布#cupcakke #杯糕姐 #jiafei #gulp #5v5",
+          "author": "谢尔玛•奎若小哥",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7680450304102291557",
+          "aweme_id": "7680450304102291557",
+          "play_count": null,
+          "like_count": "4538",
+          "duration": 9,
+          "meme_point": "「万里晴空，乌云密布」自相矛盾的文案配 gulp 三连拍",
+          "music_used": "@牛毛创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "yg6_jiafeijuice_meangirls",
+      "source": "douyin",
+      "name": "@Jiafei Juice创作的原声",
+      "author": "Jiafei Juice",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香+Gulp",
+      "style": [
+        "Jiafei",
+        "meme",
+        "缝合"
+      ],
+      "music_url": "https://www.douyin.com/music/7450730630112971572",
+      "music_id": "7450730630112971572",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "jiafei gulp",
+      "usage_count": "13",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "#meme #jiafei #meangirls #cupcakke #野花香",
+          "author": "用户592778",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7455250507695738124",
+          "aweme_id": "7455250507695738124",
+          "play_count": null,
+          "like_count": "421",
+          "duration": 7,
+          "meme_point": "野花香缝进 mean girls 台词，jiafei 式阴阳语气拉满",
+          "music_used": "@Jiafei Juice创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_liupeilin_yansi",
+      "source": "douyin",
+      "name": "@🌹刘佩琳✊🏻努力中（雅思750分）创作的原声",
+      "author": "🌹刘佩琳✊🏻努力中（雅思750分）",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "Jiafei",
+        "尖叫",
+        "抽象"
+      ],
+      "music_url": "https://www.douyin.com/music/7429947703389391625",
+      "music_id": "7429947703389391625",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "gulp 二创",
+      "usage_count": "59",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "#jiafei #cupcakke",
+          "author": "14",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7429947629271928102",
+          "aweme_id": "7429947629271928102",
+          "play_count": null,
+          "like_count": "518756",
+          "duration": 5,
+          "meme_point": "ID 自称「雅思750分」，配 jiafei 尖叫音当自嘲 BGM",
+          "music_used": "@🌹刘佩琳✊🏻努力中（雅思750分）创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_floptok_official",
+      "source": "douyin",
+      "name": "@floptok_official创作的原声",
+      "author": "floptok_official",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "floptropica",
+        "海外梗",
+        "系列"
+      ],
+      "music_url": "https://www.douyin.com/music/7456276942828931875",
+      "music_id": "7456276942828931875",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "gulp meme",
+      "usage_count": "39",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "#jiafei #cupcakke #floptropica #floptok #meme",
+          "author": "floptok_official",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7456277888724192572",
+          "aweme_id": "7456277888724192572",
+          "play_count": null,
+          "like_count": "511202",
+          "duration": 5,
+          "meme_point": "floptok 官方号把 jiafei 梗拍成连续短剧，一集一个尖叫",
+          "music_used": "@floptok_official创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_jiligulu_sanlian",
+      "source": "douyin",
+      "name": "@叽里咕噜创作的原声",
+      "author": "叽里咕噜",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "cupcakke",
+        "卡点",
+        "表情包"
+      ],
+      "music_url": "https://www.douyin.com/music/7683863329521093422",
+      "music_id": "7683863329521093422",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "gulp gulp gulp",
+      "usage_count": "2292",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "#cupcakke",
+          "author": "叽里咕噜",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7683863389840800330",
+          "aweme_id": "7683863389840800330",
+          "play_count": null,
+          "like_count": "275865",
+          "duration": 5,
+          "meme_point": "一句「叽里咕噜」正好对上 gulp 的三连拍",
+          "music_used": "@叽里咕噜创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "yhx6_shadoudongdian_zhenren",
+      "source": "douyin",
+      "name": "@啥都懂点创作的原声",
+      "author": "啥都懂点",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "Jiafei",
+        "辟谣",
+        "解说"
+      ],
+      "music_url": "https://www.douyin.com/music/7299762202070993714",
+      "music_id": "7299762202070993714",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "jiafei",
+      "usage_count": "2",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "看了这么久的jiafei，居然是个真人？？#jiafei #野花香dj #离谱 #内容启发搜索",
+          "author": "啥都懂点",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7299762118381833508",
+          "aweme_id": "7299762118381833508",
+          "play_count": null,
+          "like_count": "237575",
+          "duration": 42,
+          "meme_point": "「看了这么久 jiafei 居然是真人」的反差科普，野花香当背景音",
+          "music_used": "@啥都懂点创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "yhx6_nopeace_shishui",
+      "source": "douyin",
+      "name": "@NOPEACE创作的原声",
+      "author": "NOPEACE",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "Jiafei",
+        "科普",
+        "meme"
+      ],
+      "music_url": "https://www.douyin.com/music/7447452969417067291",
+      "music_id": "7447452969417067291",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": "14",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "#jiafei 是谁？#欧美音乐 #野花香 #meme",
+          "author": "NOPEACE",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7447452418813578537",
+          "aweme_id": "7447452418813578537",
+          "play_count": null,
+          "like_count": "211087",
+          "duration": 372,
+          "meme_point": "用野花香当 BGM 解释「jiafei 是谁」，一本正经跑题",
+          "music_used": "@NOPEACE创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "yhx6_jiafei_daihuo",
+      "source": "douyin",
+      "name": "@Jiafei带货日常创作的原声",
+      "author": "Jiafei带货日常",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "Jiafei",
+        "二创账号",
+        "表情包"
+      ],
+      "music_url": "https://www.douyin.com/music/7154714465559497503",
+      "music_id": "7154714465559497503",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "嘉菲",
+      "usage_count": "48",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "#jiafei #jiafei猫 #野花香",
+          "author": "Jiafei带货日常",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7154714442406628641",
+          "aweme_id": "7154714442406628641",
+          "play_count": null,
+          "like_count": "170038",
+          "duration": 9,
+          "meme_point": "把 jiafei 包装成带货主播，用直播口播腔念野花香歌词",
+          "music_used": "@Jiafei带货日常创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "yhx6_hunhun_oumei",
+      "source": "douyin",
+      "name": "@混混欧美圈创作的原声",
+      "author": "混混欧美圈",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "Jiafei",
+        "盘点",
+        "欧美圈"
+      ],
+      "music_url": "https://www.douyin.com/music/7297229735959350025",
+      "music_id": "7297229735959350025",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "jiafei",
+      "usage_count": "10",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "Jiafei 统领欧美圈#jiafei #野花香 #野花香dj #欧美音乐",
+          "author": "混混欧美圈",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7297229704057146639",
+          "aweme_id": "7297229704057146639",
+          "play_count": null,
+          "like_count": "132723",
+          "duration": 12,
+          "meme_point": "「Jiafei 统领欧美圈」的伪乐评腔，配野花香 DJ 版",
+          "music_used": "@混混欧美圈创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_beatlaile_xiexiu",
+      "source": "douyin",
+      "name": "@BEAT来勒创作的原声",
+      "author": "BEAT来勒",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "杯糕姐",
+        "解说",
+        "rapper"
+      ],
+      "music_url": "https://www.douyin.com/music/7650477771977689906",
+      "music_id": "7650477771977689906",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "cupcakKe",
+      "usage_count": "100",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "她是实力与抽象两开花的邪修女rapper，据说每场演唱会都能让海平面上升两米，台下只有女生和有格调的女生。#音乐 #欧美",
+          "author": "BEAT来勒",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7650477663072685348",
+          "aweme_id": "7650477663072685348",
+          "play_count": null,
+          "like_count": "120881",
+          "duration": 305,
+          "meme_point": "用「邪修女 rapper」形容 cupcakKe，正经解说配离谱比喻",
+          "music_used": "@BEAT来勒创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_choupi_junxun",
+      "source": "douyin",
+      "name": "@臭屁阿孚加多创作的原声",
+      "author": "臭屁阿孚加多",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "杯糕姐",
+        "军训梗",
+        "自嘲"
+      ],
+      "music_url": "https://www.douyin.com/music/7609932155560561423",
+      "music_id": "7609932155560561423",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "gulp 音效",
+      "usage_count": "527",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "被杯糕军训了\n#cupcakke #杯糕",
+          "author": "臭屁阿孚加多",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7609932207028699642",
+          "aweme_id": "7609932207028699642",
+          "play_count": null,
+          "like_count": "119157",
+          "duration": 19,
+          "meme_point": "「被杯糕军训了」形容被 gulp 洗脑循环一整天",
+          "music_used": "@臭屁阿孚加多创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_yaogun_floptropica",
+      "source": "douyin",
+      "name": "@摇滚女佛奥莉薇娅创作的原声",
+      "author": "摇滚女佛奥莉薇娅",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "floptropica",
+        "合集",
+        "欧美圈"
+      ],
+      "music_url": "https://www.douyin.com/music/7445615377662708491",
+      "music_id": "7445615377662708491",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "gulp meme",
+      "usage_count": "1612",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "#floptropica #cupcakke #jiafei",
+          "author": "摇滚女佛奥莉薇娅",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7445615456381062415",
+          "aweme_id": "7445615456381062415",
+          "play_count": null,
+          "like_count": "117745",
+          "duration": 7,
+          "meme_point": "floptropica 宇宙三件套打包出场，一个视频塞满三个梗",
+          "music_used": "@摇滚女佛奥莉薇娅创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_funnytings_huoni",
+      "source": "douyin",
+      "name": "@funny tings创作的原声",
+      "author": "funny tings",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "杯糕姐",
+        "演唱会",
+        "字幕梗"
+      ],
+      "music_url": "https://www.douyin.com/music/7573164685273353011",
+      "music_id": "7573164685273353011",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "cupcakKe",
+      "usage_count": "279",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "这集霍尼到没法上字幕 #杯糕姐 #cupcakke #霍尼 #演唱会",
+          "author": "funny tings",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7573164724771589875",
+          "aweme_id": "7573164724771589875",
+          "play_count": null,
+          "like_count": "115135",
+          "duration": 50,
+          "meme_point": "「霍尼到没法上字幕」成了杯糕姐现场的专用形容词",
+          "music_used": "@funny tings创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_chengan_roblox",
+      "source": "douyin",
+      "name": "@城安创作的原声",
+      "author": "城安",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "roblox",
+        "游戏",
+        "floptropica"
+      ],
+      "music_url": "https://www.douyin.com/music/7604237104167586610",
+      "music_id": "7604237104167586610",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "gulp roblox",
+      "usage_count": "63",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "凌晨3点搭乘飞往floptropica的航班全结局解说 （目前能打的）#roblox #城安 #麻辣鸡 #jiafei",
+          "author": "城安",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7604236948584107290",
+          "aweme_id": "7604236948584107290",
+          "play_count": null,
+          "like_count": "115126",
+          "duration": 441,
+          "meme_point": "把 floptropica 做成 Roblox 关卡，凌晨三点打完所有结局",
+          "music_used": "@城安创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_nbns_shenmei",
+      "source": "douyin",
+      "name": "@nbns.jy创作的原声",
+      "author": "nbns.jy",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "杯糕姐",
+        "审美梗",
+        "混剪"
+      ],
+      "music_url": "https://www.douyin.com/music/7581120719998307082",
+      "music_id": "7581120719998307082",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "gulp 字幕梗",
+      "usage_count": "509",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "#杯糕姐 #gulp #cupcakke #审美 \n#全职猎人 致歉",
+          "author": "nbns.jy",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7581120811698149812",
+          "aweme_id": "7581120811698149812",
+          "play_count": null,
+          "like_count": "114484",
+          "duration": 6,
+          "meme_point": "gulp 卡点配「审美」话题，把猎奇硬说成高级感",
+          "music_used": "@nbns.jy创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_heipaopao_shuichang",
+      "source": "douyin",
+      "name": "@黑泡泡频道创作的原声",
+      "author": "黑泡泡频道",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "杯糕姐",
+        "说唱解说",
+        "正经胡说"
+      ],
+      "music_url": "https://www.douyin.com/music/7575589783544548139",
+      "music_id": "7575589783544548139",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "cupcakKe",
+      "usage_count": "53",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "正经说唱解说！硬核女rapper杯糕姐Cupcakke.现场的水位会上涨2米？？？#rapper #杯糕姐 #cupca",
+          "author": "黑泡泡频道",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7575589838598966562",
+          "aweme_id": "7575589838598966562",
+          "play_count": null,
+          "like_count": "94653",
+          "duration": 266,
+          "meme_point": "「现场水位会上涨两米」的离谱比喻被当成正经乐评讲",
+          "music_used": "@黑泡泡频道创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_floptoker_taoli",
+      "source": "douyin",
+      "name": "@FloptokerPosay创作的原声",
+      "author": "FloptokerPosay",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "floptok",
+        "逃离学校",
+        "剧情"
+      ],
+      "music_url": "https://www.douyin.com/music/7490116585987394341",
+      "music_id": "7490116585987394341",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "gulp meme",
+      "usage_count": "28",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "#逃离学校 #cupcakke #floptok",
+          "author": "FloptokerPosay",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7490116589249973555",
+          "aweme_id": "7490116589249973555",
+          "play_count": null,
+          "like_count": "94471",
+          "duration": 8,
+          "meme_point": "floptok 剧情向二创，gulp 当逃跑 BGM，越跑越急",
+          "music_used": "@FloptokerPosay创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "yg6_niugan_manduola",
+      "source": "douyin",
+      "name": "@牛肝创作的原声",
+      "author": "牛肝",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香+Gulp",
+      "style": [
+        "双人合唱",
+        "曼多拉",
+        "缝合"
+      ],
+      "music_url": "https://www.douyin.com/music/7675222797865863955",
+      "music_id": "7675222797865863955",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "野花香 gulp",
+      "usage_count": "1291",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "#双人合唱 #双人播yyds #回森 #回森嗓艺人小赛 \n牛肝&曼多拉\n歌曲：《女孩你为何踮脚尖》",
+          "author": "gulp2gulp牛肝",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7675222869961602815",
+          "aweme_id": "7675222869961602815",
+          "play_count": null,
+          "like_count": "92121",
+          "duration": 26,
+          "meme_point": "牛肝与「曼多拉」跨 IP 对唱，野花香被唱成二人转",
+          "music_used": "@牛肝创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_dao_gulprepeat",
+      "source": "douyin",
+      "name": "@dao._.edit创作的原声",
+      "author": "dao._.edit",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "gulp",
+        "卡点",
+        "表情"
+      ],
+      "music_url": "https://www.douyin.com/music/7586021617350626086",
+      "music_id": "7586021617350626086",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "gulp gulp gulp",
+      "usage_count": "219",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "gulp🥵gulp🥵gulp🥵gulp🥵#gulp#杯糕姐 #cupcakke",
+          "author": "dao._.edit",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7586019820676926774",
+          "aweme_id": "7586019820676926774",
+          "play_count": null,
+          "like_count": "89768",
+          "duration": 63,
+          "meme_point": "一整屏 gulp 表情重复到失控，越看越像邪教现场",
+          "music_used": "@dao._.edit创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "bili6_maria_yhx",
+      "source": "bilibili",
+      "name": "Maria，但是野花香",
+      "author": "热的冰美式_",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "Maria",
+        "替换",
+        "缝合"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1NP411v7Vj",
+      "music_id": null,
+      "platform_id": "BV1NP411v7Vj",
+      "share_url": null,
+      "search_keyword": "野花香 remix",
+      "usage_count": "117853",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "Maria，但是野花香",
+          "author": "热的冰美式_",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1NP411v7Vj",
+          "aweme_id": "BV1NP411v7Vj",
+          "play_count": 117853,
+          "like_count": null,
+          "duration": 199,
+          "meme_point": "《Maria》的副歌整段换成野花香四拍，两首歌强行同调",
+          "music_used": "Maria，但是野花香"
+        }
+      ]
+    },
+    {
+      "id": "bili6_rvc_lois",
+      "source": "bilibili",
+      "name": "【AI Lois＆Q哥】野花香【RVC Cover】",
+      "author": "沙罗洲七",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "AI翻唱",
+        "RVC",
+        "游戏角色"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1fG41117w5",
+      "music_id": null,
+      "platform_id": "BV1fG41117w5",
+      "share_url": null,
+      "search_keyword": "野花香 二创",
+      "usage_count": "84765",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "【AI Lois＆Q哥】野花香【RVC Cover】",
+          "author": "沙罗洲七",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1fG41117w5",
+          "aweme_id": "BV1fG41117w5",
+          "play_count": 84765,
+          "like_count": null,
+          "duration": 193,
+          "meme_point": "用 RVC 把野花香套到游戏角色音色上，口型对不上反而更好笑",
+          "music_used": "【AI Lois＆Q哥】野花香【RVC Cover】"
+        }
+      ]
+    },
+    {
+      "id": "bili6_malaji_yanjiang",
+      "source": "bilibili",
+      "name": "麻辣鸡中文励志演讲2《野花香》",
+      "author": "姬仁洁子",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "麻辣鸡",
+        "中文配音",
+        "励志"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1Hu4y1V7CB",
+      "music_id": null,
+      "platform_id": "BV1Hu4y1V7CB",
+      "share_url": null,
+      "search_keyword": "野花香 恶搞",
+      "usage_count": "56364",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "麻辣鸡中文励志演讲2《野花香》",
+          "author": "姬仁洁子",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1Hu4y1V7CB",
+          "aweme_id": "BV1Hu4y1V7CB",
+          "play_count": 56364,
+          "like_count": null,
+          "duration": 26,
+          "meme_point": "把麻辣鸡的采访剪成「中文励志演讲」，配野花香当颁奖 BGM",
+          "music_used": "麻辣鸡中文励志演讲2《野花香》"
+        }
+      ]
+    },
+    {
+      "id": "bili6_karma_yhx",
+      "source": "bilibili",
+      "name": "Jiafei—Karma野花香",
+      "author": "LDRLand",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "Jiafei",
+        "Karma",
+        "缝合"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1CG4y187k5",
+      "music_id": null,
+      "platform_id": "BV1CG4y187k5",
+      "share_url": null,
+      "search_keyword": "jiafei 野花香",
+      "usage_count": "55314",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "Jiafei—Karma野花香",
+          "author": "LDRLand",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1CG4y187k5",
+          "aweme_id": "BV1CG4y187k5",
+          "play_count": 55314,
+          "like_count": null,
+          "duration": 34,
+          "meme_point": "Karma 的鼓点接野花香旋律，两个梗在同一拍上撞车",
+          "music_used": "Jiafei—Karma野花香"
+        }
+      ]
+    },
+    {
+      "id": "bili6_ladygaga_yhx",
+      "source": "bilibili",
+      "name": "野花香-ladygaga",
+      "author": "滨崎步资料库",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "ladygaga",
+        "AI",
+        "缝合"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1mG411j7gK",
+      "music_id": null,
+      "platform_id": "BV1mG411j7gK",
+      "share_url": null,
+      "search_keyword": "野花香 翻唱",
+      "usage_count": "50810",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "野花香-ladygaga",
+          "author": "滨崎步资料库",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1mG411j7gK",
+          "aweme_id": "BV1mG411j7gK",
+          "play_count": 50810,
+          "like_count": null,
+          "duration": 294,
+          "meme_point": "把野花香做成 ladygaga 声线，土味情话一秒变欧美大歌",
+          "music_used": "野花香-ladygaga"
+        }
+      ]
+    },
+    {
+      "id": "bili6_chasel_wangxiang",
+      "source": "bilibili",
+      "name": "Jiafei-被害妄想野花香女子（尖叫）📱👇",
+      "author": "Chasel懿辰",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "Jiafei",
+        "尖叫",
+        "小剧场"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1oN4y1v7qW",
+      "music_id": null,
+      "platform_id": "BV1oN4y1v7qW",
+      "share_url": null,
+      "search_keyword": "jiafei 野花香",
+      "usage_count": "29742",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "Jiafei-被害妄想野花香女子（尖叫）📱👇",
+          "author": "Chasel懿辰",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1oN4y1v7qW",
+          "aweme_id": "BV1oN4y1v7qW",
+          "play_count": 29742,
+          "like_count": null,
+          "duration": 94,
+          "meme_point": "「被害妄想野花香女子」人设，一开口就是尖叫",
+          "music_used": "Jiafei-被害妄想野花香女子（尖叫）📱👇"
+        }
+      ]
+    },
+    {
+      "id": "bili6_zhouyinting_fanchang",
+      "source": "bilibili",
+      "name": "【周阴婷】翻唱《野花香》，感受一下你阴的绝美高阴",
+      "author": "DogeChannel",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "周阴婷",
+        "翻唱",
+        "淋语"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1X24y1w7kW",
+      "music_id": null,
+      "platform_id": "BV1X24y1w7kW",
+      "share_url": null,
+      "search_keyword": "野花香 翻唱",
+      "usage_count": "27119",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "【周阴婷】翻唱《野花香》，感受一下你阴的绝美高阴",
+          "author": "DogeChannel",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1X24y1w7kW",
+          "aweme_id": "BV1X24y1w7kW",
+          "play_count": 27119,
+          "like_count": null,
+          "duration": 184,
+          "meme_point": "周阴婷式唱腔翻野花香，「绝美高阴」四个字写进标题",
+          "music_used": "【周阴婷】翻唱《野花香》，感受一下你阴的绝美高阴"
+        }
+      ]
+    },
+    {
+      "id": "bili6_mingchao_zhenghuo",
+      "source": "bilibili",
+      "name": "【鸣潮整活】野花香",
+      "author": "赛高尼君",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "鸣潮",
+        "游戏整活",
+        "卡点"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1zS411N7gf",
+      "music_id": null,
+      "platform_id": "BV1zS411N7gf",
+      "share_url": null,
+      "search_keyword": "野花香 卡点",
+      "usage_count": "15493",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "【鸣潮整活】野花香",
+          "author": "赛高尼君",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1zS411N7gf",
+          "aweme_id": "BV1zS411N7gf",
+          "play_count": 15493,
+          "like_count": null,
+          "duration": 85,
+          "meme_point": "鸣潮战斗画面卡野花香副歌，出招和鼓点一起落",
+          "music_used": "【鸣潮整活】野花香"
+        }
+      ]
+    },
+    {
+      "id": "bili6_diwurenge_jianjiao",
+      "source": "bilibili",
+      "name": "神奇的第五人格将尖叫婆和野花香融为一体",
+      "author": "千音依洛",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "第五人格",
+        "缝合",
+        "尖叫"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1nN4y1671z",
+      "music_id": null,
+      "platform_id": "BV1nN4y1671z",
+      "share_url": null,
+      "search_keyword": "野花香 二创",
+      "usage_count": "13301",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "神奇的第五人格将尖叫婆和野花香融为一体",
+          "author": "千音依洛",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1nN4y1671z",
+          "aweme_id": "BV1nN4y1671z",
+          "play_count": 13301,
+          "like_count": null,
+          "duration": 203,
+          "meme_point": "把「尖叫婆」和野花香焊在一起，监管者出场自带 BGM",
+          "music_used": "神奇的第五人格将尖叫婆和野花香融为一体"
+        }
+      ]
+    },
+    {
+      "id": "bili6_juequling_yhx",
+      "source": "bilibili",
+      "name": "【绝区零】野花香",
+      "author": "黄心鬼畜果",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "绝区零",
+        "鬼畜",
+        "卡点"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1Hjp7evEUh",
+      "music_id": null,
+      "platform_id": "BV1Hjp7evEUh",
+      "share_url": null,
+      "search_keyword": "野花香 鬼畜",
+      "usage_count": "9097",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "【绝区零】野花香",
+          "author": "黄心鬼畜果",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1Hjp7evEUh",
+          "aweme_id": "BV1Hjp7evEUh",
+          "play_count": 9097,
+          "like_count": null,
+          "duration": 111,
+          "meme_point": "绝区零连招剪成野花香节拍，鬼畜区标准流水线",
+          "music_used": "【绝区零】野花香"
+        }
+      ]
+    },
+    {
+      "id": "bili6_yuanyuan_shandian",
+      "source": "bilibili",
+      "name": "【魔法少女小圆】⚡野花香⚡",
+      "author": "空熠1237",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "魔法少女小圆",
+        "整活",
+        "闪电"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1u8tge3Eog",
+      "music_id": null,
+      "platform_id": "BV1u8tge3Eog",
+      "share_url": null,
+      "search_keyword": "野花香 meme",
+      "usage_count": "7874",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "【魔法少女小圆】⚡野花香⚡",
+          "author": "空熠1237",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1u8tge3Eog",
+          "aweme_id": "BV1u8tge3Eog",
+          "play_count": 7874,
+          "like_count": null,
+          "duration": 82,
+          "meme_point": "小圆变身配上「⚡野花香⚡」，魔法少女当场土味化",
+          "music_used": "【魔法少女小圆】⚡野花香⚡"
+        }
+      ]
+    },
+    {
+      "id": "bili6_wuliquankai_xielou",
+      "source": "bilibili",
+      "name": "疑似《舞力全开》2024歌曲泄露《野花香》",
+      "author": "俊俊子啦啦啦",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "舞力全开",
+        "假泄露",
+        "调侃"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1Vm4y1M78p",
+      "music_id": null,
+      "platform_id": "BV1Vm4y1M78p",
+      "share_url": null,
+      "search_keyword": "野花香 二创",
+      "usage_count": "12365",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "疑似《舞力全开》2024歌曲泄露《野花香》",
+          "author": "俊俊子啦啦啦",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1Vm4y1M78p",
+          "aweme_id": "BV1Vm4y1M78p",
+          "play_count": 12365,
+          "like_count": null,
+          "duration": 200,
+          "meme_point": "假装《舞力全开》2024 曲目泄露，把野花香 P 进官方界面",
+          "music_used": "疑似《舞力全开》2024歌曲泄露《野花香》"
+        }
+      ]
+    },
+    {
+      "id": "yg6_beirugao_pianwei",
+      "source": "bilibili",
+      "name": "【杯如糕】小魔仙片尾曲 快乐的扑say（cupcakke remix）",
+      "author": "水溶性产品",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香+Gulp",
+      "style": [
+        "巴啦啦小魔仙",
+        "杯糕",
+        "remix"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1rpbWzdEAi",
+      "music_id": null,
+      "platform_id": "BV1rpbWzdEAi",
+      "share_url": null,
+      "search_keyword": "野花香 gulp",
+      "usage_count": "733743",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "【杯如糕】小魔仙片尾曲 快乐的扑say（cupcakke remix）",
+          "author": "水溶性产品",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1rpbWzdEAi",
+          "aweme_id": "BV1rpbWzdEAi",
+          "play_count": 733743,
+          "like_count": null,
+          "duration": 69,
+          "meme_point": "小魔仙片尾曲被 cupcakke remix 成「快乐的扑say」，童年曲直接变味",
+          "music_used": "【杯如糕】小魔仙片尾曲 快乐的扑say（cupcakke remix）"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_gaobaote_gong",
+      "source": "bilibili",
+      "name": "【杯如糕】糕宝特攻主题曲（cupcakke/jiafei remix）",
+      "author": "水溶性产品",
+      "en_name": null,
+      "type": "video",
+      "tag": "Gulp",
+      "style": [
+        "主题曲",
+        "remix",
+        "缝合"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV14EkBYYE69",
+      "music_id": null,
+      "platform_id": "BV14EkBYYE69",
+      "share_url": null,
+      "search_keyword": "cupcakKe",
+      "usage_count": "654798",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "【杯如糕】糕宝特攻主题曲（cupcakke/jiafei remix）",
+          "author": "水溶性产品",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV14EkBYYE69",
+          "aweme_id": "BV14EkBYYE69",
+          "play_count": 654798,
+          "like_count": null,
+          "duration": 81,
+          "meme_point": "《糕宝特攻》主题曲用杯糕姐采样重做，片头曲变成 gulp 循环",
+          "music_used": "【杯如糕】糕宝特攻主题曲（cupcakke/jiafei remix）"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_ufo_chaoxi",
+      "source": "bilibili",
+      "name": "超强吸力！cupcakKe最新主打「UFO」MV发布",
+      "author": "on1tW2o6iX",
+      "en_name": null,
+      "type": "video",
+      "tag": "Gulp",
+      "style": [
+        "cupcakke",
+        "UFO",
+        "淋语"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1rTmcBWEGg",
+      "music_id": null,
+      "platform_id": "BV1rTmcBWEGg",
+      "share_url": null,
+      "search_keyword": "cupcakKe",
+      "usage_count": "744212",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "超强吸力！cupcakKe最新主打「UFO」MV发布",
+          "author": "on1tW2o6iX",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1rTmcBWEGg",
+          "aweme_id": "BV1rTmcBWEGg",
+          "play_count": 744212,
+          "like_count": null,
+          "duration": 163,
+          "meme_point": "标题直接写「超强吸力」，淋语式形容套在 cupcakKe 新歌上",
+          "music_used": "超强吸力！cupcakKe最新主打「UFO」MV发布"
+        }
+      ]
+    },
+    {
+      "id": "yg6_jiafei_playlist",
+      "source": "bilibili",
+      "name": "Jiafei Playlist 😍💅",
+      "author": "緒方明",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香+Gulp",
+      "style": [
+        "歌单",
+        "Jiafei",
+        "循环"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1kS4y1z7bP",
+      "music_id": null,
+      "platform_id": "BV1kS4y1z7bP",
+      "share_url": null,
+      "search_keyword": "jiafei",
+      "usage_count": "999201",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "Jiafei Playlist 😍💅",
+          "author": "緒方明",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1kS4y1z7bP",
+          "aweme_id": "BV1kS4y1z7bP",
+          "play_count": 999201,
+          "like_count": null,
+          "duration": 667,
+          "meme_point": "把野花香、jiafei 尖叫、gulp 音效排成一份歌单，循环一小时",
+          "music_used": "Jiafei Playlist 😍💅"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_meme_sfx250",
+      "source": "bilibili",
+      "name": "250个meme音效合集（补档）",
+      "author": "一只野生的hn",
+      "en_name": null,
+      "type": "video",
+      "tag": "Gulp",
+      "style": [
+        "音效合集",
+        "meme",
+        "补档"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1PAfEBgESk",
+      "music_id": null,
+      "platform_id": "BV1PAfEBgESk",
+      "share_url": null,
+      "search_keyword": "gulp 音效",
+      "usage_count": "659302",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "250个meme音效合集（补档）",
+          "author": "一只野生的hn",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1PAfEBgESk",
+          "aweme_id": "BV1PAfEBgESk",
+          "play_count": 659302,
+          "like_count": null,
+          "duration": 492,
+          "meme_point": "250 个 meme 音效打包，gulp 只是其中一排，二创素材库",
+          "music_used": "250个meme音效合集（补档）"
+        }
+      ]
+    },
+    {
+      "id": "yg6_jiafei_tongnian",
+      "source": "bilibili",
+      "name": "【Jiafei童年作】💅巴啦啦小魔仙 (Jiafei Remix) (Feat. Cupcakke)💅",
+      "author": "你的绿帽掉了",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香+Gulp",
+      "style": [
+        "巴啦啦小魔仙",
+        "Jiafei",
+        "remix"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1JkyeYEE8W",
+      "music_id": null,
+      "platform_id": "BV1JkyeYEE8W",
+      "share_url": null,
+      "search_keyword": "jiafei gulp",
+      "usage_count": "161187",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "【Jiafei童年作】💅巴啦啦小魔仙 (Jiafei Remix) (Feat. Cupcakke)💅",
+          "author": "你的绿帽掉了",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1JkyeYEE8W",
+          "aweme_id": "BV1JkyeYEE8W",
+          "play_count": 161187,
+          "like_count": null,
+          "duration": 79,
+          "meme_point": "把巴啦啦小魔仙标成「Jiafei 童年作」，正片被 remix 成野花香",
+          "music_used": "【Jiafei童年作】💅巴啦啦小魔仙 (Jiafei Remix) (Feat. Cupcakke)💅"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_lisa_rockstar",
+      "source": "bilibili",
+      "name": "LISA - ROCKSTAR (CupcakKe Remix)",
+      "author": "香焙茶道淮韵",
+      "en_name": null,
+      "type": "video",
+      "tag": "Gulp",
+      "style": [
+        "LISA",
+        "ROCKSTAR",
+        "remix"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1Q4421S7MM",
+      "music_id": null,
+      "platform_id": "BV1Q4421S7MM",
+      "share_url": null,
+      "search_keyword": "cupcakKe",
+      "usage_count": "149878",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "LISA - ROCKSTAR (CupcakKe Remix)",
+          "author": "香焙茶道淮韵",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1Q4421S7MM",
+          "aweme_id": "BV1Q4421S7MM",
+          "play_count": 149878,
+          "like_count": null,
+          "duration": 165,
+          "meme_point": "ROCKSTAR 副歌插 cupcakKe 采样，K-pop 与 gulp 强行同框",
+          "music_used": "LISA - ROCKSTAR (CupcakKe Remix)"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_iluvit_remix",
+      "source": "bilibili",
+      "name": "【杯糕姐助阵卡妹新曲】I Luv It(CupcakKe Remix)",
+      "author": "Wonder上城渚日记",
+      "en_name": null,
+      "type": "video",
+      "tag": "Gulp",
+      "style": [
+        "卡妹",
+        "I Luv It",
+        "remix"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1Jp421D76V",
+      "music_id": null,
+      "platform_id": "BV1Jp421D76V",
+      "share_url": null,
+      "search_keyword": "cupcakKe",
+      "usage_count": "130724",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "【杯糕姐助阵卡妹新曲】I Luv It(CupcakKe Remix)",
+          "author": "Wonder上城渚日记",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1Jp421D76V",
+          "aweme_id": "BV1Jp421D76V",
+          "play_count": 130724,
+          "like_count": null,
+          "duration": 64,
+          "meme_point": "卡妹新曲被杯糕姐助阵，副歌换成 gulp 三连",
+          "music_used": "【杯糕姐助阵卡妹新曲】I Luv It(CupcakKe Remix)"
+        }
+      ]
+    },
+    {
+      "id": "ne6_yhx_niuniu",
+      "source": "netease",
+      "name": "野花香 (Remix)",
+      "author": "扭扭/7妹",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "Remix",
+        "DJ"
+      ],
+      "music_url": "https://music.163.com/song?id=2731637283",
+      "music_id": "2731637283",
+      "platform_id": "2731637283",
+      "share_url": null,
+      "search_keyword": "野花香 remix",
+      "usage_count": "0",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "杯糕姐演唱世界杯主题曲",
+          "author": "美学猫猫",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1nv4y127b5",
+          "aweme_id": "BV1nv4y127b5",
+          "play_count": 1201866,
+          "like_count": null,
+          "duration": 195,
+          "meme_point": "网易云这条音源在 B 站被当作「野花香 (Remix)」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "野花香 (Remix)"
+        }
+      ]
+    },
+    {
+      "id": "ne6_yhx_pax",
+      "source": "netease",
+      "name": "野花香（Pax remix）",
+      "author": "Pax",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "Remix",
+        "DJ"
+      ],
+      "music_url": "https://music.163.com/song?id=3384812897",
+      "music_id": "3384812897",
+      "platform_id": "3384812897",
+      "share_url": null,
+      "search_keyword": "野花香 remix",
+      "usage_count": "0",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "《Poker Face》混音《野花香》 LadyGaga&jiafei",
+          "author": "xoxo小雷",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1rV411V7Fp",
+          "aweme_id": "BV1rV411V7Fp",
+          "play_count": 143921,
+          "like_count": null,
+          "duration": 60,
+          "meme_point": "网易云这条音源在 B 站被当作「野花香（Pax remix）」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "野花香（Pax remix）"
+        }
+      ]
+    },
+    {
+      "id": "ne6_yhx_dajin",
+      "source": "netease",
+      "name": "野花香 (remix: 莫斯满|老猫)",
+      "author": "DJ大金/正云",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "Remix",
+        "男声"
+      ],
+      "music_url": "https://music.163.com/song?id=2731842931",
+      "music_id": "2731842931",
+      "platform_id": "2731842931",
+      "share_url": null,
+      "search_keyword": "野花香 remix",
+      "usage_count": "0",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "【野花香】美妇Lady Gagaga真情演绎野花香，好土好上头，魔性啊",
+          "author": "野生明叔",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV11e4y1M7M1",
+          "aweme_id": "BV11e4y1M7M1",
+          "play_count": 141247,
+          "like_count": null,
+          "duration": 41,
+          "meme_point": "网易云这条音源在 B 站被当作「野花香 (remix: 莫斯满|老猫)」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "野花香 (remix: 莫斯满|老猫)"
+        }
+      ]
+    },
+    {
+      "id": "ne6_yhx_achun",
+      "source": "netease",
+      "name": "野花香 (Remix)",
+      "author": "阿纯/7妹",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "Remix",
+        "DJ"
+      ],
+      "music_url": "https://music.163.com/song?id=2731640763",
+      "music_id": "2731640763",
+      "platform_id": "2731640763",
+      "share_url": null,
+      "search_keyword": "野花香 remix",
+      "usage_count": "0",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "【阿哈TV】野花香阿哈版",
+          "author": "-不灵-",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1ksypz8EFL",
+          "aweme_id": "BV1ksypz8EFL",
+          "play_count": 327371,
+          "like_count": null,
+          "duration": 115,
+          "meme_point": "网易云这条音源在 B 站被当作「野花香 (Remix)」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "野花香 (Remix)"
+        }
+      ]
+    },
+    {
+      "id": "ne6_yhx_azhe",
+      "source": "netease",
+      "name": "野花香（DJ版）",
+      "author": "DJ阿哲",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版",
+        "加速"
+      ],
+      "music_url": "https://music.163.com/song?id=3389827607",
+      "music_id": "3389827607",
+      "platform_id": "3389827607",
+      "share_url": null,
+      "search_keyword": "野花香 DJ",
+      "usage_count": "0",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "我把野花香投到吾悦广场了？",
+          "author": "-不灵-",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1dAyfznEEk",
+          "aweme_id": "BV1dAyfznEEk",
+          "play_count": 498713,
+          "like_count": null,
+          "duration": 115,
+          "meme_point": "网易云这条音源在 B 站被当作「野花香（DJ版）」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "野花香（DJ版）"
+        }
+      ]
+    },
+    {
+      "id": "ne6_yhx_jianana",
+      "source": "netease",
+      "name": "野花香 （DJ佳娜娜版）",
+      "author": "博营",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版",
+        "广场舞"
+      ],
+      "music_url": "https://music.163.com/song?id=2160868800",
+      "music_id": "2160868800",
+      "platform_id": "2160868800",
+      "share_url": null,
+      "search_keyword": "野花香 DJ",
+      "usage_count": "0",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "理会人直播外放hanni的野花香翻唱",
+          "author": "yuzhong面包熊",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1xp4y1m7CQ",
+          "aweme_id": "BV1xp4y1m7CQ",
+          "play_count": 192944,
+          "like_count": null,
+          "duration": 25,
+          "meme_point": "网易云这条音源在 B 站被当作「野花香 （DJ佳娜娜版）」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "野花香 （DJ佳娜娜版）"
+        }
+      ]
+    },
+    {
+      "id": "ne6_yhx_anerchen",
+      "source": "netease",
+      "name": "野花香 (DJ版)",
+      "author": "安儿陈/老猫",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版",
+        "男女对唱"
+      ],
+      "music_url": "https://music.163.com/song?id=3368520225",
+      "music_id": "3368520225",
+      "platform_id": "3368520225",
+      "share_url": null,
+      "search_keyword": "野花香 DJ",
+      "usage_count": "0",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "POV：你第一次去看杯糕演唱会‼️",
+          "author": "FUNNY-ANIMALS",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1L4421o7ce",
+          "aweme_id": "BV1L4421o7ce",
+          "play_count": 747230,
+          "like_count": null,
+          "duration": 145,
+          "meme_point": "网易云这条音源在 B 站被当作「野花香 (DJ版)」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "野花香 (DJ版)"
+        }
+      ]
+    },
+    {
+      "id": "ne6_yhx_chengxuexun",
+      "source": "netease",
+      "name": "野花香(男人合唱DJ何鹏版)",
+      "author": "成学迅/老猫",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版",
+        "男声合唱"
+      ],
+      "music_url": "https://music.163.com/song?id=3386641943",
+      "music_id": "3386641943",
+      "platform_id": "3386641943",
+      "share_url": null,
+      "search_keyword": "野花香 DJ",
+      "usage_count": "0",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "【全集/持更】jiafei越南小哥tiktok | 每次都想装作很倔强 | 野花香 | 没空忧伤原型",
+          "author": "情迷比格pizza",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV12P4y1o7NG",
+          "aweme_id": "BV12P4y1o7NG",
+          "play_count": 133951,
+          "like_count": null,
+          "duration": 285,
+          "meme_point": "网易云这条音源在 B 站被当作「野花香(男人合唱DJ何鹏版)」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "野花香(男人合唱DJ何鹏版)"
+        }
+      ]
+    },
+    {
+      "id": "ne6_yhx_huishouzhan",
+      "source": "netease",
+      "name": "野花回收站 (野花香X情绪回收站)（feat.失落花园_ / 69-西伯利亚大土豆 remix）",
+      "author": "西伯利亚大土豆",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "缝合",
+        "Remix",
+        "情绪回收站"
+      ],
+      "music_url": "https://music.163.com/song?id=3404744619",
+      "music_id": "3404744619",
+      "platform_id": "3404744619",
+      "share_url": null,
+      "search_keyword": "野花香 remix",
+      "usage_count": "5",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "Jiafei-非野花哉🦊🐇",
+          "author": "Chasel懿辰",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1Rm411S7rh",
+          "aweme_id": "BV1Rm411S7rh",
+          "play_count": 431620,
+          "like_count": null,
+          "duration": 34,
+          "meme_point": "网易云这条音源在 B 站被当作「野花回收站 (野花香X情绪回收站)（feat.失落花园_ / 69-西伯利亚大土豆 remix）」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "野花回收站 (野花香X情绪回收站)（feat.失落花园_ / 69-西伯利亚大土豆 remix）"
+        }
+      ]
+    },
+    {
+      "id": "ne6_yhx_donghai",
+      "source": "netease",
+      "name": "东海帝皇野花香（私人笑声）",
+      "author": "小桐村",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "私人笑声",
+        "卡点",
+        "鬼畜"
+      ],
+      "music_url": "https://music.163.com/song?id=2126739419",
+      "music_id": "2126739419",
+      "platform_id": "2126739419",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": "57",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "Jiafei尖叫一小时",
+          "author": "緒方明",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1uL411U7XE",
+          "aweme_id": "BV1uL411U7XE",
+          "play_count": 115047,
+          "like_count": null,
+          "duration": 3613,
+          "meme_point": "网易云这条音源在 B 站被当作「东海帝皇野花香（私人笑声）」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "东海帝皇野花香（私人笑声）"
+        }
+      ]
+    },
+    {
+      "id": "ne6_jiahuayeyou_lianzi",
+      "source": "netease",
+      "name": "家花没有野花香",
+      "author": "莲子",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "山歌改编",
+        "翻唱"
+      ],
+      "music_url": "https://music.163.com/song?id=3404893588",
+      "music_id": "3404893588",
+      "platform_id": "3404893588",
+      "share_url": null,
+      "search_keyword": "家花没有野花香",
+      "usage_count": "0",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "杯糕姐CupcakKe—CPR官方MV",
+          "author": "cupcakKe_糕糕日记",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1CB4y1G7rh",
+          "aweme_id": "BV1CB4y1G7rh",
+          "play_count": 630824,
+          "like_count": null,
+          "duration": 210,
+          "meme_point": "网易云这条音源在 B 站被当作「家花没有野花香」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "家花没有野花香"
+        }
+      ]
+    },
+    {
+      "id": "ne6_jiahuayeyou_yansang",
+      "source": "netease",
+      "name": "家花没有野花香（烟嗓版）",
+      "author": "烟嗓哥",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "烟嗓版",
+        "翻唱"
+      ],
+      "music_url": "https://music.163.com/song?id=3395946988",
+      "music_id": "3395946988",
+      "platform_id": "3395946988",
+      "share_url": null,
+      "search_keyword": "家花没有野花香",
+      "usage_count": "0",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "杯糕姐-芝加哥心肺复苏现场",
+          "author": "羊驼山上羊驼酱",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1SM4y187py",
+          "aweme_id": "BV1SM4y187py",
+          "play_count": 275449,
+          "like_count": null,
+          "duration": 217,
+          "meme_point": "网易云这条音源在 B 站被当作「家花没有野花香（烟嗓版）」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "家花没有野花香（烟嗓版）"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_moonwalk",
+      "source": "netease",
+      "name": "Moonwalk",
+      "author": "CupcakKe",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "Gulp 原曲",
+        "Moonwalk",
+        "cupcakKe"
+      ],
+      "music_url": "https://music.163.com/song?id=1847901477",
+      "music_id": "1847901477",
+      "platform_id": "1847901477",
+      "share_url": null,
+      "search_keyword": "Moonwalk cupcakKe",
+      "usage_count": "1838",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "【cupcakKe】杯糕姐cupcakKe演唱米奇妙妙屋主题曲",
+          "author": "账号已注销",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1K34y1W7SK",
+          "aweme_id": "BV1K34y1W7SK",
+          "play_count": 429373,
+          "like_count": null,
+          "duration": 80,
+          "meme_point": "网易云这条音源在 B 站被当作「Moonwalk」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "Moonwalk"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_moonwalk_sped",
+      "source": "netease",
+      "name": "Moonwalk（Sped Version）",
+      "author": "KKK",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "加速版",
+        "Sped"
+      ],
+      "music_url": "https://music.163.com/song?id=2746861703",
+      "music_id": "2746861703",
+      "platform_id": "2746861703",
+      "share_url": null,
+      "search_keyword": "Moonwalk cupcakKe",
+      "usage_count": "5044",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "jiafei美学尖叫原视频",
+          "author": "账号已注销",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV19m4y1K7KB",
+          "aweme_id": "BV19m4y1K7KB",
+          "play_count": 546076,
+          "like_count": null,
+          "duration": 11,
+          "meme_point": "网易云这条音源在 B 站被当作「Moonwalk（Sped Version）」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "Moonwalk（Sped Version）"
+        }
+      ]
+    },
+    {
+      "id": "gulp6_moonwalk_deephouse",
+      "source": "netease",
+      "name": "Moonwalk（Deep House）",
+      "author": "KKK",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "Deep House",
+        "Remix"
+      ],
+      "music_url": "https://music.163.com/song?id=2746861702",
+      "music_id": "2746861702",
+      "platform_id": "2746861702",
+      "share_url": null,
+      "search_keyword": "Moonwalk cupcakKe",
+      "usage_count": "29",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "NewJiafeis的尖叫美学 - ETA Jiafei Remix M/V",
+          "author": "Waynie_7",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1894y1v7zR",
+          "aweme_id": "BV1894y1v7zR",
+          "play_count": 528828,
+          "like_count": null,
+          "duration": 217,
+          "meme_point": "网易云这条音源在 B 站被当作「Moonwalk（Deep House）」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "Moonwalk（Deep House）"
+        }
+      ]
+    },
+    {
+      "id": "yg6_ribuluo_remix",
+      "source": "netease",
+      "name": "Jiafei&CupCakke Remix - 日不落",
+      "author": "Jiafei/CupCaKKe/暮色未量",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香+Gulp",
+      "style": [
+        "缝合",
+        "Remix",
+        "日不落"
+      ],
+      "music_url": "https://music.163.com/song?id=2724142767",
+      "music_id": "2724142767",
+      "platform_id": "2724142767",
+      "share_url": null,
+      "search_keyword": "jiafei gulp",
+      "usage_count": "37",
+      "verified_at": "2026-12-08",
+      "examples": [
+        {
+          "title": "残酷的产品 - Jiafei (ft.cupcakke)",
+          "author": "Aesthetic_scream",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1CM4y1s7L2",
+          "aweme_id": "BV1CM4y1s7L2",
+          "play_count": 210051,
+          "like_count": null,
+          "duration": 55,
+          "meme_point": "网易云这条音源在 B 站被当作「Jiafei&CupCakke Remix - 日不落」的二创 BGM 使用，示例取该用法最典型的一条视频",
+          "music_used": "Jiafei&CupCakke Remix - 日不落"
         }
       ]
     }

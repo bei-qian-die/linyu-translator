@@ -59952,5 +59952,5 @@ window.__SEED_DATA = {
   ]
 }
 ;
-window.LINYU_VERSION = "1.42.0";
+window.LINYU_VERSION = "1.43.0";
 window.LINYU_CONTENT_HASH = "0b0fab27742a1021";
