@@ -1,7 +1,7 @@
 {
   "source": "douyin",
-  "batch": 6,
-  "collected_at": "2026-12-08",
+  "batch": 7,
+  "collected_at": "2026-12-14",
   "platforms": [
     "douyin",
     "bilibili",
@@ -9528,6 +9528,2308 @@
           "duration": 55,
           "meme_point": "网易云这条音源在 B 站被当作「Jiafei&CupCakke Remix - 日不落」的二创 BGM 使用，示例取该用法最典型的一条视频",
           "music_used": "Jiafei&CupCakke Remix - 日不落"
+        }
+      ]
+    },
+    {
+      "id": "bili7_bv16fcseyezu",
+      "source": "bilibili",
+      "name": "野花香但是还是会想你",
+      "author": "EdmundDZhang",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "缝合",
+        "缝合双曲",
+        "电音"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV16fcseYEzu",
+      "music_id": null,
+      "platform_id": "BV16fcseYEzu",
+      "share_url": null,
+      "search_keyword": "野花香 二创",
+      "usage_count": "1077953",
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "这位叫做Kiệt Ắk Wỷ的越南小哥，靠着一首《野花香》，在TT上迅速累积了280万粉丝！",
+          "author": "FUNNY-ANIMALS",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1mt4y187rs",
+          "aweme_id": "BV1mt4y187rs",
+          "play_count": 49211,
+          "like_count": null,
+          "duration": 114,
+          "meme_point": "这位叫做Kiệt Ắk Wỷ的越南小哥，靠着一首《野｜B 站「FUNNY-ANIMALS」用《野花香》当二创底料，播放 49211",
+          "music_used": "野花香但是还是会想你"
+        }
+      ]
+    },
+    {
+      "id": "bili7_bv13p411m7hx",
+      "source": "bilibili",
+      "name": "《Flower+ikun+野花香》",
+      "author": "悠悠球琛总",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "缝合",
+        "三曲缝合"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV13P411m7hX",
+      "music_id": null,
+      "platform_id": "BV13P411m7hX",
+      "share_url": null,
+      "search_keyword": "野花香 二创",
+      "usage_count": "932612",
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "家花哪有野花香",
+          "author": "可乐碧雪花",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1pDCvB7EqP",
+          "aweme_id": "BV1pDCvB7EqP",
+          "play_count": 47537,
+          "like_count": null,
+          "duration": 121,
+          "meme_point": "家花哪有野花香｜B 站「可乐碧雪花」用《野花香》当二创底料，播放 47537",
+          "music_used": "《Flower+ikun+野花香》"
+        }
+      ]
+    },
+    {
+      "id": "bili7_bv1je421g7wx",
+      "source": "bilibili",
+      "name": "野花香2.0",
+      "author": "莉师傅的眼睫毛",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "续作",
+        "二创"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1jE421g7wX",
+      "music_id": null,
+      "platform_id": "BV1jE421g7wX",
+      "share_url": null,
+      "search_keyword": "野花香 二创",
+      "usage_count": "340350",
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【jiafei】MOTTAI野花香（完整版）",
+          "author": "bili_280629408",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1M94y1K72g",
+          "aweme_id": "BV1M94y1K72g",
+          "play_count": 47411,
+          "like_count": null,
+          "duration": 164,
+          "meme_point": "【jiafei】MOTTAI野花香（完整版）｜B 站「bili_280629408」用《野花香》当二创底料，播放 47411",
+          "music_used": "野花香2.0"
+        }
+      ]
+    },
+    {
+      "id": "bili7_bv1xuptzpexr",
+      "source": "bilibili",
+      "name": "三gulp演绎",
+      "author": "苦莉帕好像就是苦力怕",
+      "en_name": null,
+      "type": "video",
+      "tag": "Gulp",
+      "style": [
+        "Gulp",
+        "鬼畜"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1XuPTzPEXR",
+      "music_id": null,
+      "platform_id": "BV1XuPTzPEXR",
+      "share_url": null,
+      "search_keyword": "gulp 二创",
+      "usage_count": "559428",
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【⚡补档注意⚡】gulp gulp！～♡是银角动物园欧美分区？！",
+          "author": "迪莎拉dechala",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1dDANzeEno",
+          "aweme_id": "BV1dDANzeEno",
+          "play_count": 76071,
+          "like_count": null,
+          "duration": 200,
+          "meme_point": "【⚡补档注意⚡】gulp gulp！～♡是银角动物园｜B 站「迪莎拉dechala」用Gulp 吞咽音当二创底料，播放 76071",
+          "music_used": "三gulp演绎"
+        }
+      ]
+    },
+    {
+      "id": "bili7_bv1qm1byfe4s",
+      "source": "bilibili",
+      "name": "法语版《野花香》",
+      "author": "FUNNY-ANIMALS",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "外语翻唱",
+        "空耳"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1qM1bYFE4s",
+      "music_id": null,
+      "platform_id": "BV1qM1bYFE4s",
+      "share_url": null,
+      "search_keyword": "野花香 二创",
+      "usage_count": "130199",
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【又一歌】经典《野花香》爽！这才叫音乐💃又神的舒适区💃2024.04.21",
+          "author": "秩序丶安",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1nw4m127jP",
+          "aweme_id": "BV1nw4m127jP",
+          "play_count": 43191,
+          "like_count": null,
+          "duration": 192,
+          "meme_point": "【又一歌】经典《野花香》爽！这才叫音乐💃又神的舒适｜B 站「秩序丶安」用《野花香》当二创底料，播放 43191",
+          "music_used": "法语版《野花香》"
+        }
+      ]
+    },
+    {
+      "id": "bili7_bv1di4y1h7ah",
+      "source": "bilibili",
+      "name": "野花香童谣（完整版）",
+      "author": "bili_280629408",
+      "en_name": null,
+      "type": "video",
+      "tag": "野花香",
+      "style": [
+        "Jiafei",
+        "童谣改编"
+      ],
+      "music_url": "https://www.bilibili.com/video/BV1di4y1h7ah",
+      "music_id": null,
+      "platform_id": "BV1di4y1h7ah",
+      "share_url": null,
+      "search_keyword": "野花香 二创",
+      "usage_count": "109106",
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【Afaer】野花香（毁灭和今的高音）➕鸳鸯戏（狮狮的戏腔真美）",
+          "author": "墨雪色",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1iZ421m7HA",
+          "aweme_id": "BV1iZ421m7HA",
+          "play_count": 43102,
+          "like_count": null,
+          "duration": 223,
+          "meme_point": "【Afaer】野花香（毁灭和今的高音）➕鸳鸯戏（狮狮｜B 站「墨雪色」用《野花香》当二创底料，播放 43102",
+          "music_used": "野花香童谣（完整版）"
+        }
+      ]
+    },
+    {
+      "id": "yhx7_dy_179051",
+      "source": "douyin",
+      "name": "@江西赣州小哥创作的原声",
+      "author": "江西赣州小哥",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "山歌改编",
+        "口播"
+      ],
+      "music_url": "https://www.douyin.com/music/7594962745863179051",
+      "music_id": "7594962745863179051",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "野花香 二创",
+      "usage_count": "1622",
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "这话谁在乱讲？家花没有野花香",
+          "author": "江西赣州小哥",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7594962862590908658",
+          "aweme_id": "7594962862590908658",
+          "play_count": null,
+          "like_count": "25138",
+          "duration": null,
+          "meme_point": "这话谁在乱讲？家花没有野花香｜用「@江西赣州小哥创作的原声」当底料，该音源下作品 3 条、最高点赞 25138",
+          "music_used": "@江西赣州小哥创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "yhx7_dy_878820",
+      "source": "douyin",
+      "name": "@陈勃创作的原声",
+      "author": "陈勃",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "山歌改编",
+        "翻唱"
+      ],
+      "music_url": "https://www.douyin.com/music/7594670798721878820",
+      "music_id": "7594670798721878820",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "野花香 二创",
+      "usage_count": "428",
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "家花没有野花香，这话是谁在乱讲#改编歌曲 #山歌热门推送",
+          "author": "陈勃",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7594670826403164586",
+          "aweme_id": "7594670826403164586",
+          "play_count": null,
+          "like_count": "4015",
+          "duration": null,
+          "meme_point": "家花没有野花香，这话是谁在乱讲#改编歌曲 #山歌热门推送｜用「@陈勃创作的原声」当底料，该音源下作品 3 条、最高点赞 4015",
+          "music_used": "@陈勃创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "yhx7_dy_133915",
+      "source": "douyin",
+      "name": "@往后余生平淡就好创作的原声",
+      "author": "往后余生平淡就好",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版",
+        "剪辑"
+      ],
+      "music_url": "https://www.douyin.com/music/7482374691840133915",
+      "music_id": "7482374691840133915",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "野花香 二创",
+      "usage_count": "107403",
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "请你呀来到我的身旁，让我一醉到天亮…#热门音乐🔥 #野花香 #dj #治愈系笑容 #百听不厌",
+          "author": "往后余生平淡就好",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7516736094500719930",
+          "aweme_id": "7516736094500719930",
+          "play_count": null,
+          "like_count": "4678",
+          "duration": null,
+          "meme_point": "请你呀来到我的身旁，让我一醉到天亮…#热门音乐🔥 #野花香｜用「@往后余生平淡就好创作的原声」当底料，该音源下作品 2 条、最高点赞 4678",
+          "music_used": "@往后余生平淡就好创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "yhx7_dy_595261",
+      "source": "douyin",
+      "name": "@混混欧美圈创作的原声",
+      "author": "混混欧美圈",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "Jiafei",
+        "欧美梗"
+      ],
+      "music_url": "https://www.douyin.com/music/7270148189976595261",
+      "music_id": "7270148189976595261",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "野花香 二创",
+      "usage_count": "3",
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "jiafei 你是真的火了#arianagrande #ariana #jiafei #加菲",
+          "author": "混混欧美圈",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7270148156153711906",
+          "aweme_id": "7270148156153711906",
+          "play_count": null,
+          "like_count": "113226",
+          "duration": null,
+          "meme_point": "jiafei 你是真的火了#arianagrande #ar｜用「@混混欧美圈创作的原声」当底料，该音源下作品 1 条、最高点赞 113226",
+          "music_used": "@混混欧美圈创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "yhx7_dy_111908",
+      "source": "douyin",
+      "name": "@Jiafei戴创作的原声",
+      "author": "Jiafei戴",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "Jiafei",
+        "真人模仿"
+      ],
+      "music_url": "https://www.douyin.com/music/7502723560088111908",
+      "music_id": "7502723560088111908",
+      "platform_id": null,
+      "share_url": null,
+      "search_keyword": "野花香 二创",
+      "usage_count": "135",
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "🤨🤨🤨🤨#御姐 #jiafei #随意拍 #大长腿 #气场全开",
+          "author": "Jiafei戴",
+          "type": "video",
+          "video_url": "https://www.douyin.com/video/7502723626186886426",
+          "aweme_id": "7502723626186886426",
+          "play_count": null,
+          "like_count": "106386",
+          "duration": null,
+          "meme_point": "🤨🤨🤨🤨#御姐 #jiafei #随意拍 #大长腿 ｜用「@Jiafei戴创作的原声」当底料，该音源下作品 1 条、最高点赞 106386",
+          "music_used": "@Jiafei戴创作的原声"
+        }
+      ]
+    },
+    {
+      "id": "ne7_2001418570",
+      "source": "netease",
+      "name": "野花香（DJ版）",
+      "author": "梦玲儿",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版"
+      ],
+      "music_url": "https://music.163.com/song?id=2001418570",
+      "music_id": "2001418570",
+      "platform_id": "2001418570",
+      "share_url": null,
+      "search_keyword": "野花香 DJ",
+      "usage_count": "9",
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "野花香一响，黄金万两，野花香一跳，全场倾倒！来跟我们一起 野 野 野 野花香#金润吉野花香太夯了#魔力歌先生32强 #魔力歌又给广场舞进货了 #魔力歌先生",
+          "author": "金润吉-阿润",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1Xc9NBvEq6",
+          "aweme_id": "BV1Xc9NBvEq6",
+          "play_count": 37633,
+          "like_count": null,
+          "duration": 42,
+          "meme_point": "野花香一响，黄金万两，野花香一跳，全场倾倒！来跟我们｜B 站「金润吉-阿润」用《野花香》当二创底料，播放 37633",
+          "music_used": "野花香（DJ版）"
+        }
+      ]
+    },
+    {
+      "id": "ne7_3448828473",
+      "source": "netease",
+      "name": "野花香-DJ",
+      "author": "天天開心",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版"
+      ],
+      "music_url": "https://music.163.com/song?id=3448828473",
+      "music_id": "3448828473",
+      "platform_id": "3448828473",
+      "share_url": null,
+      "search_keyword": "野花香 DJ",
+      "usage_count": "0",
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【MEIKO】【鏡音レン】THE 野の花の香り（THE野花香）完整版MV片段流出",
+          "author": "尼菲比斯",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1W3411L7pB",
+          "aweme_id": "BV1W3411L7pB",
+          "play_count": 36292,
+          "like_count": null,
+          "duration": 38,
+          "meme_point": "【MEIKO】【鏡音レン】THE 野の花の香り（TH｜B 站「尼菲比斯」用《野花香》当二创底料，播放 36292",
+          "music_used": "野花香-DJ"
+        }
+      ]
+    },
+    {
+      "id": "ne7_3396579341",
+      "source": "netease",
+      "name": "野花香(Dj版）",
+      "author": "小奶狼",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版"
+      ],
+      "music_url": "https://music.163.com/song?id=3396579341",
+      "music_id": "3396579341",
+      "platform_id": "3396579341",
+      "share_url": null,
+      "search_keyword": "野花香 DJ",
+      "usage_count": "0",
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【硬核翻唱】星穹铁道金曲《野花香》（重录版）",
+          "author": "爻玉团喵",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1WF4m1j7NR",
+          "aweme_id": "BV1WF4m1j7NR",
+          "play_count": 31912,
+          "like_count": null,
+          "duration": 111,
+          "meme_point": "【硬核翻唱】星穹铁道金曲《野花香》（重录版）｜B 站「爻玉团喵」用《野花香》当二创底料，播放 31912",
+          "music_used": "野花香(Dj版）"
+        }
+      ]
+    },
+    {
+      "id": "ne7_3395707623",
+      "source": "netease",
+      "name": "家花没有野花香",
+      "author": "DJ阿布",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://music.163.com/song?id=3395707623",
+      "music_id": "3395707623",
+      "platform_id": "3395707623",
+      "share_url": null,
+      "search_keyword": "家花没有野花香 DJ",
+      "usage_count": "0",
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【开口跪】Lady Gaga 野花香版《Bad Romance》",
+          "author": "尢里芸被淹死了",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1DG4y1b7Hf",
+          "aweme_id": "BV1DG4y1b7Hf",
+          "play_count": 31910,
+          "like_count": null,
+          "duration": 296,
+          "meme_point": "【开口跪】Lady Gaga 野花香版《Bad Ro｜B 站「尢里芸被淹死了」用《家花没有野花香》当二创底料，播放 31910",
+          "music_used": "家花没有野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_001mr2xk0istcu",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "阿宁",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/001mR2XK0ISTCU",
+      "music_id": "001mR2XK0ISTCU",
+      "platform_id": "001mR2XK0ISTCU",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【卡弥洛/银和展舰】双喜临门但野花香！给后辈一点震撼吧！",
+          "author": "Tiamo不吃馍-",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1wS421w7nJ",
+          "aweme_id": "BV1wS421w7nJ",
+          "play_count": 31830,
+          "like_count": null,
+          "duration": 194,
+          "meme_point": "【卡弥洛/银和展舰】双喜临门但野花香！给后辈一点震撼｜B 站「Tiamo不吃馍-」用《野花香》当二创底料，播放 31830",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_000megcw27ff4c",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "百灵",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/000MeGCW27FF4C",
+      "music_id": "000MeGCW27FF4C",
+      "platform_id": "000MeGCW27FF4C",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "碧梨演唱会超值版野花香",
+          "author": "鲨鲨不想再好好学习",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1fy9ZYiEbd",
+          "aweme_id": "BV1fy9ZYiEbd",
+          "play_count": 31441,
+          "like_count": null,
+          "duration": 156,
+          "meme_point": "碧梨演唱会超值版野花香｜B 站「鲨鲨不想再好好学习」用《野花香》当二创底料，播放 31441",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_0035s7ow4bxrn9",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "丹羽",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/0035S7oW4bXrN9",
+      "music_id": "0035S7oW4bXrN9",
+      "platform_id": "0035S7oW4bXrN9",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "中文歌“野花香”在tiktok走红了，老外纷纷玩梗整活",
+          "author": "威士忌today",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1JL5m6BE6E",
+          "aweme_id": "BV1JL5m6BE6E",
+          "play_count": 24224,
+          "like_count": null,
+          "duration": 73,
+          "meme_point": "中文歌“野花香”在tiktok走红了，老外纷纷玩梗整｜B 站「威士忌today」用《野花香》当二创底料，播放 24224",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_004dbfmq0mirbf",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "东方骏",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/004dbfMq0mIRBf",
+      "music_id": "004dbfMq0mIRBf",
+      "platform_id": "004dbfMq0mIRBf",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "小吉祥草王×野花香",
+          "author": "三无帅比是茕欢",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1mv4y1y7kU",
+          "aweme_id": "BV1mv4y1y7kU",
+          "play_count": 22355,
+          "like_count": null,
+          "duration": 20,
+          "meme_point": "小吉祥草王×野花香｜B 站「三无帅比是茕欢」用《野花香》当二创底料，播放 22355",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_002bo72x2lb4fl",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "虹妹",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/002bO72X2LB4FL",
+      "music_id": "002bO72X2LB4FL",
+      "platform_id": "002bO72X2LB4FL",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "老歌DJ《野花香》任何人给的安全感，都比不上自己给的安心",
+          "author": "斌斌音乐",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1Qg4y1r7H8",
+          "aweme_id": "BV1Qg4y1r7H8",
+          "play_count": 20629,
+          "like_count": null,
+          "duration": 193,
+          "meme_point": "老歌DJ《野花香》任何人给的安全感，都比不上自己给的｜B 站「斌斌音乐」用《野花香》当二创底料，播放 20629",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_001jmxem30sv5y",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "林筱",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/001jMXem30SV5Y",
+      "music_id": "001jMXem30SV5Y",
+      "platform_id": "001jMXem30SV5Y",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "[maimai自制]野花香(Haocore Mix Feat.Jiafei) Master14",
+          "author": "洛雨歌_RaukaMyrrh",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV19n4y197TV",
+          "aweme_id": "BV19n4y197TV",
+          "play_count": 19612,
+          "like_count": null,
+          "duration": 180,
+          "meme_point": "[maimai自制]野花香(Haocore Mix ｜B 站「洛雨歌_RaukaMyrrh」用《野花香》当二创底料，播放 19612",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_003wg6pf1obk6y",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "刘漫",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/003wG6PF1OBK6Y",
+      "music_id": "003wG6PF1OBK6Y",
+      "platform_id": "003wG6PF1OBK6Y",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【韵临律界】Daily天利&Roon_kun场 野花香（Haocore Mix）- Daily天利/EndCat-终猫",
+          "author": "wat_233",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1RReVeGEYG",
+          "aweme_id": "BV1RReVeGEYG",
+          "play_count": 18802,
+          "like_count": null,
+          "duration": 169,
+          "meme_point": "【韵临律界】Daily天利&Roon_kun场 野花｜B 站「wat_233」用《野花香》当二创底料，播放 18802",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_004xi7sb00mzwv",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "罗琳",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/004XI7sB00MzWv",
+      "music_id": "004XI7sB00MzWv",
+      "platform_id": "004XI7sB00MzWv",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【完整版】2025 野花香春节联欢晚会",
+          "author": "小汤SKASON",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1bXftY7E7D",
+          "aweme_id": "BV1bXftY7E7D",
+          "play_count": 18592,
+          "like_count": null,
+          "duration": 7681,
+          "meme_point": "【完整版】2025 野花香春节联欢晚会｜B 站「小汤SKASON」用《野花香》当二创底料，播放 18592",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_001swhrb45fwh1",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "梦洋",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/001SWHrB45fWH1",
+      "music_id": "001SWHrB45fWH1",
+      "platform_id": "001SWHrB45fWH1",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "金润吉 张玮 纪海星 王谦《野花香》彩排直拍",
+          "author": "梦想暴富愿望躺平",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1gjoEBCEQp",
+          "aweme_id": "BV1gjoEBCEQp",
+          "play_count": 17818,
+          "like_count": null,
+          "duration": 289,
+          "meme_point": "金润吉 张玮 纪海星 王谦《野花香》彩排直拍｜B 站「梦想暴富愿望躺平」用《野花香》当二创底料，播放 17818",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_003aic8c032uag",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "木子林",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/003aIc8c032uag",
+      "music_id": "003aIc8c032uag",
+      "platform_id": "003aIc8c032uag",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【展麟cos】野野野野～野花香～",
+          "author": "超级华为supernova",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV196421G7ts",
+          "aweme_id": "BV196421G7ts",
+          "play_count": 17438,
+          "like_count": null,
+          "duration": 31,
+          "meme_point": "【展麟cos】野野野野～野花香～｜B 站「超级华为supernova」用《野花香》当二创底料，播放 17438",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_001kxhni3nq0ur",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "清川散人",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/001kXHnI3NQ0uR",
+      "music_id": "001kXHnI3NQ0uR",
+      "platform_id": "001kXHnI3NQ0uR",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "我将发动野花香的权威了^v^",
+          "author": "恭喜本熊",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1E6F7ezEhC",
+          "aweme_id": "BV1E6F7ezEhC",
+          "play_count": 17340,
+          "like_count": null,
+          "duration": 72,
+          "meme_point": "我将发动野花香的权威了^v^｜B 站「恭喜本熊」用《野花香》当二创底料，播放 17340",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_0006yorl49uehe",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "晴雪",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/0006YOrL49UEhe",
+      "music_id": "0006YOrL49UEhe",
+      "platform_id": "0006YOrL49UEhe",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "野花香 张涛 关小飞",
+          "author": "双林の",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1ed4y1g712",
+          "aweme_id": "BV1ed4y1g712",
+          "play_count": 17259,
+          "like_count": null,
+          "duration": 416,
+          "meme_point": "野花香 张涛 关小飞｜B 站「双林の」用《野花香》当二创底料，播放 17259",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_004o73sa29nx3i",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "四王爷歌",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/004O73SA29nX3I",
+      "music_id": "004O73SA29nX3I",
+      "platform_id": "004O73SA29nX3I",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "广场舞神曲《野花香》称霸海外！老外沉迷“土嗨”，听得无法自拔！",
+          "author": "音乐猛抬头",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1bY4y1T72M",
+          "aweme_id": "BV1bY4y1T72M",
+          "play_count": 15402,
+          "like_count": null,
+          "duration": 175,
+          "meme_point": "广场舞神曲《野花香》称霸海外！老外沉迷“土嗨”，听得｜B 站「音乐猛抬头」用《野花香》当二创底料，播放 15402",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_004p3f1d1nqfie",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "文静",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/004P3f1d1NQfie",
+      "music_id": "004P3f1d1NQfie",
+      "platform_id": "004P3f1d1NQfie",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "郭门大弟子合唱郭子遗作《野花香》",
+          "author": "六个锵咚隆",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1dT4y1k7x6",
+          "aweme_id": "BV1dT4y1k7x6",
+          "play_count": 15134,
+          "like_count": null,
+          "duration": 216,
+          "meme_point": "郭门大弟子合唱郭子遗作《野花香》｜B 站「六个锵咚隆」用《野花香》当二创底料，播放 15134",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_004lijif3rjp88",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "乌兰君儿",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/004LIJif3rjP88",
+      "music_id": "004LIJif3rjP88",
+      "platform_id": "004LIJif3rjP88",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "莫斯满&老猫-- 新曲DJ《野花香》心花怒放，无限循环中！",
+          "author": "熊肚兜",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1i441197Ea",
+          "aweme_id": "BV1i441197Ea",
+          "play_count": 13751,
+          "like_count": null,
+          "duration": 193,
+          "meme_point": "莫斯满&老猫-- 新曲DJ《野花香》心花怒放，无限循｜B 站「熊肚兜」用《野花香》当二创底料，播放 13751",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_0040uxd108wf0p",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "杜红霞",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/0040UXD108wF0p",
+      "music_id": "0040UXD108wF0p",
+      "platform_id": "0040UXD108wF0p",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "家花香还是野花香！",
+          "author": "阿Cheng练饿了",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1vhK1znEjS",
+          "aweme_id": "BV1vhK1znEjS",
+          "play_count": 13086,
+          "like_count": null,
+          "duration": 11,
+          "meme_point": "家花香还是野花香！｜B 站「阿Cheng练饿了」用《野花香》当二创底料，播放 13086",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_001rl72j3jx71r",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "民歌军",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/001rL72j3jX71r",
+      "music_id": "001rL72j3jX71r",
+      "platform_id": "001rL72j3jX71r",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "家花不如野花香",
+          "author": "CH3Cl_",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1ZfzQB3ERa",
+          "aweme_id": "BV1ZfzQB3ERa",
+          "play_count": 12728,
+          "like_count": null,
+          "duration": 7,
+          "meme_point": "家花不如野花香｜B 站「CH3Cl_」用《野花香》当二创底料，播放 12728",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_00365tse0gsvc8",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "阿妹",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/00365TSE0GSvc8",
+      "music_id": "00365TSE0GSvc8",
+      "platform_id": "00365TSE0GSvc8",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "欢愉金曲《野花香》正在为您播放",
+          "author": "渡小渡Pro",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1NFHjevEhh",
+          "aweme_id": "BV1NFHjevEhh",
+          "play_count": 12195,
+          "like_count": null,
+          "duration": 17,
+          "meme_point": "欢愉金曲《野花香》正在为您播放｜B 站「渡小渡Pro」用《野花香》当二创底料，播放 12195",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_004nvtj70z4rll",
+      "source": "qqmusic",
+      "name": "野花香 (动感摇版)",
+      "author": "DJ啊宇",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版",
+        "版本变体"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/004NvTj70z4Rll",
+      "music_id": "004NvTj70z4Rll",
+      "platform_id": "004NvTj70z4Rll",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "[Phigros自制噗/天猫] 几十年后的215bpm广场舞 野花香 (Haocore Mix)[feat.jiafei] SP Lv.缴械投降",
+          "author": "Rea_cy",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1Kx4y187yQ",
+          "aweme_id": "BV1Kx4y187yQ",
+          "play_count": 11765,
+          "like_count": null,
+          "duration": 187,
+          "meme_point": "[Phigros自制噗/天猫] 几十年后的215bp｜B 站「Rea_cy」用《野花香》当二创底料，播放 11765",
+          "music_used": "野花香 (动感摇版)"
+        }
+      ]
+    },
+    {
+      "id": "qq_002f91ar0ebjbf",
+      "source": "qqmusic",
+      "name": "野花香 (DJ劲爆舞曲版)",
+      "author": "马墨染",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版",
+        "版本变体"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/002f91AR0EbjBf",
+      "music_id": "002f91AR0EbjBf",
+      "platform_id": "002f91AR0EbjBf",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "张玮组学习《野花香》舞蹈，一个个好命苦的样子#魔力歌先生",
+          "author": "鹅厂都市剧不荒",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1QgDpBrEoi",
+          "aweme_id": "BV1QgDpBrEoi",
+          "play_count": 11257,
+          "like_count": null,
+          "duration": 56,
+          "meme_point": "张玮组学习《野花香》舞蹈，一个个好命苦的样子#魔力歌｜B 站「鹅厂都市剧不荒」用《野花香》当二创底料，播放 11257",
+          "music_used": "野花香 (DJ劲爆舞曲版)"
+        }
+      ]
+    },
+    {
+      "id": "qq_000ov0ay2pomiz",
+      "source": "qqmusic",
+      "name": "野花香 (DJ版)",
+      "author": "古奈奈/DJ可可",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版",
+        "版本变体"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/000OV0aY2PomIz",
+      "music_id": "000OV0aY2PomIz",
+      "platform_id": "000OV0aY2PomIz",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "野花香哪有砸板香",
+          "author": "兑基杯",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1Yu1Gz9Ejx",
+          "aweme_id": "BV1Yu1Gz9Ejx",
+          "play_count": 11145,
+          "like_count": null,
+          "duration": 62,
+          "meme_point": "野花香哪有砸板香｜B 站「兑基杯」用《野花香》当二创底料，播放 11145",
+          "music_used": "野花香 (DJ版)"
+        }
+      ]
+    },
+    {
+      "id": "qq_002ms1wy1wca4x",
+      "source": "qqmusic",
+      "name": "野花香 (DJ弹鼓版|DJ边晓晓版)",
+      "author": "边晓晓/莫斯满",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版",
+        "版本变体"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/002MS1Wy1wCa4X",
+      "music_id": "002MS1Wy1wCa4X",
+      "platform_id": "002MS1Wy1wCa4X",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "grox的野花香",
+          "author": "小悠悠YOYO子呀",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1won364EAb",
+          "aweme_id": "BV1won364EAb",
+          "play_count": 10797,
+          "like_count": null,
+          "duration": 36,
+          "meme_point": "grox的野花香｜B 站「小悠悠YOYO子呀」用《野花香》当二创底料，播放 10797",
+          "music_used": "野花香 (DJ弹鼓版|DJ边晓晓版)"
+        }
+      ]
+    },
+    {
+      "id": "qq_004rbzz720qg2a",
+      "source": "qqmusic",
+      "name": "野花香 (DJ版)",
+      "author": "魂魄",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版",
+        "版本变体"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/004RBzZ720Qg2A",
+      "music_id": "004RBzZ720Qg2A",
+      "platform_id": "004RBzZ720Qg2A",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "魔力歌先生《野花香》一开口直接点燃全场，节奏感拉满，越听越上头！",
+          "author": "_清风_归客_",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1kFh26mECi",
+          "aweme_id": "BV1kFh26mECi",
+          "play_count": 10722,
+          "like_count": null,
+          "duration": 238,
+          "meme_point": "魔力歌先生《野花香》一开口直接点燃全场，节奏感拉满，｜B 站「_清风_归客_」用《野花香》当二创底料，播放 10722",
+          "music_used": "野花香 (DJ版)"
+        }
+      ]
+    },
+    {
+      "id": "qq_000l4irv4zhvdv",
+      "source": "qqmusic",
+      "name": "野花香-莫斯满老猫",
+      "author": "吉特巴",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/000L4irV4ZhVdV",
+      "music_id": "000L4irV4ZhVdV",
+      "platform_id": "000L4irV4ZhVdV",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【AI COVER】结缘×野花香 情歌对唱",
+          "author": "AbutterfulWorld",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1N84y1m7nm",
+          "aweme_id": "BV1N84y1m7nm",
+          "play_count": 10710,
+          "like_count": null,
+          "duration": 68,
+          "meme_point": "【AI COVER】结缘×野花香 情歌对唱｜B 站「AbutterfulWorld」用《野花香》当二创底料，播放 10710",
+          "music_used": "野花香-莫斯满老猫"
+        }
+      ]
+    },
+    {
+      "id": "qq_004axtml4qksyo",
+      "source": "qqmusic",
+      "name": "野花香 (Live)",
+      "author": "阿青",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "现场版"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/004axtML4QKsyo",
+      "music_id": "004axtML4QKsyo",
+      "platform_id": "004axtML4QKsyo",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【NCT WISH】野花香ai（riyusa）",
+          "author": "超帅牛钢筋",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1Adz1Y6EpT",
+          "aweme_id": "BV1Adz1Y6EpT",
+          "play_count": 10414,
+          "like_count": null,
+          "duration": 190,
+          "meme_point": "【NCT WISH】野花香ai（riyusa）｜B 站「超帅牛钢筋」用《野花香》当二创底料，播放 10414",
+          "music_used": "野花香 (Live)"
+        }
+      ]
+    },
+    {
+      "id": "qq_000gcgai3kmq32",
+      "source": "qqmusic",
+      "name": "野花香 (Live)",
+      "author": "陈小雅·",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "现场版"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/000GCgAI3KMq32",
+      "music_id": "000GCgAI3KMq32",
+      "platform_id": "000GCgAI3KMq32",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【Arcaea自制/jiafei金曲】 野花香 (DJ何鹏版) - 莫斯满 & 老猫 [Future 9]",
+          "author": "泽贰七",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1a84y1u7V8",
+          "aweme_id": "BV1a84y1u7V8",
+          "play_count": 9145,
+          "like_count": null,
+          "duration": 206,
+          "meme_point": "【Arcaea自制/jiafei金曲】 野花香 (D｜B 站「泽贰七」用《野花香》当二创底料，播放 9145",
+          "music_used": "野花香 (Live)"
+        }
+      ]
+    },
+    {
+      "id": "qq_003ekg9n2u5okm",
+      "source": "qqmusic",
+      "name": "野花香 (Live)",
+      "author": "菲儿",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "现场版"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/003EKG9n2u5okM",
+      "music_id": "003EKG9n2u5okM",
+      "platform_id": "003EKG9n2u5okM",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "无限大な梦の野花香",
+          "author": "闻德_",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1diC8BHEvU",
+          "aweme_id": "BV1diC8BHEvU",
+          "play_count": 8880,
+          "like_count": null,
+          "duration": 80,
+          "meme_point": "无限大な梦の野花香｜B 站「闻德_」用《野花香》当二创底料，播放 8880",
+          "music_used": "野花香 (Live)"
+        }
+      ]
+    },
+    {
+      "id": "qq_002rlrgy47xy82",
+      "source": "qqmusic",
+      "name": "野花香 (Live)",
+      "author": "高悦",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "现场版"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/002rLRGy47xY82",
+      "music_id": "002rLRGy47xY82",
+      "platform_id": "002rLRGy47xY82",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【银碳整活】当我把The feels换成The 野花香",
+          "author": "空午大大_",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV16a41187uR",
+          "aweme_id": "BV16a41187uR",
+          "play_count": 8659,
+          "like_count": null,
+          "duration": 47,
+          "meme_point": "【银碳整活】当我把The feels换成The 野花｜B 站「空午大大_」用《野花香》当二创底料，播放 8659",
+          "music_used": "野花香 (Live)"
+        }
+      ]
+    },
+    {
+      "id": "qq_00086ii81baaim",
+      "source": "qqmusic",
+      "name": "野花香 (现场版)",
+      "author": "东方骏",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "现场版",
+        "版本变体"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/00086iI81baaIM",
+      "music_id": "00086iI81baaIM",
+      "platform_id": "00086iI81baaIM",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "twice～野花香舞蹈",
+          "author": "_向承睿",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1xF411t7Gt",
+          "aweme_id": "BV1xF411t7Gt",
+          "play_count": 8303,
+          "like_count": null,
+          "duration": 10,
+          "meme_point": "twice～野花香舞蹈｜B 站「_向承睿」用《野花香》当二创底料，播放 8303",
+          "music_used": "野花香 (现场版)"
+        }
+      ]
+    },
+    {
+      "id": "qq_001zeoon0b1itl",
+      "source": "qqmusic",
+      "name": "野花香 (Live)",
+      "author": "快乐年华",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "现场版"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/001zeOOn0b1ITl",
+      "music_id": "001zeOOn0b1ITl",
+      "platform_id": "001zeOOn0b1ITl",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【Ai Cover】梁祯元 - 野花香（jiafei）",
+          "author": "鄙视的青蛙",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1DC4y1o79i",
+          "aweme_id": "BV1DC4y1o79i",
+          "play_count": 8054,
+          "like_count": null,
+          "duration": 61,
+          "meme_point": "【Ai Cover】梁祯元 - 野花香（jiafei｜B 站「鄙视的青蛙」用《野花香》当二创底料，播放 8054",
+          "music_used": "野花香 (Live)"
+        }
+      ]
+    },
+    {
+      "id": "qq_004adg1q2dewkv",
+      "source": "qqmusic",
+      "name": "野花香 (Live)",
+      "author": "文艺涵",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "现场版"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/004AdG1q2DewKv",
+      "music_id": "004AdG1q2DewKv",
+      "platform_id": "004AdG1q2DewKv",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "山村野花香",
+          "author": "小梁爱分享",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1vao9BnEJC",
+          "aweme_id": "BV1vao9BnEJC",
+          "play_count": 7282,
+          "like_count": null,
+          "duration": 379,
+          "meme_point": "山村野花香｜B 站「小梁爱分享」用《野花香》当二创底料，播放 7282",
+          "music_used": "野花香 (Live)"
+        }
+      ]
+    },
+    {
+      "id": "qq_001ig1z82c1ptf",
+      "source": "qqmusic",
+      "name": "野花香 (国际版)",
+      "author": "老猫/国际范儿",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "跨界改编",
+        "版本变体"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/001IG1Z82c1pTf",
+      "music_id": "001IG1Z82c1pTf",
+      "platform_id": "001IG1Z82c1pTf",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "当jiafei在LadyGaga的《Just Dance》中唱《野花香》",
+          "author": "xoxo小雷",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1uP41167yX",
+          "aweme_id": "BV1uP41167yX",
+          "play_count": 7130,
+          "like_count": null,
+          "duration": 54,
+          "meme_point": "当jiafei在LadyGaga的《Just Dan｜B 站「xoxo小雷」用《野花香》当二创底料，播放 7130",
+          "music_used": "野花香 (国际版)"
+        }
+      ]
+    },
+    {
+      "id": "qq_001100xx1w88ta",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "安儿陈/老猫",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/001100XX1w88TA",
+      "music_id": "001100XX1w88TA",
+      "platform_id": "001100XX1w88TA",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【现场】Billie Eilish “WILDFLOWER” Live SNL最新现场🌺鸟毛哪有野花香",
+          "author": "BillieEilishCN",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1tCyYYZEHw",
+          "aweme_id": "BV1tCyYYZEHw",
+          "play_count": 6878,
+          "like_count": null,
+          "duration": 280,
+          "meme_point": "【现场】Billie Eilish “WILDFLO｜B 站「BillieEilishCN」用《野花香》当二创底料，播放 6878",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_001b3n4w3axhil",
+      "source": "qqmusic",
+      "name": "野花香 (男人合唱DJ何鹏版)",
+      "author": "成学迅/老猫",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版",
+        "翻唱",
+        "版本变体"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/001b3N4W3AxHiL",
+      "music_id": "001b3N4W3AxHiL",
+      "platform_id": "001b3N4W3AxHiL",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "野花香真人真唱天籁之音莫斯满",
+          "author": "水桥凡霜",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV198411r7r9",
+          "aweme_id": "BV198411r7r9",
+          "play_count": 6827,
+          "like_count": null,
+          "duration": 189,
+          "meme_point": "野花香真人真唱天籁之音莫斯满｜B 站「水桥凡霜」用《野花香》当二创底料，播放 6827",
+          "music_used": "野花香 (男人合唱DJ何鹏版)"
+        }
+      ]
+    },
+    {
+      "id": "qq_001uwtmw0aev4d",
+      "source": "qqmusic",
+      "name": "野花香 (DJ翊轩版)",
+      "author": "潘倩倩/老猫",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版",
+        "版本变体"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/001UwtMw0AEV4D",
+      "music_id": "001UwtMw0AEV4D",
+      "platform_id": "001UwtMw0AEV4D",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【AI黑影牛奶饼干】野花香",
+          "author": "梅雀果笑传",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1efNReSEXa",
+          "aweme_id": "BV1efNReSEXa",
+          "play_count": 6701,
+          "like_count": null,
+          "duration": 190,
+          "meme_point": "【AI黑影牛奶饼干】野花香｜B 站「梅雀果笑传」用《野花香》当二创底料，播放 6701",
+          "music_used": "野花香 (DJ翊轩版)"
+        }
+      ]
+    },
+    {
+      "id": "qq_003kiwbo1bms6s",
+      "source": "qqmusic",
+      "name": "野花香 (DJ何鹏版)",
+      "author": "潘倩倩/老猫",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版",
+        "版本变体"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/003KiwBO1BMs6s",
+      "music_id": "003KiwBO1BMs6s",
+      "platform_id": "003KiwBO1BMs6s",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "我发觉炜WARD ROMANCE可以接野花香",
+          "author": "samuton9574",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV126DcBrEko",
+          "aweme_id": "BV126DcBrEko",
+          "play_count": 6575,
+          "like_count": null,
+          "duration": 32,
+          "meme_point": "我发觉炜WARD ROMANCE可以接野花香｜B 站「samuton9574」用《野花香》当二创底料，播放 6575",
+          "music_used": "野花香 (DJ何鹏版)"
+        }
+      ]
+    },
+    {
+      "id": "qq_000xuf6r3taqmp",
+      "source": "qqmusic",
+      "name": "家花没有野花香",
+      "author": "丑夫",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/000xUF6r3taQMP",
+      "music_id": "000xUF6r3taQMP",
+      "platform_id": "000xUF6r3taQMP",
+      "share_url": null,
+      "search_keyword": "家花没有野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "《野花香》太洗脑了#魔力歌先生#魔力歌先生32强",
+          "author": "赴予予Y",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1rBSRBUEZ4",
+          "aweme_id": "BV1rBSRBUEZ4",
+          "play_count": 6477,
+          "like_count": null,
+          "duration": 191,
+          "meme_point": "《野花香》太洗脑了#魔力歌先生#魔力歌先生32强｜B 站「赴予予Y」用《家花没有野花香》当二创底料，播放 6477",
+          "music_used": "家花没有野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_002pp9zc49afmi",
+      "source": "qqmusic",
+      "name": "家花没有野花香 (女版)",
+      "author": "冬杨柳",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "版本变体"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/002pp9Zc49AfmI",
+      "music_id": "002pp9Zc49AfmI",
+      "platform_id": "002pp9Zc49AfmI",
+      "share_url": null,
+      "search_keyword": "家花没有野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "萨摩耶耶耶耶耶野花香",
+          "author": "萨摩汤圆耶",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1zC4y1S7AQ",
+          "aweme_id": "BV1zC4y1S7AQ",
+          "play_count": 6351,
+          "like_count": null,
+          "duration": 12,
+          "meme_point": "萨摩耶耶耶耶耶野花香｜B 站「萨摩汤圆耶」用《家花没有野花香》当二创底料，播放 6351",
+          "music_used": "家花没有野花香 (女版)"
+        }
+      ]
+    },
+    {
+      "id": "qq_003j04qz2mttdy",
+      "source": "qqmusic",
+      "name": "家花没有野花香",
+      "author": "侯月英",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/003J04QZ2MTtdy",
+      "music_id": "003J04QZ2MTtdy",
+      "platform_id": "003J04QZ2MTtdy",
+      "share_url": null,
+      "search_keyword": "家花没有野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "金润吉、王谦、纪海星、张玮成功打入广场舞内部！改编版《野花香》好洗脑！",
+          "author": "追光情报鹅",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1v69TB2EnC",
+          "aweme_id": "BV1v69TB2EnC",
+          "play_count": 6274,
+          "like_count": null,
+          "duration": 20,
+          "meme_point": "金润吉、王谦、纪海星、张玮成功打入广场舞内部！改编版｜B 站「追光情报鹅」用《家花没有野花香》当二创底料，播放 6274",
+          "music_used": "家花没有野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_002s1wpp3twfvs",
+      "source": "qqmusic",
+      "name": "家花没有野花香",
+      "author": "黄文文",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/002s1WpP3twfVS",
+      "music_id": "002s1WpP3twfVS",
+      "platform_id": "002s1WpP3twfVS",
+      "share_url": null,
+      "search_keyword": "家花没有野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【Abel Tesfaye AI翻唱】莫斯满 - 野花香 (DJ何鹏版)",
+          "author": "adropofevil",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1yu411Y799",
+          "aweme_id": "BV1yu411Y799",
+          "play_count": 6110,
+          "like_count": null,
+          "duration": 193,
+          "meme_point": "【Abel Tesfaye AI翻唱】莫斯满 - 野｜B 站「adropofevil」用《家花没有野花香》当二创底料，播放 6110",
+          "music_used": "家花没有野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_003aquw64zvx9t",
+      "source": "qqmusic",
+      "name": "家花没有野花香",
+      "author": "千泽star",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/003aquw64ZvX9T",
+      "music_id": "003aquw64ZvX9T",
+      "platform_id": "003aquw64ZvX9T",
+      "share_url": null,
+      "search_keyword": "家花没有野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "我推の野花香",
+          "author": "恭喜本熊",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1q5411z7gX",
+          "aweme_id": "BV1q5411z7gX",
+          "play_count": 6012,
+          "like_count": null,
+          "duration": 32,
+          "meme_point": "我推の野花香｜B 站「恭喜本熊」用《家花没有野花香》当二创底料，播放 6012",
+          "music_used": "家花没有野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_003oy1ti1monlu",
+      "source": "qqmusic",
+      "name": "心头肉 + 野花香 + 小妹甜甜甜 + 陪你千山万水 (网友改编)",
+      "author": "刘妍;老猫;莫斯满;杨钰莹;樊少华;唐薇",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "Remix"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/003oY1Ti1moNLU",
+      "music_id": "003oY1Ti1moNLU",
+      "platform_id": "003oY1Ti1moNLU",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "莫斯满、老猫 - 野花香（DJ何鹏版）",
+          "author": "喊一不喊二",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1nt4y1T7cP",
+          "aweme_id": "BV1nt4y1T7cP",
+          "play_count": 5984,
+          "like_count": null,
+          "duration": 193,
+          "meme_point": "莫斯满、老猫 - 野花香（DJ何鹏版）｜B 站「喊一不喊二」用《野花香》当二创底料，播放 5984",
+          "music_used": "心头肉 + 野花香 + 小妹甜甜甜 + 陪你千山万水 (网友改编)"
+        }
+      ]
+    },
+    {
+      "id": "qq_003pkaqp0yqshr",
+      "source": "qqmusic",
+      "name": "Gulp Gulp Gulp",
+      "author": "Narabada/Recrista",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/003pkaQp0yQsHr",
+      "music_id": "003pkaQp0yQsHr",
+      "platform_id": "003pkaQp0yQsHr",
+      "share_url": null,
+      "search_keyword": "gulp",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "杯糕铁道：来gulp士boss战bgm——NAME==皮内斯（CupcakKe remix）",
+          "author": "尹月月月",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1E8aczeE7v",
+          "aweme_id": "BV1E8aczeE7v",
+          "play_count": 68107,
+          "like_count": null,
+          "duration": 161,
+          "meme_point": "杯糕铁道：来gulp士boss战bgm——NAME=｜B 站「尹月月月」用Gulp 吞咽音当二创底料，播放 68107",
+          "music_used": "Gulp Gulp Gulp"
+        }
+      ]
+    },
+    {
+      "id": "qq_003jrkzg2kscbh",
+      "source": "qqmusic",
+      "name": "GULP GULP GULP",
+      "author": "DJ菠萝王",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/003jRkzG2kScbh",
+      "music_id": "003jRkzG2kScbh",
+      "platform_id": "003jRkzG2kScbh",
+      "share_url": null,
+      "search_keyword": "gulp",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "不同音效的cupcakke杯糕姐gulpgulpgulpgulp",
+          "author": "ARS-",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1xoHfexEEq",
+          "aweme_id": "BV1xoHfexEEq",
+          "play_count": 56851,
+          "like_count": null,
+          "duration": 91,
+          "meme_point": "不同音效的cupcakke杯糕姐gulpgulpgu｜B 站「ARS-」用Gulp 吞咽音当二创底料，播放 56851",
+          "music_used": "GULP GULP GULP"
+        }
+      ]
+    },
+    {
+      "id": "qq_001i9po52f6o5s",
+      "source": "qqmusic",
+      "name": "Gulp风歌曲 (寄明月x野花香 Jiafei ft. CupcakKe)",
+      "author": "Microsgame",
+      "en_name": null,
+      "type": "music",
+      "tag": "Gulp",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/001I9po52F6O5S",
+      "music_id": "001I9po52F6O5S",
+      "platform_id": "001I9po52F6O5S",
+      "share_url": null,
+      "search_keyword": "gulp",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "gulp gulp gulp",
+          "author": "U猴品如",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1z81bz5E9X",
+          "aweme_id": "BV1z81bz5E9X",
+          "play_count": 52520,
+          "like_count": null,
+          "duration": 591,
+          "meme_point": "gulp gulp gulp｜B 站「U猴品如」用Gulp 吞咽音当二创底料，播放 52520",
+          "music_used": "Gulp风歌曲 (寄明月x野花香 Jiafei ft. CupcakKe)"
+        }
+      ]
+    },
+    {
+      "id": "qq_002jdie21dcbpp",
+      "source": "qqmusic",
+      "name": "家花没有野花香",
+      "author": "婧钰儿JY",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/002jdie21dCbPp",
+      "music_id": "002jdie21dCbPp",
+      "platform_id": "002jdie21dCbPp",
+      "share_url": null,
+      "search_keyword": "家花没有野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "《家花没有野花香》，句句藏真理，其实味道都一样",
+          "author": "三和菌来了",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1qWuz6aEzR",
+          "aweme_id": "BV1qWuz6aEzR",
+          "play_count": 5928,
+          "like_count": null,
+          "duration": 70,
+          "meme_point": "《家花没有野花香》，句句藏真理，其实味道都一样｜B 站「三和菌来了」用《家花没有野花香》当二创底料，播放 5928",
+          "music_used": "家花没有野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_0010g21b1uziqa",
+      "source": "qqmusic",
+      "name": "家花没有野花香",
+      "author": "莲子",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/0010g21b1UzIqA",
+      "music_id": "0010g21b1UzIqA",
+      "platform_id": "0010g21b1UzIqA",
+      "share_url": null,
+      "search_keyword": "家花没有野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "twice新曲The野花香 原曲the feels",
+          "author": "来一颗柚紫",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1Da411k7Nf",
+          "aweme_id": "BV1Da411k7Nf",
+          "play_count": 5909,
+          "like_count": null,
+          "duration": 26,
+          "meme_point": "twice新曲The野花香 原曲the feels｜B 站「来一颗柚紫」用《家花没有野花香》当二创底料，播放 5909",
+          "music_used": "家花没有野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_000hf8hs4sf2lc",
+      "source": "qqmusic",
+      "name": "家花没有野花香",
+      "author": "保安王队长/潇晴",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/000hf8Hs4Sf2lC",
+      "music_id": "000hf8Hs4Sf2lC",
+      "platform_id": "000hf8Hs4Sf2lC",
+      "share_url": null,
+      "search_keyword": "家花没有野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "热门DJ情歌《野花香》，旋律热情奔放，动感欢快，听的心情好！",
+          "author": "月宁音乐",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1Hm4y1X7U3",
+          "aweme_id": "BV1Hm4y1X7U3",
+          "play_count": 5851,
+          "like_count": null,
+          "duration": 192,
+          "meme_point": "热门DJ情歌《野花香》，旋律热情奔放，动感欢快，听的｜B 站「月宁音乐」用《家花没有野花香》当二创底料，播放 5851",
+          "music_used": "家花没有野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_002b6b2k46akd2",
+      "source": "qqmusic",
+      "name": "家花没有野花香",
+      "author": "王云飞",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/002b6b2K46akd2",
+      "music_id": "002b6b2K46akd2",
+      "platform_id": "002b6b2K46akd2",
+      "share_url": null,
+      "search_keyword": "家花没有野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【又一歌】🔥《野花香》🔥实在是太潮辣💃充满“原生态”的美感💃💃💃2023.12.11",
+          "author": "秩序丶安",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1tN41157Ym",
+          "aweme_id": "BV1tN41157Ym",
+          "play_count": 5753,
+          "like_count": null,
+          "duration": 192,
+          "meme_point": "【又一歌】🔥《野花香》🔥实在是太潮辣💃充满“原｜B 站「秩序丶安」用《家花没有野花香》当二创底料，播放 5753",
+          "music_used": "家花没有野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_003prf7d2fbywt",
+      "source": "qqmusic",
+      "name": "家花没有野花香",
+      "author": "全网找歌君",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/003PrF7D2Fbywt",
+      "music_id": "003PrF7D2Fbywt",
+      "platform_id": "003PrF7D2Fbywt",
+      "share_url": null,
+      "search_keyword": "家花没有野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "畅子 野花香（自存骷髅兵跳舞）",
+          "author": "asvvr",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1Fr421479i",
+          "aweme_id": "BV1Fr421479i",
+          "play_count": 5488,
+          "like_count": null,
+          "duration": 59,
+          "meme_point": "畅子 野花香（自存骷髅兵跳舞）｜B 站「asvvr」用《家花没有野花香》当二创底料，播放 5488",
+          "music_used": "家花没有野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_0006oxuo0hvp2p",
+      "source": "qqmusic",
+      "name": "劝君莫贪野花香",
+      "author": "南慕容",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/0006oXuo0hVP2p",
+      "music_id": "0006oXuo0hVP2p",
+      "platform_id": "0006oXuo0hVP2p",
+      "share_url": null,
+      "search_keyword": "家花没有野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "大东北是野花香",
+          "author": "暗胧Muz",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1kBsuzyEm5",
+          "aweme_id": "BV1kBsuzyEm5",
+          "play_count": 5452,
+          "like_count": null,
+          "duration": 96,
+          "meme_point": "大东北是野花香｜B 站「暗胧Muz」用《野花香》当二创底料，播放 5452",
+          "music_used": "劝君莫贪野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_004bpema0azrig",
+      "source": "qqmusic",
+      "name": "野花香",
+      "author": "甜宝弹唱",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "翻唱"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/004BPEMa0AzrIg",
+      "music_id": "004BPEMa0AzrIg",
+      "platform_id": "004BPEMa0AzrIg",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "病名为 野花香",
+          "author": "鬼酱想睡觉zZ",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1rM4m1D7LV",
+          "aweme_id": "BV1rM4m1D7LV",
+          "play_count": 5351,
+          "like_count": null,
+          "duration": 72,
+          "meme_point": "病名为 野花香｜B 站「鬼酱想睡觉zZ」用《野花香》当二创底料，播放 5351",
+          "music_used": "野花香"
+        }
+      ]
+    },
+    {
+      "id": "qq_001ielwz1ackui",
+      "source": "qqmusic",
+      "name": "野花香 (DJ边晓晓Mix|翻唱版)",
+      "author": "哈士奇",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "DJ版",
+        "翻唱",
+        "版本变体"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/001ielwZ1ACkuI",
+      "music_id": "001ielwZ1ACkuI",
+      "platform_id": "001ielwZ1ACkuI",
+      "share_url": null,
+      "search_keyword": "野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【星瞳＆扇宝】挑战虚拟区最潮《野花香》翻跳",
+          "author": "yttmyttm",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1hP411U7dJ",
+          "aweme_id": "BV1hP411U7dJ",
+          "play_count": 4894,
+          "like_count": null,
+          "duration": 22,
+          "meme_point": "【星瞳＆扇宝】挑战虚拟区最潮《野花香》翻跳｜B 站「yttmyttm」用《野花香》当二创底料，播放 4894",
+          "music_used": "野花香 (DJ边晓晓Mix|翻唱版)"
+        }
+      ]
+    },
+    {
+      "id": "qq_001lkxko3a5wp2",
+      "source": "qqmusic",
+      "name": "家花没有野花香 (男版)",
+      "author": "夏松柏",
+      "en_name": null,
+      "type": "music",
+      "tag": "野花香",
+      "style": [
+        "版本变体"
+      ],
+      "music_url": "https://y.qq.com/n/ryqq/songDetail/001lKxkO3A5Wp2",
+      "music_id": "001lKxkO3A5Wp2",
+      "platform_id": "001lKxkO3A5Wp2",
+      "share_url": null,
+      "search_keyword": "家花没有野花香",
+      "usage_count": null,
+      "verified_at": "2026-12-14",
+      "examples": [
+        {
+          "title": "【野花香/MCYT/FroggydudeXGrox】特效怎么雷霆怎么来",
+          "author": "Ruilinmons",
+          "type": "video",
+          "video_url": "https://www.bilibili.com/video/BV1X4nz6SE7h",
+          "aweme_id": "BV1X4nz6SE7h",
+          "play_count": 4842,
+          "like_count": null,
+          "duration": 35,
+          "meme_point": "【野花香/MCYT/FroggydudeXGrox】｜B 站「Ruilinmons」用《家花没有野花香》当二创底料，播放 4842",
+          "music_used": "家花没有野花香 (男版)"
         }
       ]
     }
