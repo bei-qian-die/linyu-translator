@@ -90,11 +90,11 @@ QQ 音乐没有「作品页」概念，`y.qq.com/n/ryqq/songDetail/<id>` 本身�
 
 | 名称 | 作者 | 链接 |
 |---|---|---|
-| @江西赣州小哥创作的原声 | 江西赣州小哥 | [抖音原视频](https://www.douyin.com/music/7594962745863179051) |
-| @陈勃创作的原声 | 陈勃 | [抖音原视频](https://www.douyin.com/music/7594670798721878820) |
-| @往后余生平淡就好创作的原声 | 往后余生平淡就好 | [抖音原视频](https://www.douyin.com/music/7482374691840133915) |
-| @混混欧美圈创作的原声 | 混混欧美圈 | [抖音原视频](https://www.douyin.com/music/7270148189976595261) |
-| @Jiafei戴创作的原声 | Jiafei戴 | [抖音原视频](https://www.douyin.com/music/7502723560088111908) |
+| @江西赣州小哥创作的原声 | 江西赣州小哥 | [抖音原视频](https://www.douyin.com/video/7594962862590908658)　·　[原声页](https://www.douyin.com/music/7594962745863179051) |
+| @陈勃创作的原声 | 陈勃 | [抖音原视频](https://www.douyin.com/video/7594670826403164586)　·　[原声页](https://www.douyin.com/music/7594670798721878820) |
+| @往后余生平淡就好创作的原声 | 往后余生平淡就好 | [抖音原视频](https://www.douyin.com/video/7516736094500719930)　·　[原声页](https://www.douyin.com/music/7482374691840133915) |
+| @混混欧美圈创作的原声 | 混混欧美圈 | [抖音原视频](https://www.douyin.com/video/7270148156153711906)　·　[原声页](https://www.douyin.com/music/7270148189976595261) |
+| @Jiafei戴创作的原声 | Jiafei戴 | [抖音原视频](https://www.douyin.com/video/7502723626186886426)　·　[原声页](https://www.douyin.com/music/7502723560088111908) |
 
 其中 1 条（`野花香（DJ何鹏版）`）虽然有 82904 赞，但核验发现真实音源作者是「莫斯满/老猫」——
 该作者在基线已占 2 条，按跨平台 ≤2 门禁没有收录。
