@@ -729,6 +729,8 @@ const extra26 = unpack((typeof require === 'function') ? require('./lore-extra26
 const extra27 = unpack((typeof require === 'function') ? require('./lore-extra27') : (typeof window !== 'undefined' ? window.LORE_EXTRA27 : {}));
 // 第二十八轮：「巴啦啦小摸仙」新分区（该 IP 的空耳写法），文件由 scripts/apply-bxmx28.js 生成。
 const extra28 = unpack((typeof require === 'function') ? require('./lore-extra28') : (typeof window !== 'undefined' ? window.LORE_EXTRA28 : {}));
+// 第二十九轮：近 30 天（2026-11-27 ～ 2026-12-27）新梗增量，文件由 scripts/apply-new29.js 生成。
+const extra29 = unpack((typeof require === 'function') ? require('./lore-extra29') : (typeof window !== 'undefined' ? window.LORE_EXTRA29 : {}));
 
 // ---- 数据解包 ----
 // 小程序端为了压主包体积，把 lore-extraN.js 存成「列式编码」：
@@ -825,7 +827,7 @@ const rezoned = (arr) =>
 
 const allCards = uniq(
   keep(
-    flashcards.concat(extraCards, extraCards2, extra3.cards, extra4.cards, extra5.cards, extra6.cards, extra7.cards, extra8.cards, extra9.cards, extra10.cards, extra11.cards, extra12.cards, extra13.cards, extra14.cards, extra15.cards, extra16.cards, extra18.cards, extra19.cards, extra20.cards, extra21.cards, extra23.cards, extra24.cards, extra25.cards, extra26.cards, extra27.cards, extra28.cards),
+    flashcards.concat(extraCards, extraCards2, extra3.cards, extra4.cards, extra5.cards, extra6.cards, extra7.cards, extra8.cards, extra9.cards, extra10.cards, extra11.cards, extra12.cards, extra13.cards, extra14.cards, extra15.cards, extra16.cards, extra18.cards, extra19.cards, extra20.cards, extra21.cards, extra23.cards, extra24.cards, extra25.cards, extra26.cards, extra27.cards, extra28.cards, extra29.cards),
     'term',
     dropCards
   ),
@@ -833,7 +835,7 @@ const allCards = uniq(
 );
 const allHeroes = uniq(
   keep(
-    rezoned(heroes.concat(extraHeroes, extra3.heroes, extra4.heroes, extra5.heroes, extra7.heroes, extra8.heroes, extra9.heroes, extra10.heroes, extra11.heroes, extra12.heroes, extra13.heroes, extra14.heroes, extra15.heroes, extra16.heroes, extra18.heroes, extra19.heroes, extra20.heroes, extra21.heroes, extra23.heroes, extra24.heroes, extra25.heroes, extra26.heroes, extra27.heroes, extra28.heroes)),
+    rezoned(heroes.concat(extraHeroes, extra3.heroes, extra4.heroes, extra5.heroes, extra7.heroes, extra8.heroes, extra9.heroes, extra10.heroes, extra11.heroes, extra12.heroes, extra13.heroes, extra14.heroes, extra15.heroes, extra16.heroes, extra18.heroes, extra19.heroes, extra20.heroes, extra21.heroes, extra23.heroes, extra24.heroes, extra25.heroes, extra26.heroes, extra27.heroes, extra28.heroes, extra29.heroes)),
     'name',
     extra5.dropHeroes
   ),
@@ -841,7 +843,7 @@ const allHeroes = uniq(
 );
 const allQuotes = uniq(
   keep(
-    quotes.concat(extraQuotes, extraQuotes2, extra3.quotes, extra4.quotes, extra5.quotes, extra6.quotes, extra7.quotes, extra8.quotes, extra9.quotes, extra10.quotes, extra11.quotes, extra12.quotes, extra13.quotes, extra14.quotes, extra15.quotes, extra16.quotes, extra18.quotes, extra19.quotes, extra20.quotes, extra21.quotes, extra23.quotes, extra24.quotes, extra25.quotes, extra26.quotes, extra27.quotes, extra28.quotes),
+    quotes.concat(extraQuotes, extraQuotes2, extra3.quotes, extra4.quotes, extra5.quotes, extra6.quotes, extra7.quotes, extra8.quotes, extra9.quotes, extra10.quotes, extra11.quotes, extra12.quotes, extra13.quotes, extra14.quotes, extra15.quotes, extra16.quotes, extra18.quotes, extra19.quotes, extra20.quotes, extra21.quotes, extra23.quotes, extra24.quotes, extra25.quotes, extra26.quotes, extra27.quotes, extra28.quotes, extra29.quotes),
     'text',
     dropQuotes
   ),
@@ -967,6 +969,14 @@ const GAME_OF_ZONE = {
   // 第二十八轮新开分区：社区把《巴啦啦小魔仙》空耳成「巴啦啦小摸仙」，
   // 百度百科「摸仙」已立词条，属社区通行写法，非自造。
   巴啦啦小摸仙: '巴啦啦小魔仙',
+  // 第二十九轮新开分区：以下均为近 30 天社区标题实际写法，非自造。
+  β坏3: '崩坏3',
+  淋明杀机: '黎明杀机',
+  淋日方舟: '明日方舟',
+  欢乐斗地才: '欢乐斗地主',
+  淋者万象棋: '王者万象棋',
+  阴淋十三声: '燕云十六声',
+  重返未淋: '重返未来：1999',
 };
 
 // 第二十七轮补图：6 位历史英雄从早期轮次起就没有 img（洛克淋国 4 位 + 瓦罗淋特 2 位召唤兽）。

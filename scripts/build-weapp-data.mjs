@@ -38,6 +38,7 @@ const FILES = [
   ['lore-extra26.js', 'pkg-hero/data/lore-extra26.js'],
   ['lore-extra15.js', 'pkg-hero/data/lore-extra15.js'],
   ['lore-extra28.js', 'pkg-hero/data/lore-extra28.js'],
+  ['lore-extra29.js', 'pkg-hero/data/lore-extra29.js'],
   // 版本公告：小程序没有构建链，只能 require 同步文件；内容与 src/core/changelog.js 逐字一致，
   // 由 `npm run changelog:build` 从 CHANGELOG.md 生成，这里只做搬运。
   ['changelog.js', 'data/changelog.js'],
@@ -212,6 +213,23 @@ for (const [from, to] of FILES) {
       '// 由 scripts/build-weapp-data.mjs 生成，勿手改。\n' +
       '// 第二十八轮数据体量较大，真实内容放在主包 data/lore-extra28.js，这里只做转发。\n' +
       "module.exports = require('../../data/lore-extra28.js');\n";
+    if (writeIfChanged(toSub, shim)) changed += 1;
+  }
+}
+
+// ---- 第二十九轮：extra29（近 30 天新梗增量）同样走「主包实体 + 分包转发」----
+{
+  const from = path.join(SRC_CORE, 'lore-extra29.js');
+  const toMain = path.join(OUT, 'data', 'lore-extra29.js');
+  const toSub = path.join(OUT, 'pkg-hero', 'data', 'lore-extra29.js');
+  if (fs.existsSync(from)) {
+    const body = fs.readFileSync(from, 'utf8');
+    if (writeIfChanged(toMain, body)) changed += 1;
+    const shim =
+      "'use strict';\n" +
+      '// 由 scripts/build-weapp-data.mjs 生成，勿手改。\n' +
+      '// 第二十九轮数据体量较大，真实内容放在主包 data/lore-extra29.js，这里只做转发。\n' +
+      "module.exports = require('../../data/lore-extra29.js');\n";
     if (writeIfChanged(toSub, shim)) changed += 1;
   }
 }

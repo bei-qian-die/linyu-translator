@@ -2530,14 +2530,16 @@ window.__SEED_DATA = {
       "linyu": "王者淋耀",
       "slot": "王者淋耀/分区",
       "pop": "中",
-      "sense": "分区名主写法：荣耀→淋耀，关键词表里与“淋者荣耀/淋着荣耀”并存。"
+      "sense": "分区名主写法：荣耀→淋耀，关键词表里与“淋者荣耀/淋着荣耀”并存。",
+      "alias": "淋耀、王者淋耀、淋者荣耀"
     },
     {
       "zh": "英雄联盟",
       "linyu": "阴雄淋盟",
       "slot": "英雄淋盟 / 分区",
       "pop": "中",
-      "sense": "分区名：英→阴 且盟→淋，关键词表里同一条目就写着“阴雄淋盟”。"
+      "sense": "分区名：英→阴 且盟→淋，关键词表里同一条目就写着“阴雄淋盟”。",
+      "alias": "英雄淋盟、阴雄淋盟、淋盟、阴雄林盟"
     },
     {
       "zh": "第五人格",
@@ -51772,6 +51774,3271 @@ window.__SEED_DATA = {
       "rel": [
         "摸仙话"
       ]
+    },
+    {
+      "zh": "崩坏3",
+      "linyu": "β坏3",
+      "alias": "β坏、贝坏3、崩坏3rd",
+      "slot": "分区",
+      "sense": "《崩坏：星穹铁道》之外的崩坏系正统续作《崩坏3》的淋语分区名，β 来自崩坏的空耳「β坏」。",
+      "source": "https://www.bilibili.com/video/BV1edSTzQEmm",
+      "pop": "高",
+      "rel": [
+        "分区",
+        "游戏"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "明日方舟",
+      "linyu": "淋日方舟",
+      "alias": "淋舟、粥游淋区",
+      "slot": "分区",
+      "sense": "《明日方舟》的淋语分区名，「明→淋」同音替换，格式与「淋神」「星淋铁道」一致。",
+      "source": "https://www.bilibili.com/video/BV1CQSLz4EGd",
+      "pop": "中",
+      "rel": [
+        "分区",
+        "游戏"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "欢乐斗地主",
+      "linyu": "欢乐斗地才",
+      "alias": "斗地才、欢乐斗地主淋区",
+      "slot": "分区",
+      "sense": "《欢乐斗地主》的淋语分区名，把「主」谐成「才」（地才）。主窗口内出现带剧情的「欢乐斗地才」系列。",
+      "source": "https://www.bilibili.com/video/BV1wcSuzMEVV",
+      "pop": "中",
+      "rel": [
+        "分区",
+        "游戏"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "王者万象棋",
+      "linyu": "淋者万象棋",
+      "alias": "万象棋淋区、淋象棋",
+      "slot": "分区",
+      "sense": "《王者万象棋》的淋语分区名，沿用「王者→淋者/淋耀」的命名法。",
+      "source": "https://www.bilibili.com/video/BV1bmSJz1EHY",
+      "pop": "中",
+      "rel": [
+        "分区",
+        "游戏"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "燕云十六声",
+      "linyu": "阴淋十三声",
+      "alias": "淋十六声、阴淋十六声",
+      "slot": "分区",
+      "sense": "《燕云十六声》的淋语分区名，把「十六」写成「十三」，数字与「阴淋」同变。",
+      "source": "https://www.bilibili.com/video/BV1UY2LzZE5p",
+      "pop": "低",
+      "rel": [
+        "分区",
+        "游戏"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "重返未来1999",
+      "linyu": "重返未淋",
+      "alias": "重返未淋1999、未淋1999",
+      "slot": "分区",
+      "sense": "《重返未来：1999》的淋语分区名，「来→淋」。主窗口内出现多期剧情梗。",
+      "source": "https://www.bilibili.com/video/BV1zA15ziE74",
+      "pop": "中",
+      "rel": [
+        "分区",
+        "游戏"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "铃兰之剑",
+      "linyu": "淋兰之剑",
+      "alias": "淋兰、铃兰淋区",
+      "slot": "分区",
+      "sense": "《铃兰之剑：为这和平的世界》的淋语分区名，「铃→淋」。标题见「淋兰之剑｜绝境之塔」。",
+      "source": "https://www.bilibili.com/video/BV1Vf1xzZEcj",
+      "pop": "低",
+      "rel": [
+        "分区",
+        "游戏"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "卫戍协议",
+      "linyu": "淋戍协议",
+      "alias": "淋日方舟卫戍协议",
+      "slot": "分区",
+      "sense": "《明日方舟》卫戍协议玩法的淋语写法，属淋日方舟分区下的子栏目。",
+      "source": "https://www.bilibili.com/video/BV1vi1BzwEJm",
+      "pop": "低",
+      "rel": [
+        "分区",
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "夜间/夜幕题材分区",
+      "linyu": "淋幕之下",
+      "alias": "淋幕、幕下",
+      "slot": "分区",
+      "sense": "主窗口新出现的【淋幕之下】栏目名，内容为角色八卦小剧场（西西莉亚、阿尔巴、妃纱儿等）。",
+      "source": "https://www.bilibili.com/video/BV1i5SuztEMw",
+      "pop": "中",
+      "rel": [
+        "分区",
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "夜半仙子栏目",
+      "linyu": "淋昏的仙子",
+      "alias": "淋昏、仙子栏目",
+      "slot": "分区",
+      "sense": "主窗口新出现的【淋昏的仙子】栏目名，写「腐蚀小姐」「FLY妖精天团」的编年史向二创。",
+      "source": "https://www.bilibili.com/video/BV1RJ2LzqEkr",
+      "pop": "低",
+      "rel": [
+        "分区",
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "龙科",
+      "linyu": "龙科",
+      "alias": "你龙、龙",
+      "slot": "称呼类",
+      "sense": "崩坏3角色在 β坏3 里的称呼，标题「原来龙科被这么多人。",
+      "source": "https://www.bilibili.com/video/BV1JJk4zYEU9",
+      "pop": "中",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "灯",
+      "linyu": "灯灯姐",
+      "alias": "灯、灯姐",
+      "slot": "称呼类",
+      "sense": "β坏3 里被叫作「灯灯姐」的角色，标题「灯灯姐环外好沧桑好落魄」带怜爱语气。",
+      "source": "https://www.bilibili.com/video/BV1uVu1dzCEnm",
+      "pop": "中",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "瑟莉姆",
+      "linyu": "瑟莉姆",
+      "alias": "瑟姐",
+      "slot": "称呼类",
+      "sense": "崩坏3角色，标题「瑟莉姆卡池什么时候开？周年庆角色笑话」是抽卡吐槽。",
+      "source": "https://www.bilibili.com/video/BV151SczNEc5",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "雪薇",
+      "linyu": "雪薇",
+      "alias": "薇姐",
+      "slot": "称呼类",
+      "sense": "β坏3 角色，标题「看得出来雪薇的提升了」为深渊出分讨论。",
+      "source": "https://www.bilibili.com/video/BV12sCRzdESr",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "布洛妮娅",
+      "linyu": "鸭鸭",
+      "alias": "你鸭、鸭",
+      "slot": "称呼类",
+      "sense": "《崩坏3》角色布洛妮娅的昵称「鸭鸭」，主窗口标题「鸭鸭开。",
+      "source": "https://www.bilibili.com/video/BV1edSTzQEmm",
+      "pop": "中",
+      "rel": [
+        "角色",
+        "老梗翻新"
+      ],
+      "freshness": "revived"
+    },
+    {
+      "zh": "至冬",
+      "linyu": "大至冬娜娜",
+      "alias": "至冬娜娜、娜娜",
+      "slot": "称呼类",
+      "sense": "《原神》至冬国相关角色的爱称，本窗口 7.3 版本前后「大至冬娜娜《恨如冰》MV泄露」爆火。",
+      "source": "https://www.bilibili.com/video/BV15TCuzrEGi",
+      "pop": "高",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "安娜丝塔夏",
+      "linyu": "安娜丝塔夏",
+      "alias": "娜娜、大至冬娜娜",
+      "slot": "称呼类",
+      "sense": "《原神》至冬相关角色名，标题「安娜丝塔夏惨遭陷害是谁干的。",
+      "source": "https://www.bilibili.com/video/BV1KJUQzwEQp",
+      "pop": "中",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "米提亚",
+      "linyu": "米提亚",
+      "alias": "你米、米",
+      "slot": "称呼类",
+      "sense": "《原神》7.x 角色，标题「未解之谜 米提亚到底是不是雷龙王」为强度玩梗。",
+      "source": "https://www.bilibili.com/video/BV1yzycz6En5",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "薇斯纳",
+      "linyu": "薇斯纳",
+      "alias": "薇斯纳",
+      "slot": "称呼类",
+      "sense": "《原神》角色，标题「薇斯纳，你输了还要耍赖吗」。",
+      "source": "https://www.bilibili.com/video/BV1yzycz6En5",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "冰之女皇",
+      "linyu": "冰婆",
+      "alias": "00冰婆、冰婆",
+      "slot": "称呼类",
+      "sense": "对冰系角色的戏称「冰婆」，标题「抽个00冰婆怎么这么多戏」。",
+      "source": "https://www.bilibili.com/video/BV1XyUSzKEGn",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "莱菲法",
+      "linyu": "莱菲法",
+      "alias": "莱菲法",
+      "slot": "称呼类",
+      "sense": "《原神》成男角色，标题「7.3幽茎微绽n6 成男C莱菲法71秒」是深渊计时。",
+      "source": "https://www.bilibili.com/video/BV1XyUSzKEGn",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "洛恩",
+      "linyu": "洛恩",
+      "alias": "洛恩",
+      "slot": "称呼类",
+      "sense": "《原神》角色，标题「让小米跟洛恩组队」为配队讨论。",
+      "source": "https://www.bilibili.com/video/BV1yzycz6En5",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "哈德逊",
+      "linyu": "哈德逊",
+      "alias": "哈德逊Zaddy、Zaddy主人",
+      "slot": "称呼类",
+      "sense": "《守望先锋》角色哈德逊（Hazard），主窗口成为「Zaddy」梗的主角。",
+      "source": "https://www.bilibili.com/video/BV1pLkSzeEGj",
+      "pop": "中",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "星熊",
+      "linyu": "星熊",
+      "alias": "星熊",
+      "slot": "称呼类",
+      "sense": "《阴阳师》式神星熊，标题「星熊释放男性魅力害死所有人」。",
+      "source": "https://www.bilibili.com/video/BV1Fakvz4Eri",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "刻世命",
+      "linyu": "刻世命",
+      "alias": "刻世命、刻",
+      "slot": "称呼类",
+      "sense": "《阴阳师》式神刻世命，标题「刻世命抽如卡」「刻世命daddy初入斗技场」。",
+      "source": "https://www.bilibili.com/video/BV1WGCvzPE4G",
+      "pop": "中",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "祸津神",
+      "linyu": "祸津神",
+      "alias": "我祸、祸",
+      "slot": "称呼类",
+      "sense": "《阴阳师》式神祸津神，标题「我祸发文澄清抢铃彦姬老公绯闻」。",
+      "source": "https://www.bilibili.com/video/BV1VhkSzWEQC",
+      "pop": "中",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "神无月",
+      "linyu": "神无月",
+      "alias": "神无月",
+      "slot": "称呼类",
+      "sense": "《阴阳师》角色，标题「神无月什么时候削弱」为斗技抱怨。",
+      "source": "https://www.bilibili.com/video/BV1mpmmzUEzS",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "小丑亚特",
+      "linyu": "小丑亚特",
+      "alias": "亚特、小丑",
+      "slot": "称呼类",
+      "sense": "《黎明杀机》杀手小丑（The Clown）的称呼，标题「小丑亚特降临圣心医院大耍玩具」。",
+      "source": "https://www.bilibili.com/video/BV19okrzYE7k",
+      "pop": "中",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "米娜",
+      "linyu": "米娜",
+      "alias": "米娜",
+      "slot": "称呼类",
+      "sense": "《黎明杀机》角色，标题「米娜大跳亡羊八八八手势舞」。",
+      "source": "https://www.bilibili.com/video/BV1WFC7zEEU8",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "挽普蕾",
+      "linyu": "挽普蕾",
+      "alias": "普蕾、挽昼",
+      "slot": "称呼类",
+      "sense": "《绝区零》角色「挽昼」相关写法之一，标题「挽普蕾260000分」「普蕾比150000」。",
+      "source": "https://www.bilibili.com/video/BV1nb1kzpEqK",
+      "pop": "中",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "橘福福",
+      "linyu": "橘妃",
+      "alias": "橘妃",
+      "slot": "称呼类",
+      "sense": "《绝区零》角色橘福福的「妃」字尊称，标题「橘妃薇妃回宫！都跪下吧」。",
+      "source": "https://www.bilibili.com/video/BV1nb1kzpEqK",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "薇薇安",
+      "linyu": "薇妃",
+      "alias": "薇妃",
+      "slot": "称呼类",
+      "sense": "《绝区零》角色薇薇安，同「橘妃」并列的「回宫」句式。",
+      "source": "https://www.bilibili.com/video/BV1nb1kzpEqK",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "蓝女王",
+      "linyu": "蓝女王",
+      "alias": "蓝女王",
+      "slot": "称呼类",
+      "sense": "《洛克王国》精灵，标题「雨天光队终究还素要让蓝女王这个feat扛下了所有」。",
+      "source": "https://www.bilibili.com/video/BV1PuUazTEfy",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "嫦娥",
+      "linyu": "嫦娥",
+      "alias": "嫦娥、我鹅",
+      "slot": "称呼类",
+      "sense": "《王者荣耀》英雄嫦娥，标题「1800嫦娥控半图资源」。",
+      "source": "https://www.bilibili.com/video/BV1dDUGziEoB",
+      "pop": "中",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "女娲",
+      "linyu": "女娲",
+      "alias": "女娲、我娲",
+      "slot": "称呼类",
+      "sense": "《王者荣耀》法师女娲，标题「没人可以躲过我娲的眼睛」「我蛙的小猫」。",
+      "source": "https://www.bilibili.com/video/BV1VY1izxE1j",
+      "pop": "中",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "西西莉亚",
+      "linyu": "西西莉亚",
+      "alias": "西西莉亚",
+      "slot": "称呼类",
+      "sense": "【淋幕之下】栏目角色，标题「西西莉亚是我家但我不会忘记阿尔巴」。",
+      "source": "https://www.bilibili.com/video/BV1i5SuztEMw",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "阿尔巴",
+      "linyu": "阿尔巴",
+      "alias": "阿尔巴",
+      "slot": "称呼类",
+      "sense": "【淋幕之下】栏目角色，与西西莉亚并提。",
+      "source": "https://www.bilibili.com/video/BV1i5SuztEMw",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "妃纱儿",
+      "linyu": "妃纱儿",
+      "alias": "我纱、妃纱儿",
+      "slot": "称呼类",
+      "sense": "【淋幕之下】栏目角色，标题「妃纱儿掌掴羊宫妃娜」「我纱有两个身份」。",
+      "source": "https://www.bilibili.com/video/BV1DGUbzqEA4",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "羊宫妃娜",
+      "linyu": "羊宫妃娜",
+      "alias": "羊宫妃娜",
+      "slot": "称呼类",
+      "sense": "【淋幕之下】栏目角色，标题「妃纱儿掌掴羊宫妃娜」。",
+      "source": "https://www.bilibili.com/video/BV1DGUbzqEA4",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "羊幕",
+      "linyu": "羊幕",
+      "alias": "羊幕",
+      "slot": "称呼类",
+      "sense": "【淋幕之下】栏目角色，标题「羊幕首谈单挑130大汉惨鼠南泽大陆」。",
+      "source": "https://www.bilibili.com/video/BV1TPk4zCEq4",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "腐蚀小姐",
+      "linyu": "腐蚀小姐",
+      "alias": "腐蚀小姐",
+      "slot": "称呼类",
+      "sense": "【淋昏的仙子】栏目角色，标题「腐蚀小姐协同FLY妖精天团探寻…终极力量」。",
+      "source": "https://www.bilibili.com/video/BV1RJ2LzqEkr",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "七友人",
+      "linyu": "七友人",
+      "alias": "七友人",
+      "slot": "称呼类",
+      "sense": "【重返未淋】玩法/角色，标题「七友人别掉队了！我们需要更多的雪恨来叠洞知创伤」。",
+      "source": "https://www.bilibili.com/video/BV1zA15ziE74",
+      "pop": "中",
+      "rel": [
+        "角色",
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "佩施塔",
+      "linyu": "佩施塔",
+      "alias": "佩施塔",
+      "slot": "称呼类",
+      "sense": "【重返未淋】角色，标题「佩施塔的五奶一人生」。",
+      "source": "https://www.bilibili.com/video/BV1Q8kpzuETr",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "周阳婷",
+      "linyu": "周阳婷",
+      "alias": "周阳婷",
+      "slot": "称呼类",
+      "sense": "【欢乐斗地才】栏目角色，标题「周阳婷都可以驾驭」是整活名。",
+      "source": "https://www.bilibili.com/video/BV1wcSuzMEVV",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "马东野",
+      "linyu": "马东野",
+      "alias": "东野先生、横店文老师",
+      "slot": "称呼类",
+      "sense": "2026 年 12 月新梗，抽象圈给横店群演「东野先生」。",
+      "source": "https://www.bilibili.com/video/BV1qmCFzpEAH",
+      "pop": "高",
+      "rel": [
+        "新梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "横店",
+      "linyu": "横店",
+      "alias": "横店团伙",
+      "slot": "称呼类",
+      "sense": "抽象新梗「横店」相关团伙，指「马东野」系列短剧的拍摄班底。",
+      "source": "https://www.bilibili.com/video/BV1qmCFzpEAH",
+      "pop": "中",
+      "rel": [
+        "新梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "淋天鹅",
+      "linyu": "淋天鹅",
+      "alias": "淋天鹅、黑天鹅",
+      "slot": "称呼类",
+      "sense": "《原神》角色「黑天鹅」被空耳成「淋天鹅」，标题「淋天鹅角色PV——摇扔曲」。",
+      "source": "https://www.bilibili.com/video/BV1Hy1TzxEDK",
+      "pop": "高",
+      "rel": [
+        "角色",
+        "空耳"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "飞莎儿",
+      "linyu": "飞莎儿",
+      "alias": "飞莎儿",
+      "slot": "称呼类",
+      "sense": "主窗口内「飞莎儿排到逆天id 通讯录谐音梗搞完了 来玩形近字了」的主角，属形近字梗。",
+      "source": "https://www.bilibili.com/video/BV1Lm1WztEKc",
+      "pop": "中",
+      "rel": [
+        "人物"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "飞莎配形近字",
+      "linyu": "形近字",
+      "alias": "谐音梗",
+      "slot": "称呼类",
+      "sense": "「通讯录谐音梗搞完了，来玩形近字了」指的是把角色名写成形近字，属于本窗口新玩法。",
+      "source": "https://www.bilibili.com/video/BV1Lm1WztEKc",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "摇扔曲",
+      "linyu": "摇扔曲",
+      "alias": "摇扔曲",
+      "slot": "称呼类",
+      "sense": "「淋天鹅角色PV——摇扔曲」，把角色 PV 曲名改写成谐音「摇扔曲」。",
+      "source": "https://www.bilibili.com/video/BV1Hy1TzxEDK",
+      "pop": "中",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "恨如冰",
+      "linyu": "恨如冰",
+      "alias": "恨如冰",
+      "slot": "称呼类",
+      "sense": "「大至冬娜娜《恨如冰》MV泄露」，把恨意比喻成冰的造词，属 2026 年 12 月新歌名梗。",
+      "source": "https://www.bilibili.com/video/BV15TCuzrEGi",
+      "pop": "高",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "惊喜失败",
+      "linyu": "惊喜失败",
+      "alias": "惊喜失败",
+      "slot": "称呼类",
+      "sense": "标题「惊喜失败😡😡😡🥵！！！」的梗词，用于形容翻车瞬间。",
+      "source": "https://www.bilibili.com/video/BV1jPSxzgEbg",
+      "pop": "中",
+      "rel": [
+        "新梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "计算机南梁之歌",
+      "linyu": "计算机南梁之歌",
+      "alias": "南梁之歌",
+      "slot": "称呼类",
+      "sense": "【抽象】栏目歌名「计算机南梁之歌」，把「南梁」当谐音梗玩。",
+      "source": "https://www.bilibili.com/video/BV1CkUxzJEvJ",
+      "pop": "中",
+      "rel": [
+        "新梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "知心沃",
+      "linyu": "知心沃",
+      "alias": "知心沃、性情芙、巧思夜、大气心",
+      "slot": "称呼类",
+      "sense": "【淋神】四条角色评语「知心沃 性情芙 巧思夜 大气心」，每条是角色名前加二字形容词。",
+      "source": "https://www.bilibili.com/video/BV19L1qzdEMP",
+      "pop": "中",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "术男一",
+      "linyu": "术男一",
+      "alias": "术男一",
+      "slot": "称呼类",
+      "sense": "「【淋日方舟】术男一不会输」，指术师职业男性第一，属淋日方舟分区新称呼。",
+      "source": "https://www.bilibili.com/video/BV1CQSLz4EGd",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "男六狙",
+      "linyu": "男六狙",
+      "alias": "男六狙",
+      "slot": "称呼类",
+      "sense": "「还以为是男六狙走出来」，指男性六星狙击干员。",
+      "source": "https://www.bilibili.com/video/BV1sgk4zzEuk",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "小盟约",
+      "linyu": "小盟约",
+      "alias": "小盟约",
+      "slot": "称呼类",
+      "sense": "「淋戍协议」中的小盟约机制，标题「泌术湿男王们发现小盟约被消失在塞纳河畔」。",
+      "source": "https://www.bilibili.com/video/BV1vi1BzwEJm",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "冻柜进货",
+      "linyu": "冻柜进货",
+      "alias": "冻柜",
+      "slot": "称呼类",
+      "sense": "【淋者万象棋】「神秘冰冻女子冻柜进货中」，指冰冻系角色在卡池/局内反复出现。",
+      "source": "https://www.bilibili.com/video/BV1bmSJz1EHY",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "大沙墟",
+      "linyu": "大沙墟",
+      "alias": "大沙墟",
+      "slot": "称呼类",
+      "sense": "【阴淋十三声】栏目里的地名梗，「我奚来大沙墟打榜了」。",
+      "source": "https://www.bilibili.com/video/BV1UY2LzZE5p",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "我奚",
+      "linyu": "我奚",
+      "alias": "我奚",
+      "slot": "称呼类",
+      "sense": "【阴淋十三声】角色自称「我奚」。",
+      "source": "https://www.bilibili.com/video/BV1UY2LzZE5p",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "雪恨",
+      "linyu": "雪恨",
+      "alias": "雪恨",
+      "slot": "称呼类",
+      "sense": "【重返未淋】机制名，标题「叠雪恨」用来叠层输出。",
+      "source": "https://www.bilibili.com/video/BV1zA15ziE74",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "洞知",
+      "linyu": "洞知",
+      "alias": "洞知",
+      "slot": "称呼类",
+      "sense": "【重返未淋】机制名，「叠洞知创伤」。",
+      "source": "https://www.bilibili.com/video/BV1zA15ziE74",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "五奶一人生",
+      "linyu": "五奶一人生",
+      "alias": "五奶一",
+      "slot": "称呼类",
+      "sense": "【重返未淋】栏目名「佩施塔的五奶一人生」，五奶一指五个奶妈。",
+      "source": "https://www.bilibili.com/video/BV1Q8kpzuETr",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "焦点闪回",
+      "linyu": "焦点闪回",
+      "alias": "闪回",
+      "slot": "称呼类",
+      "sense": "【重返未淋】关卡名「焦点闪回三关两回合通关」。",
+      "source": "https://www.bilibili.com/video/BV1DKCUzyEtV",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "共享时代",
+      "linyu": "共享时代",
+      "alias": "共享时代",
+      "slot": "称呼类",
+      "sense": "【β坏3】「鸭鸭开辟全新的共享时代，2027年我就这样端水」。",
+      "source": "https://www.bilibili.com/video/BV1edSTzQEmm",
+      "pop": "中",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "端水",
+      "linyu": "端水",
+      "alias": "端水",
+      "slot": "称呼类",
+      "sense": "同一标题中的「端水」，指资源平均分。",
+      "source": "https://www.bilibili.com/video/BV1edSTzQEmm",
+      "pop": "中",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "萤概念",
+      "linyu": "萤概念",
+      "alias": "萤概念",
+      "slot": "称呼类",
+      "sense": "【β坏3】「你鸭首谈鸭鸭也是萤概念」，是角色同名梗。",
+      "source": "https://www.bilibili.com/video/BV12sCRzdESr",
+      "pop": "低",
+      "rel": [
+        "新梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "流变吼姆",
+      "linyu": "流变吼姆",
+      "alias": "流变吼姆",
+      "slot": "称呼类",
+      "sense": "【β坏3】「这个流变吼姆也太洗脑了吧」，角色/怪物名。",
+      "source": "https://www.bilibili.com/video/BV15vkQzbEvG",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "妓艺战场",
+      "linyu": "妓艺战场",
+      "alias": "妓艺战场",
+      "slot": "称呼类",
+      "sense": "【β坏3】「2026年妓艺战场boss阴度排行」，把「记忆战场」改写成「妓艺战场」。",
+      "source": "https://www.bilibili.com/video/BV1AzUWzyEqg",
+      "pop": "中",
+      "rel": [
+        "分区栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "阴度排行",
+      "linyu": "阴度排行",
+      "alias": "阴度排行",
+      "slot": "称呼类",
+      "sense": "「阴度排行」是强度排行的谐音玩法，主窗口内出现「boss阴度排行」。",
+      "source": "https://www.bilibili.com/video/BV1AzUWzyEqg",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "龙控女子",
+      "linyu": "龙控女子",
+      "alias": "龙控女子",
+      "slot": "称呼类",
+      "sense": "标题「淋语小剧场：龙控女子鉴赏冥古龙中」，指喜欢龙的女性玩家。",
+      "source": "https://www.bilibili.com/video/BV1W91szGE8f",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "S6美食品鉴",
+      "linyu": "S6美食品鉴",
+      "alias": "美食品鉴",
+      "slot": "称呼类",
+      "sense": "【守望淋锋】「交出S6美食品鉴答卷」，把赛季内容试吃戏称美食品鉴。",
+      "source": "https://www.bilibili.com/video/BV1GDCaz6Ehv",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "媚如宅",
+      "linyu": "媚如宅",
+      "alias": "媚如宅",
+      "slot": "称呼类",
+      "sense": "【守望淋锋】「你游就这么继续媚如宅吧」，指角色设计迎合宅向。",
+      "source": "https://www.bilibili.com/video/BV1GDCaz6Ehv",
+      "pop": "低",
+      "rel": [
+        "新梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "甜双",
+      "linyu": "甜双",
+      "alias": "甜双",
+      "slot": "称呼类",
+      "sense": "【守望淋锋】「你们这里谁最会甜双？」，指双排甜腻互动。",
+      "source": "https://www.bilibili.com/video/BV1Gq1PzYEso",
+      "pop": "低",
+      "rel": [
+        "新梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "轮椅男英雄",
+      "linyu": "轮椅男英雄",
+      "alias": "轮椅男",
+      "slot": "称呼类",
+      "sense": "【守望淋锋】「多出几个轮椅男英雄」，指操作简单强度高的男英雄。",
+      "source": "https://www.bilibili.com/video/BV1Gq1PzYEso",
+      "pop": "低",
+      "rel": [
+        "新梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "金妈",
+      "linyu": "金妈",
+      "alias": "金妈",
+      "slot": "称呼类",
+      "sense": "【守望淋锋】「你是怎么跟金妈保证的？」的角色代称。",
+      "source": "https://www.bilibili.com/video/BV1Gq1PzYEso",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "zaddy",
+      "linyu": "zaddy",
+      "alias": "Zaddy、主人",
+      "slot": "称呼类",
+      "sense": "英文 zaddy 的用法，主窗口里与「哈德逊」绑成「哈德逊Zaddy主人」。",
+      "source": "https://www.bilibili.com/video/BV1pLkSzeEGj",
+      "pop": "中",
+      "rel": [
+        "新梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "阴淋师斗技",
+      "linyu": "斗技",
+      "alias": "斗技",
+      "slot": "称呼类",
+      "sense": "《阴阳师》斗技玩法的淋语称呼，主窗口「阴淋师斗技」栏目常见。",
+      "source": "https://www.bilibili.com/video/BV1mpmmzUEzS",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "淋彦鸡",
+      "linyu": "淋彦鸡",
+      "alias": "淋彦鸡",
+      "slot": "称呼类",
+      "sense": "【阴淋师斗技】「后手坐地魔法使者淋彦鸡」，是式神名变体。",
+      "source": "https://www.bilibili.com/video/BV1mpmmzUEzS",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "杀鸡",
+      "linyu": "杀鸡",
+      "alias": "淋明杀鸡",
+      "slot": "称呼类",
+      "sense": "「淋明杀鸡」的简称，主窗口标题里多次单独出现。",
+      "source": "https://www.bilibili.com/video/BV1rx1hzREoY",
+      "pop": "中",
+      "rel": [
+        "分区"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "第 N 期",
+      "linyu": "S2E10",
+      "alias": "S2E、剧集",
+      "slot": "称呼类",
+      "sense": "【淋明杀机】把每期视频编号成剧集 S2E10 / S2E6 / S2E7，属本窗口栏目化特征。",
+      "source": "https://www.bilibili.com/video/BV1rx1hzREoY",
+      "pop": "中",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "走地",
+      "linyu": "走地",
+      "alias": "走地鸡",
+      "slot": "称呼类",
+      "sense": "《黎明杀机》术语，指不会瞬移的杀手。",
+      "source": "https://www.bilibili.com/video/BV1LvUfzPECo",
+      "pop": "低",
+      "rel": [
+        "游戏术语"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "偷电",
+      "linyu": "偷电",
+      "alias": "偷电贼",
+      "slot": "称呼类",
+      "sense": "《黎明杀机》里修发电机的玩家戏称。",
+      "source": "https://www.bilibili.com/video/BV19okrzYE7k",
+      "pop": "低",
+      "rel": [
+        "游戏术语"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "圣心医院",
+      "linyu": "圣心医院",
+      "alias": "圣心",
+      "slot": "称呼类",
+      "sense": "《黎明杀机》地图名，标题「小丑亚特降临圣心医院」。",
+      "source": "https://www.bilibili.com/video/BV19okrzYE7k",
+      "pop": "低",
+      "rel": [
+        "游戏术语"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "亡羊",
+      "linyu": "亡羊",
+      "alias": "亡羊",
+      "slot": "称呼类",
+      "sense": "【淋明杀机】「米娜大跳亡羊八八八手势舞」，是技能名变体。",
+      "source": "https://www.bilibili.com/video/BV1WFC7zEEU8",
+      "pop": "低",
+      "rel": [
+        "游戏术语"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "磨镜仙子",
+      "linyu": "磨镜仙子",
+      "alias": "纳猪布",
+      "slot": "称呼类",
+      "sense": "【淋明杀鸡】「磨镜仙子纳猪布」，是两个角色名拼接。",
+      "source": "https://www.bilibili.com/video/BV16s1bzmECc",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "猪头肉加工厂",
+      "linyu": "猪头肉加工厂",
+      "alias": "加工厂",
+      "slot": "称呼类",
+      "sense": "【淋明杀机】「大女主狂轰滥炸走地最讨厌的猪头肉加工厂」。",
+      "source": "https://www.bilibili.com/video/BV1LvUfzPECo",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "蟒系特务",
+      "linyu": "蟒系特务",
+      "alias": "蟒系",
+      "slot": "称呼类",
+      "sense": "【淋明杀机】「狂暴军团大开良心模式打倒蟒系特务」。",
+      "source": "https://www.bilibili.com/video/BV1B8ULzmEQX",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "姐妹你先鼠",
+      "linyu": "姐妹你先鼠",
+      "alias": "你先鼠",
+      "slot": "称呼类",
+      "sense": "【淋明杀鸡】「姐妹你先鼠，本可放心飞」，是「你先走」的谐音。",
+      "source": "https://www.bilibili.com/video/BV1HmS3zyEys",
+      "pop": "中",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "小产",
+      "linyu": "小产",
+      "alias": "气得小产",
+      "slot": "称呼类",
+      "sense": "【淋明杀机】「本女被队友气得小产」，形容气到流产的夸张说法。",
+      "source": "https://www.bilibili.com/video/BV15w1JzkEH3",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "乳腺增生",
+      "linyu": "乳腺增生",
+      "alias": "气得乳腺增生",
+      "slot": "称呼类",
+      "sense": "同标题里的「气得本女乳腺增生」，属生气描写。",
+      "source": "https://www.bilibili.com/video/BV15w1JzkEH3",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "女明星",
+      "linyu": "女明星",
+      "alias": "女明星",
+      "slot": "称呼类",
+      "sense": "【淋明杀鸡】「女明星前往超市购物却遇监管者尾随」，把角色称作女明星。",
+      "source": "https://www.bilibili.com/video/BV15w1JzkEH3",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "十月怀胎",
+      "linyu": "十月怀胎",
+      "alias": "怀胎",
+      "slot": "称呼类",
+      "sense": "【淋明杀机】「发短视频就跟十月怀胎一样的，别叫」，吐槽更新慢。",
+      "source": "https://www.bilibili.com/video/BV1LvUfzPECo",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "无害的火焰",
+      "linyu": "无害的火焰",
+      "alias": "无害火焰",
+      "slot": "称呼类",
+      "sense": "【淋明杀鸡】「你还以为这只是一阵无害的火焰吗」。",
+      "source": "https://www.bilibili.com/video/BV1rx1hzREoY",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "焦可以组成什么词语",
+      "linyu": "焦可以组成什么词语",
+      "alias": "焦",
+      "slot": "称呼类",
+      "sense": "【淋明杀鸡】「焦可以组成什么词语呢？」，以汉字组词做标题的开场梗。",
+      "source": "https://www.bilibili.com/video/BV1Vy1kzGErm",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "7.3 版本",
+      "linyu": "7.3",
+      "alias": "7.3版本、7.3卡池",
+      "slot": "称呼类",
+      "sense": "《原神》7.3 版本，主窗口内出现「7.3幽茎微绽」「7.3 12月深渊使用率」。",
+      "source": "https://www.bilibili.com/video/BV1KJUQzwEQp",
+      "pop": "高",
+      "rel": [
+        "版本"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "7.2 版本",
+      "linyu": "7.2",
+      "alias": "7.2版本",
+      "slot": "称呼类",
+      "sense": "《原神》7.2 版本，主窗口内出现「【淋神7.2】至冬，我回来了」。",
+      "source": "https://www.bilibili.com/video/BV12rCkz4Ei5",
+      "pop": "中",
+      "rel": [
+        "版本"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "12.2 危局",
+      "linyu": "12.2",
+      "alias": "12.2危局",
+      "slot": "称呼类",
+      "sense": "《绝区零》12 月 2 日危局强袭战，标题「【绝区淋】12.2危局 挽普蕾260000分」。",
+      "source": "https://www.bilibili.com/video/BV1nb1kzpEqK",
+      "pop": "中",
+      "rel": [
+        "版本"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "12.11 防卫战",
+      "linyu": "12.11",
+      "alias": "12.11防卫战",
+      "slot": "称呼类",
+      "sense": "《绝区零》12 月 11 日防卫战。",
+      "source": "https://www.bilibili.com/video/BV1FDUtzXE8p",
+      "pop": "中",
+      "rel": [
+        "版本"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "12.18 危局",
+      "linyu": "12.18",
+      "alias": "12.18危局",
+      "slot": "称呼类",
+      "sense": "《绝区零》12 月 18 日危局强袭战。",
+      "source": "https://www.bilibili.com/video/BV1FDUtzXE8p",
+      "pop": "低",
+      "rel": [
+        "版本"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "12月嘉年华",
+      "linyu": "嘉年华",
+      "alias": "嘉年华",
+      "slot": "称呼类",
+      "sense": "《火影忍者OL》12 月版本活动，标题「12月嘉年华过半」。",
+      "source": "https://www.bilibili.com/video/BV1bD8QzWEdA",
+      "pop": "低",
+      "rel": [
+        "版本"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "S6 赛季",
+      "linyu": "S6",
+      "alias": "S6赛季",
+      "slot": "称呼类",
+      "sense": "《洛克王国》S6 赛季，标题「S6虫队吃到平衡红利了吗」。",
+      "source": "https://www.bilibili.com/video/BV1KTCYzfEPk",
+      "pop": "低",
+      "rel": [
+        "版本"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "2027",
+      "linyu": "2027",
+      "alias": "2027年",
+      "slot": "称呼类",
+      "sense": "标题「2027年我就这样端水」，被用来当跨年愿望句式。",
+      "source": "https://www.bilibili.com/video/BV1edSTzQEmm",
+      "pop": "中",
+      "rel": [
+        "时间"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "圣诞",
+      "linyu": "圣诞",
+      "alias": "圣诞液、圣诞快乐",
+      "slot": "称呼类",
+      "sense": "主窗口覆盖 12 月圣诞，标题大量出现。",
+      "source": "https://www.bilibili.com/video/BV1oeSgzYESR",
+      "pop": "中",
+      "rel": [
+        "节日"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "深渊使用率",
+      "linyu": "使用率",
+      "alias": "深渊使用率",
+      "slot": "称呼类",
+      "sense": "标题「12月深渊使用率」，指角色在深渊的出场率。",
+      "source": "https://www.bilibili.com/video/BV1KJUQzwEQp",
+      "pop": "中",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "末地",
+      "linyu": "终末地",
+      "alias": "终末地",
+      "slot": "称呼类",
+      "sense": "《明日方舟：终末地》的简称，主窗口标题「终末地斗地主」。",
+      "source": "https://www.bilibili.com/video/BV17EyNzrEUQ",
+      "pop": "中",
+      "rel": [
+        "游戏"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "环带斗牌",
+      "linyu": "环带斗牌",
+      "alias": "斗牌",
+      "slot": "称呼类",
+      "sense": "《终末地》里的斗牌玩法，标题「环带斗牌×欢乐斗地主BGM」。",
+      "source": "https://www.bilibili.com/video/BV17EyNzrEUQ",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "星冰队",
+      "linyu": "星冰队",
+      "alias": "星冰队",
+      "slot": "称呼类",
+      "sense": "《崩坏：星穹铁道》配队名「星冰队」，标题「星冰队博弈全输？复写熊神媮女性力量绝地翻盘」。",
+      "source": "https://www.bilibili.com/video/BV12sCRzdESr",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "星孕队",
+      "linyu": "星孕队",
+      "alias": "星孕队",
+      "slot": "称呼类",
+      "sense": "标题「星孕队小技巧」，指星铁某个配队。",
+      "source": "https://www.bilibili.com/video/BV12sCRzdESr",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "复写熊神",
+      "linyu": "复写熊神",
+      "alias": "熊神",
+      "slot": "称呼类",
+      "sense": "标题「复写熊神媮女性力量绝地翻盘」中的角色名。",
+      "source": "https://www.bilibili.com/video/BV12sCRzdESr",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "媮",
+      "linyu": "媮",
+      "alias": "媮女性力量",
+      "slot": "称呼类",
+      "sense": "标题里用「媮」代替偷，属谐音改写。",
+      "source": "https://www.bilibili.com/video/BV12sCRzdESr",
+      "pop": "低",
+      "rel": [
+        "谐音"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "淋语小剧场",
+      "linyu": "小剧场",
+      "alias": "淋语小剧场",
+      "slot": "称呼类",
+      "sense": "主窗口出现「淋语小剧场：龙控女子鉴赏冥古龙中」，是小栏目名。",
+      "source": "https://www.bilibili.com/video/BV1W91szGE8f",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "阴度",
+      "linyu": "阴度",
+      "alias": "阴度排行",
+      "slot": "程度",
+      "sense": "用「阴」表示强度的程度词，如「阴度排行」。",
+      "source": "https://www.bilibili.com/video/BV1AzUWzyEqg",
+      "pop": "中",
+      "rel": [
+        "程度"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "抽象",
+      "linyu": "抽象",
+      "alias": "抽象文化",
+      "slot": "称呼类",
+      "sense": "网络亚文化总称，主窗口多条「抽象」相关。",
+      "source": "https://www.bilibili.com/video/BV1CkUxzJEvJ",
+      "pop": "高",
+      "rel": [
+        "圈层"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "抽象论战",
+      "linyu": "论战",
+      "alias": "抽象论战",
+      "slot": "称呼类",
+      "sense": "标题「【抽象论战】TCC VS 激同」，属 2026 年 12 月栏目。",
+      "source": "https://www.bilibili.com/video/BV1bD8QzWEdA",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "奶家本纪",
+      "linyu": "奶家本纪",
+      "alias": "本纪",
+      "slot": "称呼类",
+      "sense": "标题「Vibe热梗史记——《奶家本纪》奶太祖-奶龙」，套用史记体。",
+      "source": "https://www.bilibili.com/video/BV1bD8QzWEdA",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "小品",
+      "linyu": "小品",
+      "alias": "小品",
+      "slot": "称呼类",
+      "sense": "把二创视频称「小品」，如「小品来袭」「斗技小品一则」。",
+      "source": "https://www.bilibili.com/video/BV1oeSgzYESR",
+      "pop": "中",
+      "rel": [
+        "圈层"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "大结果",
+      "linyu": "大结果",
+      "alias": "A11大结果",
+      "slot": "称呼类",
+      "sense": "「拿到A11大结果」形容拿到超强结果。",
+      "source": "https://www.bilibili.com/video/BV12Q14zHEfT",
+      "pop": "低",
+      "rel": [
+        "新梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "超雄",
+      "linyu": "超雄",
+      "alias": "超雄边野射辅",
+      "slot": "称呼类",
+      "sense": "标题「超雄边野射辅停止操控我们中路小蛋糕的人生」，是夸张形容。",
+      "source": "https://www.bilibili.com/video/BV1M2C2z6Epb",
+      "pop": "中",
+      "rel": [
+        "新梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "边野射辅",
+      "linyu": "边野射辅",
+      "alias": "边野射辅",
+      "slot": "称呼类",
+      "sense": "《王者荣耀》五个位置的统称，标题用作吐槽。",
+      "source": "https://www.bilibili.com/video/BV1M2C2z6Epb",
+      "pop": "低",
+      "rel": [
+        "游戏术语"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "中路小蛋糕",
+      "linyu": "中路小蛋糕",
+      "alias": "小蛋糕",
+      "slot": "称呼类",
+      "sense": "标题里把中单玩家戏称「中路小蛋糕」。",
+      "source": "https://www.bilibili.com/video/BV1M2C2z6Epb",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "媚男日记",
+      "linyu": "媚男日记",
+      "alias": "媚男日记",
+      "slot": "称呼类",
+      "sense": "【王者淋耀】系列栏目「媚男日记6」「媚男日记7」。",
+      "source": "https://www.bilibili.com/video/BV1M2C2z6Epb",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "二女共侍一夫",
+      "linyu": "二女共侍一夫",
+      "alias": "二女共侍一夫",
+      "slot": "称呼类",
+      "sense": "「媚男日记6：二女共侍一夫」中的标题梗。",
+      "source": "https://www.bilibili.com/video/BV1M2C2z6Epb",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "直女勇闯G吧",
+      "linyu": "直女勇闯G吧",
+      "alias": "直女勇闯G吧",
+      "slot": "称呼类",
+      "sense": "「媚男日记7：直女勇闯G吧」。",
+      "source": "https://www.bilibili.com/video/BV1M2C2z6Epb",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "坏女人西施",
+      "linyu": "坏女人西施",
+      "alias": "坏女人",
+      "slot": "称呼类",
+      "sense": "标题「坏女人西施吸干龟男」。",
+      "source": "https://www.bilibili.com/video/BV12Q14zHEfT",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "龟男",
+      "linyu": "龟男",
+      "alias": "龟男",
+      "slot": "称呼类",
+      "sense": "网络贬称词「龟男」，主窗口标题沿用。",
+      "source": "https://www.bilibili.com/video/BV12Q14zHEfT",
+      "pop": "中",
+      "rel": [
+        "黑话"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "高山圣女",
+      "linyu": "高山圣女",
+      "alias": "高山圣女",
+      "slot": "称呼类",
+      "sense": "【王者淋耀】「高山圣女下凡，尔等难逃一吸」。",
+      "source": "https://www.bilibili.com/video/BV1VY1izxE1j",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "狂赌之渊",
+      "linyu": "狂赌之渊",
+      "alias": "狂赌之渊",
+      "slot": "称呼类",
+      "sense": "【淋者荣耀】「让我们一起陷入这狂赌之渊吧」，借动画名。",
+      "source": "https://www.bilibili.com/video/BV1VY1izxE1j",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "吊环动作",
+      "linyu": "吊环动作",
+      "alias": "吊环",
+      "slot": "称呼类",
+      "sense": "【淋者荣耀】「我妲释出一些零难度高美感的吊环动作」。",
+      "source": "https://www.bilibili.com/video/BV12SSMzyEQo",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "意中人霉姨",
+      "linyu": "霉姨",
+      "alias": "霉姨",
+      "slot": "称呼类",
+      "sense": "【淋者荣耀】「我只有我的意中人霉姨能带走」，霉姨指霉霉。",
+      "source": "https://www.bilibili.com/video/BV1fgycz8EDk",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "微女主",
+      "linyu": "微女主",
+      "alias": "微女主",
+      "slot": "称呼类",
+      "sense": "【淋者荣耀】「微女主小乔是一个很好的版权」「微女主来支持了」。",
+      "source": "https://www.bilibili.com/video/BV1fgycz8EDk",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "绝区淋",
+      "linyu": "绝区淋",
+      "alias": "绝区零淋区",
+      "slot": "称呼类",
+      "sense": "《绝区零》淋语分区名，主窗口常用。",
+      "source": "https://www.bilibili.com/video/BV1nb1kzpEqK",
+      "pop": "高",
+      "rel": [
+        "分区"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "大猫猫",
+      "linyu": "大猫猫",
+      "alias": "救救大猫猫",
+      "slot": "称呼类",
+      "sense": "【绝区淋】「救救大猫猫」，角色代称。",
+      "source": "https://www.bilibili.com/video/BV1FDUtzXE8p",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "启墓编演",
+      "linyu": "启墓编演",
+      "alias": "启墓",
+      "slot": "称呼类",
+      "sense": "【绝区淋】「启墓编演：骑士初淋 第四墓161779分」，把「起……」改成「启墓」。",
+      "source": "https://www.bilibili.com/video/BV1FDUtzXE8p",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "骑士初淋",
+      "linyu": "骑士初淋",
+      "alias": "初淋",
+      "slot": "称呼类",
+      "sense": "同上，把「初临」写成「初淋」。",
+      "source": "https://www.bilibili.com/video/BV1FDUtzXE8p",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "第四墓",
+      "linyu": "第四墓",
+      "alias": "第四幕",
+      "slot": "称呼类",
+      "sense": "同上，把「第四幕」写成「第四墓」。",
+      "source": "https://www.bilibili.com/video/BV1FDUtzXE8p",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "危局强袭战",
+      "linyu": "危局",
+      "alias": "危局强袭战",
+      "slot": "称呼类",
+      "sense": "《绝区零》玩法「危局强袭战」，标题简写「危局」。",
+      "source": "https://www.bilibili.com/video/BV1nb1kzpEqK",
+      "pop": "中",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "防卫战",
+      "linyu": "防卫战",
+      "alias": "防卫战",
+      "slot": "称呼类",
+      "sense": "《绝区零》玩法「防卫战」，主窗口多条。",
+      "source": "https://www.bilibili.com/video/BV1FDUtzXE8p",
+      "pop": "中",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "闪亮",
+      "linyu": "闪耀大赛",
+      "alias": "闪耀大赛",
+      "slot": "称呼类",
+      "sense": "【洛克淋国】「一坨幽系美妆蛋在闪耀大赛作威作福」，指洛克王国赛事。",
+      "source": "https://www.bilibili.com/video/BV1KTCYzfEPk",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "美妆蛋",
+      "linyu": "美妆蛋",
+      "alias": "幽系美妆蛋",
+      "slot": "称呼类",
+      "sense": "【洛克淋国】把某个精灵比作「美妆蛋」。",
+      "source": "https://www.bilibili.com/video/BV1KTCYzfEPk",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "恶魔红钻",
+      "linyu": "恶魔红钻",
+      "alias": "红钻",
+      "slot": "称呼类",
+      "sense": "标题「恶魔红钻我祝你星途璀璨」。",
+      "source": "https://www.bilibili.com/video/BV1ogUczNEAK",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "星途璀璨",
+      "linyu": "星途璀璨",
+      "alias": "星途",
+      "slot": "称呼类",
+      "sense": "「我祝你星途璀璨」是诅咒式祝福。",
+      "source": "https://www.bilibili.com/video/BV1ogUczNEAK",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "健康证批发",
+      "linyu": "健康证",
+      "alias": "健康证",
+      "slot": "称呼类",
+      "sense": "【洛克淋国】「健康证批发绝版娱乐阵容」。",
+      "source": "https://www.bilibili.com/video/BV1PuUazTEfy",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "大至冬",
+      "linyu": "大至冬",
+      "alias": "至冬",
+      "slot": "称呼类",
+      "sense": "至冬国的爱称，主窗口标题「大至冬娜娜」。",
+      "source": "https://www.bilibili.com/video/BV15TCuzrEGi",
+      "pop": "中",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "米天帝",
+      "linyu": "米天帝",
+      "alias": "米",
+      "slot": "称呼类",
+      "sense": "【淋神】「新一代贝塔天后和米天帝独占榜首」，米天帝指米哈游系角色。",
+      "source": "https://www.bilibili.com/video/BV1KJUQzwEQp",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "贝塔天后",
+      "linyu": "贝塔天后",
+      "alias": "β天后",
+      "slot": "称呼类",
+      "sense": "标题「新一代贝塔天后和米天帝独占榜首」，用「贝塔」代替「β」。",
+      "source": "https://www.bilibili.com/video/BV1KJUQzwEQp",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "雷龙王",
+      "linyu": "雷龙王",
+      "alias": "雷龙王",
+      "slot": "称呼类",
+      "sense": "标题「米提亚到底是不是雷龙王」，指雷系龙王。",
+      "source": "https://www.bilibili.com/video/BV1yzycz6En5",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "雪王降淋",
+      "linyu": "雪王降淋",
+      "alias": "雪王",
+      "slot": "称呼类",
+      "sense": "【淋神】「雪王降淋」，把蜜雪冰城雪王套进原神。",
+      "source": "https://www.bilibili.com/video/BV12rCkz4Ei5",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "抽如卡",
+      "linyu": "抽如卡",
+      "alias": "抽卡",
+      "slot": "称呼类",
+      "sense": "标题「刻世命抽如卡」「SP笼梦祸津神抽如卡」，把抽卡写成「抽如卡」。",
+      "source": "https://www.bilibili.com/video/BV1WGCvzPE4G",
+      "pop": "中",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "SP笼梦",
+      "linyu": "SP笼梦",
+      "alias": "SP",
+      "slot": "称呼类",
+      "sense": "【阴淋师】「SP笼梦祸津神」，指 SP 稀有度式神。",
+      "source": "https://www.bilibili.com/video/BV1WGCvzPE4G",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "斗技场",
+      "linyu": "斗技场",
+      "alias": "斗技",
+      "slot": "称呼类",
+      "sense": "《阴阳师》PVP 玩法斗技场。",
+      "source": "https://www.bilibili.com/video/BV1mpmmzUEzS",
+      "pop": "中",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "坐地",
+      "linyu": "坐地",
+      "alias": "坐地流",
+      "slot": "称呼类",
+      "sense": "「后手坐地魔法使者」，指不抢速度的打法。",
+      "source": "https://www.bilibili.com/video/BV1mpmmzUEzS",
+      "pop": "低",
+      "rel": [
+        "游戏术语"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "五毛",
+      "linyu": "五毛",
+      "alias": "五毛特效",
+      "slot": "称呼类",
+      "sense": "主窗口标题「五毛也罢八亿也好」里的五毛梗。",
+      "source": "https://www.bilibili.com/video/BV1fgycz8EDk",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "八亿",
+      "linyu": "八亿",
+      "alias": "八亿",
+      "slot": "称呼类",
+      "sense": "同上，「五毛也罢八亿也好」。",
+      "source": "https://www.bilibili.com/video/BV1fgycz8EDk",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "咱娲",
+      "linyu": "咱娲",
+      "alias": "女娲",
+      "slot": "第一人称自称",
+      "sense": "《王者荣耀》女娲玩家的第一人称「咱娲」。",
+      "source": "https://www.bilibili.com/video/BV1VY1izxE1j",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "我舞",
+      "linyu": "我舞",
+      "alias": "舞女",
+      "slot": "第一人称自称",
+      "sense": "《王者荣耀》舞女的第一人称。",
+      "source": "https://www.bilibili.com/video/BV12SSMzyEQo",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "你游",
+      "linyu": "你游",
+      "alias": "这个游戏",
+      "slot": "第二人称",
+      "sense": "圈内对游戏官方的称呼「你游」。",
+      "source": "https://www.bilibili.com/video/BV1GDCaz6Ehv",
+      "pop": "中",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "你阴",
+      "linyu": "你阴",
+      "alias": "阴阳师",
+      "slot": "第二人称",
+      "sense": "对《阴阳师》的称呼。",
+      "source": "https://www.bilibili.com/video/BV1VhkSzWEQC",
+      "pop": "低",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "kv",
+      "linyu": "KV",
+      "alias": "kv",
+      "slot": "称呼类",
+      "sense": "主窗口标题里的「KV」指 Key Visual。",
+      "source": "https://www.bilibili.com/video/BV15cCtzbEqe",
+      "pop": "低",
+      "rel": [
+        "外来词"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "n6",
+      "linyu": "n6",
+      "alias": "n6",
+      "slot": "称呼类",
+      "sense": "主窗口标题「n6」指第 6 难度的关卡。",
+      "source": "https://www.bilibili.com/video/BV1XyUSzKEGn",
+      "pop": "低",
+      "rel": [
+        "游戏术语"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "2+0",
+      "linyu": "2+0",
+      "alias": "2+0",
+      "slot": "称呼类",
+      "sense": "配队/抽卡术语 2+0 命座加武器。",
+      "source": "https://www.bilibili.com/video/BV1yzycz6En5",
+      "pop": "低",
+      "rel": [
+        "游戏术语"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "513",
+      "linyu": "513",
+      "alias": "513",
+      "slot": "称呼类",
+      "sense": "主窗口标题里出现的数字梗。",
+      "source": "https://www.bilibili.com/video/BV1edSTzQEmm",
+      "pop": "低",
+      "rel": [
+        "梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "30 集",
+      "linyu": "30集",
+      "alias": "30集",
+      "slot": "称呼类",
+      "sense": "「横店文老师原创新梗：保洁，30集」，指长篇短剧连载编号。",
+      "source": "https://www.bilibili.com/video/BV1qmCFzpEAH",
+      "pop": "低",
+      "rel": [
+        "梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "保洁",
+      "linyu": "保洁",
+      "alias": "保洁",
+      "slot": "称呼类",
+      "sense": "「保洁，30集」是横店短剧名，成为新梗出处。",
+      "source": "https://www.bilibili.com/video/BV1qmCFzpEAH",
+      "pop": "低",
+      "rel": [
+        "梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "开播",
+      "linyu": "开播",
+      "alias": "开播",
+      "slot": "称呼类",
+      "sense": "直播相关词。",
+      "source": "https://www.bilibili.com/video/BV1bD8QzWEdA",
+      "pop": "低",
+      "rel": [
+        "主播"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "回档",
+      "linyu": "回档",
+      "alias": "回档",
+      "slot": "称呼类",
+      "sense": "游戏回档的说法。",
+      "source": "https://www.bilibili.com/video/BV1qmCFzpEAH",
+      "pop": "低",
+      "rel": [
+        "游戏术语"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "魔怔",
+      "linyu": "魔怔",
+      "alias": "魔怔",
+      "slot": "称呼类",
+      "sense": "形容沉迷。「回档魔怔版本」。",
+      "source": "https://www.bilibili.com/video/BV1qmCFzpEAH",
+      "pop": "中",
+      "rel": [
+        "梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "宇宙",
+      "linyu": "宇宙",
+      "alias": "多元宇宙",
+      "slot": "称呼类",
+      "sense": "「野花香的多元宇宙」「淋语多元宇宙」。",
+      "source": "https://www.bilibili.com/video/BV1qmCFzpEAH",
+      "pop": "低",
+      "rel": [
+        "梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "编年史",
+      "linyu": "编年史",
+      "alias": "编年史",
+      "slot": "称呼类",
+      "sense": "「腐蚀小姐协同FLY妖精天团…」的编年史式标题。",
+      "source": "https://www.bilibili.com/video/BV1RJ2LzqEkr",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "最终兵器",
+      "linyu": "最终兵器",
+      "alias": "最终兵器",
+      "slot": "称呼类",
+      "sense": "「大韩民国大田广域市最终兵器」，指的是一名选手。",
+      "source": "https://www.bilibili.com/video/BV1Hy1TzxEDK",
+      "pop": "低",
+      "rel": [
+        "梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "大田广域市",
+      "linyu": "大田广域市",
+      "alias": "大田",
+      "slot": "称呼类",
+      "sense": "韩国地名梗，主窗口标题出现。",
+      "source": "https://www.bilibili.com/video/BV1Hy1TzxEDK",
+      "pop": "低",
+      "rel": [
+        "梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "小樱花",
+      "linyu": "小樱花",
+      "alias": "小樱花",
+      "slot": "称呼类",
+      "sense": "【洛克淋国】「小樱花！一定要活得像人样！」",
+      "source": "https://www.bilibili.com/video/BV1KTCYzfEPk",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "赛罗奥特曼",
+      "linyu": "赛罗",
+      "alias": "赛罗",
+      "slot": "称呼类",
+      "sense": "「赛罗奥特曼宇宙跃升形态特别篇上线」。",
+      "source": "https://www.bilibili.com/video/BV1ogUczNEAK",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "通讯录联盟",
+      "linyu": "通讯录联盟",
+      "alias": "通讯录英雄",
+      "slot": "称呼类",
+      "sense": "「通讯录联盟：三梦召唤伙伴」，属游戏化称呼。",
+      "source": "https://www.bilibili.com/video/BV1FXUjzQEb6",
+      "pop": "低",
+      "rel": [
+        "圈层"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "召唤伙伴",
+      "linyu": "召唤伙伴",
+      "alias": "召唤",
+      "slot": "称呼类",
+      "sense": "同上，源自卡牌游戏的召唤说法。",
+      "source": "https://www.bilibili.com/video/BV1FXUjzQEb6",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "地才女特务",
+      "linyu": "地才女特务",
+      "alias": "女特务",
+      "slot": "称呼类",
+      "sense": "UP 主名，主窗口活跃度较高。",
+      "source": "https://www.bilibili.com/video/BV1jrkZzUEuJ",
+      "pop": "低",
+      "rel": [
+        "UP"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "阴阳师",
+      "linyu": "阴淋师",
+      "alias": "阴阳师淋区",
+      "slot": "分区",
+      "sense": "《阴阳师》的淋语分区名，主窗口内斗技栏目稳定更新。",
+      "source": "https://www.bilibili.com/video/BV1mpmmzUEzS",
+      "pop": "高",
+      "rel": [
+        "分区",
+        "游戏"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "崩坏：星穹铁道",
+      "linyu": "β坏·星淋铁道",
+      "alias": "星淋铁道",
+      "slot": "分区",
+      "sense": "星淋铁道在 β坏 前缀下的写法，主窗口标题「【β坏·星淋铁道】星神★阿哈：正妻宣言」。",
+      "source": "https://www.bilibili.com/video/BV12sCRzdESr",
+      "pop": "中",
+      "rel": [
+        "分区"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "抽象人物志",
+      "linyu": "抽象人物志",
+      "alias": "抽象历史人物志、人物志",
+      "slot": "称呼类",
+      "sense": "主窗口新起的栏目体：用抽象口吻给历史人物立传，标题「抽象。",
+      "source": "https://www.bilibili.com/video/BV1CkUxzJEvJ",
+      "pop": "中",
+      "rel": [
+        "栏目",
+        "新梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "徐志摩",
+      "linyu": "徐志摩",
+      "alias": "徐志摩",
+      "slot": "称呼类",
+      "sense": "抽象历史人物志选题「抽象历史人物志之：徐志摩」。",
+      "source": "https://www.bilibili.com/video/BV1bD8QzWEdA",
+      "pop": "低",
+      "rel": [
+        "人物"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "亨利八世",
+      "linyu": "亨利八世",
+      "alias": "亨利八世",
+      "slot": "称呼类",
+      "sense": "抽象历史人物志选题「历史抽象人物志亨利八世」。",
+      "source": "https://www.bilibili.com/video/BV1bD8QzWEdA",
+      "pop": "低",
+      "rel": [
+        "人物"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "高斯",
+      "linyu": "高斯",
+      "alias": "高斯",
+      "slot": "称呼类",
+      "sense": "抽象历史人物志选题「历史抽象人物志高斯」。",
+      "source": "https://www.bilibili.com/video/BV1bD8QzWEdA",
+      "pop": "低",
+      "rel": [
+        "人物"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "刘裕",
+      "linyu": "宋武帝刘裕",
+      "alias": "刘裕",
+      "slot": "称呼类",
+      "sense": "抽象历史人物志选题「抽象人物志--宋武帝刘裕」。",
+      "source": "https://www.bilibili.com/video/BV1bD8QzWEdA",
+      "pop": "低",
+      "rel": [
+        "人物"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "吉米·怀特",
+      "linyu": "吉米·怀特",
+      "alias": "怀特",
+      "slot": "称呼类",
+      "sense": "抽象人物传选题「抽象人物传——吉米·怀特」。",
+      "source": "https://www.bilibili.com/video/BV1CkUxzJEvJ",
+      "pop": "低",
+      "rel": [
+        "人物"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "陌淋兮",
+      "linyu": "陌淋兮",
+      "alias": "陌淋兮",
+      "slot": "称呼类",
+      "sense": "主窗口内高频出现的 UP 主名/栏目名，标题固定「【陌淋兮】最新视频上线，求关注！」。",
+      "source": "https://www.bilibili.com/video/BV1Lm1WztEKc",
+      "pop": "低",
+      "rel": [
+        "UP"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "老马子",
+      "linyu": "老马子",
+      "alias": "开心姐",
+      "slot": "称呼类",
+      "sense": "主播「开心姐」的自称，标题「老马子被迫下播」「老马子受苦吧」。",
+      "source": "https://www.bilibili.com/video/BV1jrkZzUEuJ",
+      "pop": "中",
+      "rel": [
+        "主播"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "香茶娜娜",
+      "linyu": "香茶娜娜",
+      "alias": "香茶",
+      "slot": "称呼类",
+      "sense": "那艺娜的衍生称呼，标题「既那艺娜香茶娜娜之后，老马子喜迎香茶开心」。",
+      "source": "https://www.bilibili.com/video/BV1jrkZzUEuJ",
+      "pop": "低",
+      "rel": [
+        "人物"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "香茶开心",
+      "linyu": "香茶开心",
+      "alias": "香茶",
+      "slot": "称呼类",
+      "sense": "同一标题里给开心姐起的对仗称呼。",
+      "source": "https://www.bilibili.com/video/BV1jrkZzUEuJ",
+      "pop": "低",
+      "rel": [
+        "人物"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "鸡蛋焖子",
+      "linyu": "鸡蛋焖子",
+      "alias": "焖子",
+      "slot": "称呼类",
+      "sense": "开心姐直播梗「一根辣椒两个鸡蛋」，是她的拿手菜。",
+      "source": "https://www.bilibili.com/video/BV1jrkZzUEuJ",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "桃树叶子煮水",
+      "linyu": "桃树叶子煮水",
+      "alias": "桃树叶子",
+      "slot": "称呼类",
+      "sense": "开心姐直播自述的偏方梗「自研止痒偏方——桃树叶子煮水」。",
+      "source": "https://www.bilibili.com/video/BV1jrkZzUEuJ",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "魏秀华",
+      "linyu": "魏秀华",
+      "alias": "魏秀华",
+      "slot": "称呼类",
+      "sense": "主窗口标题「冬至祝魏秀华吃倒头饭」「魏秀华VS河南莹莹」里的人物名。",
+      "source": "https://www.bilibili.com/video/BV1jrkZzUEuJ",
+      "pop": "低",
+      "rel": [
+        "人物"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "孙静爹",
+      "linyu": "孙静爹",
+      "alias": "孙静爹",
+      "slot": "称呼类",
+      "sense": "标题「开心姐感谢孙静爹，疑似想给埋汰姐当后妈」里的人物。",
+      "source": "https://www.bilibili.com/video/BV1jrkZzUEuJ",
+      "pop": "低",
+      "rel": [
+        "人物"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "范如富",
+      "linyu": "范如富",
+      "alias": "范如富",
+      "slot": "称呼类",
+      "sense": "标题「询问范如富和那艺娜啥关系惨遭毕业」里的人物名。",
+      "source": "https://www.bilibili.com/video/BV1jrkZzUEuJ",
+      "pop": "低",
+      "rel": [
+        "人物"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "高丛",
+      "linyu": "高丛",
+      "alias": "高丛",
+      "slot": "称呼类",
+      "sense": "标题「提前祝和高丛百年好合」「那就和任君、高丛三人同行」里的人物。",
+      "source": "https://www.bilibili.com/video/BV1jrkZzUEuJ",
+      "pop": "低",
+      "rel": [
+        "人物"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "任君",
+      "linyu": "任君",
+      "alias": "任君",
+      "slot": "称呼类",
+      "sense": "与「高丛」并列出现的人物名。",
+      "source": "https://www.bilibili.com/video/BV1jrkZzUEuJ",
+      "pop": "低",
+      "rel": [
+        "人物"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "三体联动",
+      "linyu": "三体联动",
+      "alias": "三体",
+      "slot": "称呼类",
+      "sense": "《明日方舟》/《无期迷途》类游戏与《三体》联动，标题「0732三体联动限定叶文洁机制前瞻分析」。",
+      "source": "https://www.bilibili.com/video/BV19L1qzdEMP",
+      "pop": "低",
+      "rel": [
+        "版本"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "叶文洁",
+      "linyu": "叶文洁",
+      "alias": "叶文洁",
+      "slot": "称呼类",
+      "sense": "《三体》角色，标题「三体联动限定叶文洁机制前瞻分析」。",
+      "source": "https://www.bilibili.com/video/BV19L1qzdEMP",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "星渊夏音",
+      "linyu": "星渊夏音",
+      "alias": "夏音",
+      "slot": "称呼类",
+      "sense": "三体联动同期角色，标题「0732星渊夏音技能机制前瞻分析」。",
+      "source": "https://www.bilibili.com/video/BV19L1qzdEMP",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "火影忍者OL",
+      "linyu": "火影忍者ol",
+      "alias": "火影ol",
+      "slot": "称呼类",
+      "sense": "《火影忍者OL》的淋语区话题，主窗口「【火影忍者ol】从夯爆到拉完」）。",
+      "source": "https://www.bilibili.com/video/BV1bD8QzWEdA",
+      "pop": "低",
+      "rel": [
+        "游戏"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "火塔",
+      "linyu": "火塔",
+      "alias": "火影塔",
+      "slot": "称呼类",
+      "sense": "「火塔37层」指火影忍者OL 玩法层数。",
+      "source": "https://www.bilibili.com/video/BV1bD8QzWEdA",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "十大流行语",
+      "linyu": "十大流行语",
+      "alias": "流行语",
+      "slot": "称呼类",
+      "sense": "标题「流行语一定要流行！2026「十大流行语」究竟是谁在流行」。",
+      "source": "https://www.bilibili.com/video/BV1bD8QzWEdA",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "文烨已破防",
+      "linyu": "文烨已破防",
+      "alias": "文烨",
+      "slot": "称呼类",
+      "sense": "标题「【文烨已破防】横店文老师原创新梗：保洁，30集」。",
+      "source": "https://www.bilibili.com/video/BV1qmCFzpEAH",
+      "pop": "低",
+      "rel": [
+        "人物"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "大女主",
+      "linyu": "大女主",
+      "alias": "大女主",
+      "slot": "称呼类",
+      "sense": "主窗口标题常用「大女主」给角色立人设。",
+      "source": "https://www.bilibili.com/video/BV1LvUfzPECo",
+      "pop": "中",
+      "rel": [
+        "称呼"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "选择队",
+      "linyu": "选择队",
+      "alias": "选择",
+      "slot": "称呼类",
+      "sense": "标题「【选择队】请选择你喜欢的愿力❤️」「喜欢打这个选择队」。",
+      "source": "https://www.bilibili.com/video/BV1PuUazTEfy",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "猪精队友",
+      "linyu": "猪精队友",
+      "alias": "猪队友",
+      "slot": "称呼类",
+      "sense": "【欢乐斗地才】「不料竟被猪精队友上身坑害」。",
+      "source": "https://www.bilibili.com/video/BV1wcSuzMEVV",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "意中人",
+      "linyu": "意中人",
+      "alias": "意中人霉姨",
+      "slot": "称呼类",
+      "sense": "标题「我只有我的意中人霉姨能带走」。",
+      "source": "https://www.bilibili.com/video/BV1fgycz8EDk",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "守望要你命",
+      "linyu": "守望要你命",
+      "alias": "圣诞要你命",
+      "slot": "称呼类",
+      "sense": "《守望先锋》圣诞翻唱标题「《守望要你命》（翻自 牛姐-圣诞要你命）」。",
+      "source": "https://www.bilibili.com/video/BV1GDCaz6Ehv",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "尖叫皇后OW季",
+      "linyu": "尖叫皇后OW季",
+      "alias": "尖叫皇后",
+      "slot": "称呼类",
+      "sense": "【守望淋锋】栏目名《尖叫皇后OW季》。",
+      "source": "https://www.bilibili.com/video/BV1jB1kzjEEk",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "宇宙天后选秀",
+      "linyu": "宇宙天后选秀",
+      "alias": "天后选秀",
+      "slot": "称呼类",
+      "sense": "【守望淋锋】栏目「宇宙天后选秀开播！我影能黑的只有β」。",
+      "source": "https://www.bilibili.com/video/BV1Gq1PzYEso",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "秃头男老窝",
+      "linyu": "秃头男老窝",
+      "alias": "秃头男",
+      "slot": "称呼类",
+      "sense": "【淋明杀机】标题「黑人姐勇闯秃头男老窝偷电」。",
+      "source": "https://www.bilibili.com/video/BV1HmS3zyEys",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "皮城女警",
+      "linyu": "皮城女警",
+      "alias": "女警",
+      "slot": "称呼类",
+      "sense": "【淋明杀机】标题「怎么这里也有皮城女警啊？！」。",
+      "source": "https://www.bilibili.com/video/BV1HmS3zyEys",
+      "pop": "低",
+      "rel": [
+        "角色"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "双头龙",
+      "linyu": "双头龙",
+      "alias": "连体婴",
+      "slot": "称呼类",
+      "sense": "【淋明杀机】标题「是连体婴是双头龙」。",
+      "source": "https://www.bilibili.com/video/BV1B8ULzmEQX",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "升变天",
+      "linyu": "升变天",
+      "alias": "升变",
+      "slot": "称呼类",
+      "sense": "【β坏3】「升变天衍穿透辅」「升变天再不补强放天气试试呢」。",
+      "source": "https://www.bilibili.com/video/BV15vkQzbEvG",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "泌术湿男王",
+      "linyu": "泌术湿男王",
+      "alias": "湿男王",
+      "slot": "称呼类",
+      "sense": "【淋戍协议】标题「泌术湿男王们发现小盟约被消失在塞纳河畔」。",
+      "source": "https://www.bilibili.com/video/BV1vi1BzwEJm",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "塞纳河畔",
+      "linyu": "塞纳河畔",
+      "alias": "塞纳河",
+      "slot": "称呼类",
+      "sense": "同标题里的地名梗。",
+      "source": "https://www.bilibili.com/video/BV1vi1BzwEJm",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "极速版",
+      "linyu": "极速版",
+      "alias": "淋日方舟极速版",
+      "slot": "称呼类",
+      "sense": "【淋日方舟】「淋日方舟极速版+霉屎大战老叔」。",
+      "source": "https://www.bilibili.com/video/BV1CQSLz4EGd",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "霉屎大战老叔",
+      "linyu": "霉屎大战老叔",
+      "alias": "老叔",
+      "slot": "称呼类",
+      "sense": "同标题里的栏目名。",
+      "source": "https://www.bilibili.com/video/BV1CQSLz4EGd",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "你搞错老头的眼了",
+      "linyu": "你搞错老头的眼了",
+      "alias": "搞错老头的眼",
+      "slot": "称呼类",
+      "sense": "【淋幕之下】标题「你搞错老头的眼了吧！」。",
+      "source": "https://www.bilibili.com/video/BV1w6CVzvEKb",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "南泽大陆",
+      "linyu": "南泽大陆",
+      "alias": "南泽",
+      "slot": "称呼类",
+      "sense": "【淋幕之下】世界观地名「单挑130大汉惨鼠南泽大陆」。",
+      "source": "https://www.bilibili.com/video/BV1TPk4zCEq4",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "130大汉",
+      "linyu": "130大汉",
+      "alias": "单挑130大汉",
+      "slot": "称呼类",
+      "sense": "同标题里「单挑130大汉」的固定说法。",
+      "source": "https://www.bilibili.com/video/BV1TPk4zCEq4",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "FLY妖精天团",
+      "linyu": "FLY妖精天团",
+      "alias": "妖精天团",
+      "slot": "称呼类",
+      "sense": "【淋昏的仙子】「腐蚀小姐协同FLY妖精天团」。",
+      "source": "https://www.bilibili.com/video/BV1RJ2LzqEkr",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "神淋直通终极力量",
+      "linyu": "神淋直通终极力量",
+      "alias": "神淋",
+      "slot": "称呼类",
+      "sense": "同标题里的「神淋直通终极力量」，属栏目标题句式。",
+      "source": "https://www.bilibili.com/video/BV1RJ2LzqEkr",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "交感能量",
+      "linyu": "交感能量",
+      "alias": "交感",
+      "slot": "称呼类",
+      "sense": "【重返未淋】机制名，标题「交点闪回，交感能量，交是女性力量」。",
+      "source": "https://www.bilibili.com/video/BV1DKCUzyEtV",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "抽丹恒爸爸",
+      "linyu": "抽丹恒爸爸",
+      "alias": "丹恒",
+      "slot": "称呼类",
+      "sense": "主窗口标题「抽丹恒爸爸😋」，指抽卡角色丹恒。",
+      "source": "https://www.bilibili.com/video/BV12rCkz4Ei5",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "幽茎微绽",
+      "linyu": "幽茎微绽",
+      "alias": "幽茎",
+      "slot": "称呼类",
+      "sense": "【淋神】7.3 标题「7.3幽茎微绽」，是谐音词。",
+      "source": "https://www.bilibili.com/video/BV1XyUSzKEGn",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "快速竞逐",
+      "linyu": "快速竞逐",
+      "alias": "竞逐",
+      "slot": "称呼类",
+      "sense": "【守望淋锋】「快速竞逐带来了什么！」模式名。",
+      "source": "https://www.bilibili.com/video/BV1Gq1PzYEso",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "素材",
+      "linyu": "素材",
+      "alias": "哈德逊素材",
+      "slot": "称呼类",
+      "sense": "【守望淋锋】「交出哈德逊Zaddy的素材」，圈内把可剪片段称素材。",
+      "source": "https://www.bilibili.com/video/BV14jywzLEod",
+      "pop": "低",
+      "rel": [
+        "圈层"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "乳龙",
+      "linyu": "乳龙",
+      "alias": "辱龙",
+      "slot": "称呼类",
+      "sense": "【β坏3】「你们乳龙的倒计时已经在倒数计时了」。",
+      "source": "https://www.bilibili.com/video/BV15cCtzbEqe",
+      "pop": "低",
+      "rel": [
+        "新梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "淋天鹅角色PV",
+      "linyu": "淋天鹅角色PV",
+      "alias": "摇扔曲",
+      "slot": "称呼类",
+      "sense": "「淋天鹅角色PV——「摇扔曲」」，黑天鹅 PV 的空耳标题。",
+      "source": "https://www.bilibili.com/video/BV1Hy1TzxEDK",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "新梗",
+      "linyu": "新梗",
+      "alias": "新梗速递",
+      "slot": "称呼类",
+      "sense": "主窗口标题「新梗马东野」「九月四大抽象热梗」等，指刚出现的梗。",
+      "source": "https://www.bilibili.com/video/BV1qmCFzpEAH",
+      "pop": "中",
+      "rel": [
+        "梗"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "抽象人物传",
+      "linyu": "抽象人物传",
+      "alias": "抽象人物志",
+      "slot": "称呼类",
+      "sense": "「抽象人物传——吉米·怀特」，与「抽象人物志」并存。",
+      "source": "https://www.bilibili.com/video/BV1CkUxzJEvJ",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "角色PV",
+      "linyu": "角色PV",
+      "alias": "淋天鹅角色PV",
+      "slot": "称呼类",
+      "sense": "「淋天鹅角色PV——摇扔曲」。",
+      "source": "https://www.bilibili.com/video/BV1Hy1TzxEDK",
+      "pop": "低",
+      "rel": [
+        "游戏术语"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "逆天id",
+      "linyu": "逆天id",
+      "alias": "逆天ID",
+      "slot": "称呼类",
+      "sense": "「飞莎儿排到逆天id 通讯录谐音梗搞完了 来玩形近字了」。",
+      "source": "https://www.bilibili.com/video/BV1Lm1WztEKc",
+      "pop": "低",
+      "rel": [
+        "名场面"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "出分",
+      "linyu": "出分",
+      "alias": "出分时间",
+      "slot": "称呼类",
+      "sense": "「瑟莉姆出分」「看雪薇出分」里的出分，指成绩/结算分。",
+      "source": "https://www.bilibili.com/video/BV12sCRzdESr",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "强度榜",
+      "linyu": "强度榜",
+      "alias": "梯队榜",
+      "slot": "称呼类",
+      "sense": "标题「三王强度梯队榜」「角色强度榜」。",
+      "source": "https://www.bilibili.com/video/BV1bD8QzWEdA",
+      "pop": "中",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "机制",
+      "linyu": "机制",
+      "alias": "技能机制",
+      "slot": "称呼类",
+      "sense": "标题「技能机制前瞻分析」「新机制」。",
+      "source": "https://www.bilibili.com/video/BV19L1qzdEMP",
+      "pop": "中",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "配队",
+      "linyu": "配队",
+      "alias": "组队",
+      "slot": "称呼类",
+      "sense": "标题「配队用法」「阵容配队」。",
+      "source": "https://www.bilibili.com/video/BV19L1qzdEMP",
+      "pop": "中",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "特别期",
+      "linyu": "特别期",
+      "alias": "特别节目",
+      "slot": "称呼类",
+      "sense": "【淋明杀机】「特别期 {圣诞快乐，新年快乐❤}」。",
+      "source": "https://www.bilibili.com/video/BV1oeSgzYESR",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "前瞻分析",
+      "linyu": "前瞻分析",
+      "alias": "机制前瞻",
+      "slot": "称呼类",
+      "sense": "技能机制前瞻的标题词，「0732星渊夏音技能机制前瞻分析」。",
+      "source": "https://www.bilibili.com/video/BV19L1qzdEMP",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "开荒攻略",
+      "linyu": "开荒攻略",
+      "alias": "开荒",
+      "slot": "称呼类",
+      "sense": "新手开局攻略，「30000块完美开荒攻略」。",
+      "source": "https://www.bilibili.com/video/BV1PuUazTEfy",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "兑换优先级",
+      "linyu": "兑换优先级",
+      "alias": "兑换顺序",
+      "slot": "称呼类",
+      "sense": "兑换推荐顺序，「0732全监察烙印兑换优先级从夯到拉排名」。",
+      "source": "https://www.bilibili.com/video/BV19L1qzdEMP",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "强度梯队",
+      "linyu": "强度梯队",
+      "alias": "梯队榜",
+      "slot": "称呼类",
+      "sense": "强度排行，「三王强度梯队榜」。",
+      "source": "https://www.bilibili.com/video/BV1PuUazTEfy",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "上线时间",
+      "linyu": "上线时间",
+      "alias": "上线",
+      "slot": "称呼类",
+      "sense": "角色上线时间，标题「上线时间和深渊开门冲突」。",
+      "source": "https://www.bilibili.com/video/BV1KJUQzwEQp",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "素材来源",
+      "linyu": "素材来源",
+      "alias": "素材",
+      "slot": "称呼类",
+      "sense": "简介里标注的素材出处，「素材来源 郑若曲」。",
+      "source": "https://www.bilibili.com/video/BV1Vf1xzZEcj",
+      "pop": "低",
+      "rel": [
+        "圈层"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "角色介绍",
+      "linyu": "角色介绍",
+      "alias": "介绍切片",
+      "slot": "称呼类",
+      "sense": "「单角色介绍切片」。",
+      "source": "https://www.bilibili.com/video/BV1CkUxzJEvJ",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "卡池",
+      "linyu": "卡池",
+      "alias": "池子",
+      "slot": "称呼类",
+      "sense": "抽卡池，「瑟莉姆卡池什么时候开」。",
+      "source": "https://www.bilibili.com/video/BV151SczNEc5",
+      "pop": "中",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "演示",
+      "linyu": "演示",
+      "alias": "实机演示",
+      "slot": "称呼类",
+      "sense": "主窗口标题里的演示视频。",
+      "source": "https://www.bilibili.com/video/BV1edSTzQEmm",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "回放",
+      "linyu": "回放",
+      "alias": "回放码",
+      "slot": "称呼类",
+      "sense": "「回放码PDBSP4」里的回放。",
+      "source": "https://www.bilibili.com/video/BV1Gq1PzYEso",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "排名",
+      "linyu": "排名",
+      "alias": "排行",
+      "slot": "称呼类",
+      "sense": "「王者daddy的排名 刚刚已确定」。",
+      "source": "https://www.bilibili.com/video/BV19L1qzdEMP",
+      "pop": "低",
+      "rel": [
+        "玩法"
+      ],
+      "freshness": "new"
+    },
+    {
+      "zh": "录屏",
+      "linyu": "录屏",
+      "alias": "录屏组",
+      "slot": "称呼类",
+      "sense": "「Snow_斗泷录屏组账号」里的录屏。",
+      "source": "https://www.bilibili.com/video/BV1Hy1TzxEDK",
+      "pop": "低",
+      "rel": [
+        "栏目"
+      ],
+      "freshness": "new"
     }
   ],
   "rules": [
@@ -59948,9 +63215,969 @@ window.__SEED_DATA = {
       "scene": "调侃",
       "examples": "求你了嗲。",
       "src": "http://mp.weixin.qq.com/s?__biz=MzIyMzcwMzU4Ng==&mid=2247488598&idx=3&sn=beb9439fbf50e2b9a2a140707be80948"
+    },
+    {
+      "pattern": "(?:【|\\[)?(?:淋明杀机|淋明杀鸡)(?:】|\\])?",
+      "template": "【淋明杀机】",
+      "note": "淋明杀机分区标题前缀，两种写法「杀机/杀鸡」并存。",
+      "scene": "视频标题",
+      "examples": "【淋明杀鸡】女明星前往超市购物却遇监管者尾随；【淋明杀机】圣诞快乐",
+      "src": "https://www.bilibili.com/video/BV1oeSgzYESR"
+    },
+    {
+      "pattern": "(?:【|\\[)?(?:淋明杀鸡)(?:】|\\])?",
+      "template": "【淋明杀鸡】",
+      "note": "「杀鸡」写法更常见于团建向标题。",
+      "scene": "视频标题",
+      "examples": "【淋明杀鸡】姐妹你先鼠，本可放心飞",
+      "src": "https://www.bilibili.com/video/BV1HmS3zyEys"
+    },
+    {
+      "pattern": "(?:【|\\[)?β坏3(?:】|\\])?",
+      "template": "【β坏3】",
+      "note": "《崩坏3》的淋语分区标题。",
+      "scene": "视频标题",
+      "examples": "【β坏3】恭喜鸭鸭开辟全新的共享时代",
+      "src": "https://www.bilibili.com/video/BV1edSTzQEmm"
+    },
+    {
+      "pattern": "(?:【|\\[)?贝坏3(?:】|\\])?",
+      "template": "【贝坏3】",
+      "note": "β坏3 的「贝」写法。",
+      "scene": "视频标题",
+      "examples": "【贝坏3】你龙的小品又更新了",
+      "src": "https://www.bilibili.com/video/BV15cCtzbEqe"
+    },
+    {
+      "pattern": "(?:【|\\[)?淋日方舟(?:】|\\])?",
+      "template": "【淋日方舟】",
+      "note": "《明日方舟》淋语分区标题。",
+      "scene": "视频标题",
+      "examples": "【淋日方舟】术男一不会输",
+      "src": "https://www.bilibili.com/video/BV1CQSLz4EGd"
+    },
+    {
+      "pattern": "(?:【|\\[)?欢乐斗地才(?:】|\\])?",
+      "template": "【欢乐斗地才】",
+      "note": "《欢乐斗地主》淋语分区标题。",
+      "scene": "视频标题",
+      "examples": "【欢乐斗地才】圣诞液自我放纵",
+      "src": "https://www.bilibili.com/video/BV1wcSuzMEVV"
+    },
+    {
+      "pattern": "(?:【|\\[)?淋者万象棋(?:】|\\])?",
+      "template": "【淋者万象棋】",
+      "note": "《王者万象棋》淋语分区标题。",
+      "scene": "视频标题",
+      "examples": "【淋者万象棋】神秘冰冻女子冻柜进货中",
+      "src": "https://www.bilibili.com/video/BV1bmSJz1EHY"
+    },
+    {
+      "pattern": "(?:【|\\[)?淋幕之下(?:】|\\])?",
+      "template": "【淋幕之下】",
+      "note": "淋幕之下栏目名。",
+      "scene": "视频标题",
+      "examples": "【淋幕之下】我纱有两个身份",
+      "src": "https://www.bilibili.com/video/BV1F4CqzaEPN"
+    },
+    {
+      "pattern": "(?:【|\\[)?阴淋十三声(?:】|\\])?",
+      "template": "【阴淋十三声】",
+      "note": "《燕云十六声》淋语分区标题。",
+      "scene": "视频标题",
+      "examples": "【阴淋十三声】我奚来大沙墟打榜了",
+      "src": "https://www.bilibili.com/video/BV1UY2LzZE5p"
+    },
+    {
+      "pattern": "(?:【|\\[)?淋昏的仙子(?:】|\\])?",
+      "template": "【淋昏的仙子】",
+      "note": "淋昏的仙子栏目名。",
+      "scene": "视频标题",
+      "examples": "【淋昏的仙子】腐蚀小姐协同FLY妖精天团",
+      "src": "https://www.bilibili.com/video/BV1RJ2LzqEkr"
+    },
+    {
+      "pattern": "(?:【|\\[)?重返未淋(?:1999)?(?:】|\\])?",
+      "template": "【重返未淋】",
+      "note": "《重返未来：1999》淋语分区标题。",
+      "scene": "视频标题",
+      "examples": "【重返未淋】七友人别掉队了",
+      "src": "https://www.bilibili.com/video/BV1zA15ziE74"
+    },
+    {
+      "pattern": "(?:【|\\[)?淋兰之剑(?:】|\\])?",
+      "template": "【淋兰之剑】",
+      "note": "《铃兰之剑》淋语分区标题。",
+      "scene": "视频标题",
+      "examples": "【淋兰之剑｜绝境之塔】淋在ID",
+      "src": "https://www.bilibili.com/video/BV1tAURzzE6u"
+    },
+    {
+      "pattern": "(?:【|\\[)?淋戍协议(?:】|\\])?",
+      "template": "【淋戍协议】",
+      "note": "《明日方舟》卫戍协议玩法标题。",
+      "scene": "视频标题",
+      "examples": "【淋戍协议】泌术湿男王们发现小盟约被消失在塞纳河。",
+      "src": "https://www.bilibili.com/video/BV1vi1BzwEJm"
+    },
+    {
+      "pattern": "我律(?:已)?",
+      "template": "我律",
+      "note": "【淋者万象棋】角色自称「我律」。",
+      "scene": "角色自称",
+      "examples": "我律已与花铁T切割",
+      "src": "https://www.bilibili.com/video/BV15pUjzGECo"
+    },
+    {
+      "pattern": "花铁T",
+      "template": "花铁T",
+      "note": "【淋者万象棋】角色黑话。",
+      "scene": "角色称呼",
+      "examples": "我律已与花铁T切割",
+      "src": "https://www.bilibili.com/video/BV15pUjzGECo"
+    },
+    {
+      "pattern": "我奚",
+      "template": "我奚",
+      "note": "【阴淋十三声】角色自称。",
+      "scene": "角色自称",
+      "examples": "我奚来大沙墟打榜了",
+      "src": "https://www.bilibili.com/video/BV1UY2LzZE5p"
+    },
+    {
+      "pattern": "大沙墟",
+      "template": "大沙墟",
+      "note": "【阴淋十三声】地名梗。",
+      "scene": "地名",
+      "examples": "我奚来大沙墟打榜了",
+      "src": "https://www.bilibili.com/video/BV1UY2LzZE5p"
+    },
+    {
+      "pattern": "我华(?:只是)?",
+      "template": "我华",
+      "note": "【淋者万象棋】角色自称。",
+      "scene": "角色自称",
+      "examples": "我华只是有点恋老而已",
+      "src": "https://www.bilibili.com/video/BV1M81tzxEpr"
+    },
+    {
+      "pattern": "恋老",
+      "template": "恋老",
+      "note": "【淋者万象棋】「我华只是有点恋老而已。",
+      "scene": "吐槽",
+      "examples": "我华只是有点恋老而已",
+      "src": "https://www.bilibili.com/video/BV1M81tzxEpr"
+    },
+    {
+      "pattern": "我纱",
+      "template": "我纱",
+      "note": "【淋幕之下】妃纱儿自称。",
+      "scene": "角色自称",
+      "examples": "我纱有两个身份，一个是幽灵",
+      "src": "https://www.bilibili.com/video/BV1F4CqzaEPN"
+    },
+    {
+      "pattern": "羊幕(?:首谈)?",
+      "template": "羊幕",
+      "note": "【淋幕之下】角色。",
+      "scene": "角色称呼",
+      "examples": "羊幕首谈单挑130大汉惨鼠南泽大陆",
+      "src": "https://www.bilibili.com/video/BV1TPk4zCEq4"
+    },
+    {
+      "pattern": "我鸭(?:首谈)?",
+      "template": "我鸭",
+      "note": "【β坏3】布洛妮娅自称「我鸭」。",
+      "scene": "角色自称",
+      "examples": "你鸭首谈鸭鸭也是萤概念",
+      "src": "https://www.bilibili.com/video/BV12sCRzdESr"
+    },
+    {
+      "pattern": "你鸭",
+      "template": "你鸭",
+      "note": "【β坏3】对布洛妮娅的称呼。",
+      "scene": "角色称呼",
+      "examples": "你鸭首谈鸭鸭也是萤概念",
+      "src": "https://www.bilibili.com/video/BV12sCRzdESr"
+    },
+    {
+      "pattern": "鸭鸭",
+      "template": "鸭鸭",
+      "note": "【β坏3】布洛妮娅昵称。",
+      "scene": "角色称呼",
+      "examples": "鸭鸭开辟全新的共享时代",
+      "src": "https://www.bilibili.com/video/BV1edSTzQEmm"
+    },
+    {
+      "pattern": "你龙",
+      "template": "你龙",
+      "note": "【β坏3】对龙科的称呼。",
+      "scene": "角色称呼",
+      "examples": "你龙的buff量…蜜雪的销量",
+      "src": "https://www.bilibili.com/video/BV1W91szGE8f"
+    },
+    {
+      "pattern": "龙科",
+      "template": "龙科",
+      "note": "【β坏3】角色名。",
+      "scene": "角色称呼",
+      "examples": "原来龙科被这么多人恨吗",
+      "src": "https://www.bilibili.com/video/BV1JJk4zYEU9"
+    },
+    {
+      "pattern": "乳龙",
+      "template": "乳龙",
+      "note": "【β坏3】「乳龙」= 辱龙。",
+      "scene": "吐槽",
+      "examples": "你们乳龙的倒计时已经在倒数计时了",
+      "src": "https://www.bilibili.com/video/BV15cCtzbEqe"
+    },
+    {
+      "pattern": "灯灯姐",
+      "template": "灯灯姐",
+      "note": "【β坏3】角色称呼。",
+      "scene": "角色称呼",
+      "examples": "感觉灯灯姐环外好沧桑好落魄",
+      "src": "https://www.bilibili.com/video/BV1uVu1dzCEnm"
+    },
+    {
+      "pattern": "雪薇",
+      "template": "雪薇",
+      "note": "【β坏3】角色名。",
+      "scene": "角色称呼",
+      "examples": "看得出来雪薇的提升了",
+      "src": "https://www.bilibili.com/video/BV16NSuzeEET"
+    },
+    {
+      "pattern": "瑟莉姆",
+      "template": "瑟莉姆",
+      "note": "【β坏3】角色名。",
+      "scene": "角色称呼",
+      "examples": "瑟莉姆卡池什么时候开",
+      "src": "https://www.bilibili.com/video/BV1pUKdzLEbH"
+    },
+    {
+      "pattern": "挽普蕾",
+      "template": "挽普蕾",
+      "note": "【绝区淋】角色名。",
+      "scene": "角色称呼",
+      "examples": "12.2危局 挽普蕾260000分",
+      "src": "https://www.bilibili.com/video/BV1nb1kzpEqK"
+    },
+    {
+      "pattern": "挽昼(?:降淋)?",
+      "template": "挽昼降淋",
+      "note": "【绝区淋】角色降淋梗。",
+      "scene": "名场面",
+      "examples": "【绝区淋】挽昼降淋",
+      "src": "https://www.bilibili.com/video/BV1Vr16ziEDr"
+    },
+    {
+      "pattern": "橘妃|薇妃",
+      "template": "橘妃薇妃",
+      "note": "【绝区淋】角色「妃」字尊称。",
+      "scene": "角色称呼",
+      "examples": "橘妃薇妃回宫！都跪下吧~",
+      "src": "https://www.bilibili.com/video/BV1nb1kzpEqK"
+    },
+    {
+      "pattern": "大猫猫",
+      "template": "大猫猫",
+      "note": "【绝区淋】角色代称。",
+      "scene": "角色称呼",
+      "examples": "【绝区淋】救救大猫猫😿",
+      "src": "https://www.bilibili.com/video/BV12xmfzjEyC"
+    },
+    {
+      "pattern": "七友人",
+      "template": "七友人",
+      "note": "【重返未淋】角色/机制。",
+      "scene": "角色称呼",
+      "examples": "七友人别掉队了！我们需要更多的雪恨来叠洞知创伤",
+      "src": "https://www.bilibili.com/video/BV1zA15ziE74"
+    },
+    {
+      "pattern": "佩施塔",
+      "template": "佩施塔",
+      "note": "【重返未淋】角色名。",
+      "scene": "角色称呼",
+      "examples": "【重返未淋】佩施塔的五奶一人生",
+      "src": "https://www.bilibili.com/video/BV1Q8kpzuETr"
+    },
+    {
+      "pattern": "西西莉亚|阿尔巴",
+      "template": "西西莉亚",
+      "note": "【淋幕之下】角色名。",
+      "scene": "角色称呼",
+      "examples": "西西莉亚是我家但我不会忘记阿尔巴",
+      "src": "https://www.bilibili.com/video/BV1i5SuztEMw"
+    },
+    {
+      "pattern": "妃纱儿",
+      "template": "妃纱儿",
+      "note": "【淋幕之下】角色名。",
+      "scene": "角色称呼",
+      "examples": "小三撕β之妃纱儿掌掴羊宫妃娜",
+      "src": "https://www.bilibili.com/video/BV1DGUbzqEA4"
+    },
+    {
+      "pattern": "腐蚀小姐",
+      "template": "腐蚀小姐",
+      "note": "【淋昏的仙子】角色名。",
+      "scene": "角色称呼",
+      "examples": "腐蚀小姐协同FLY妖精天团",
+      "src": "https://www.bilibili.com/video/BV1RJ2LzqEkr"
+    },
+    {
+      "pattern": "我祸",
+      "template": "我祸",
+      "note": "【阴淋师】祸津神自称。",
+      "scene": "角色自称",
+      "examples": "我祸发文澄清抢铃彦姬老公绯闻",
+      "src": "https://www.bilibili.com/video/BV1VhkSzWEQC"
+    },
+    {
+      "pattern": "刻世命",
+      "template": "刻世命",
+      "note": "【阴淋师】式神名。",
+      "scene": "角色称呼",
+      "examples": "刻世命抽如卡",
+      "src": "https://www.bilibili.com/video/BV1WGCvzPE4G"
+    },
+    {
+      "pattern": "星熊(?:释放)?",
+      "template": "星熊",
+      "note": "【阴淋师】式神名。",
+      "scene": "角色称呼",
+      "examples": "星熊释放男性魅力害死所有人",
+      "src": "https://www.bilibili.com/video/BV1Fakvz4Eri"
+    },
+    {
+      "pattern": "神无月",
+      "template": "神无月",
+      "note": "【阴淋师】式神名。",
+      "scene": "角色称呼",
+      "examples": "神无月什么时候削弱",
+      "src": "https://www.bilibili.com/video/BV1mpmmzUEzS"
+    },
+    {
+      "pattern": "我琴",
+      "template": "我琴",
+      "note": "【阴雄淋盟】琴女自称。",
+      "scene": "角色自称",
+      "examples": "你琴美神降淋",
+      "src": "https://www.bilibili.com/video/BV1Vf1xzZEcj"
+    },
+    {
+      "pattern": "你琴",
+      "template": "你琴",
+      "note": "【阴雄淋盟】对琴女称呼。",
+      "scene": "角色称呼",
+      "examples": "【阴雄淋盟】你琴美神降淋",
+      "src": "https://www.bilibili.com/video/BV1Vf1xzZEcj"
+    },
+    {
+      "pattern": "我鱼",
+      "template": "我鱼",
+      "note": "【阴雄淋盟】娜美自称。",
+      "scene": "角色自称",
+      "examples": "【阴雄淋盟】我鱼唤潮全场",
+      "src": "https://www.bilibili.com/video/BV1WxUbzZEGt"
+    },
+    {
+      "pattern": "大至冬娜娜",
+      "template": "大至冬娜娜",
+      "note": "【淋神】至冬爱称。",
+      "scene": "角色称呼",
+      "examples": "大至冬娜娜《恨如冰》MV泄露",
+      "src": "https://www.bilibili.com/video/BV15TCuzrEGi"
+    },
+    {
+      "pattern": "冰婆",
+      "template": "冰婆",
+      "note": "【淋神】冰系角色戏称。",
+      "scene": "角色称呼",
+      "examples": "只是抽个00冰婆怎么这么多戏",
+      "src": "https://www.bilibili.com/video/BV1Fum9zXEL7"
+    },
+    {
+      "pattern": "米提亚",
+      "template": "米提亚",
+      "note": "【淋神】角色名。",
+      "scene": "角色称呼",
+      "examples": "未解之谜 米提亚到底是不是雷龙王",
+      "src": "https://www.bilibili.com/video/BV1yzycz6En5"
+    },
+    {
+      "pattern": "薇斯纳",
+      "template": "薇斯纳",
+      "note": "【淋神】角色名。",
+      "scene": "角色称呼",
+      "examples": "薇斯纳，你输了还要耍赖吗",
+      "src": "https://www.bilibili.com/video/BV1JqSAzJEsq"
+    },
+    {
+      "pattern": "安娜丝塔夏",
+      "template": "安娜丝塔夏",
+      "note": "【淋神】角色名。",
+      "scene": "角色称呼",
+      "examples": "安娜丝塔夏惨遭陷害是谁干的",
+      "src": "https://www.bilibili.com/video/BV1KJUQzwEQp"
+    },
+    {
+      "pattern": "莱菲法",
+      "template": "莱菲法",
+      "note": "【淋神】角色名。",
+      "scene": "角色称呼",
+      "examples": "7.3幽茎微绽n6 成男C莱菲法71秒",
+      "src": "https://www.bilibili.com/video/BV1XyUSzKEGn"
+    },
+    {
+      "pattern": "雪王(?:降淋)?",
+      "template": "雪王降淋",
+      "note": "【淋神】蜜雪冰城联动梗。",
+      "scene": "名场面",
+      "examples": "【淋神】雪王降淋",
+      "src": "https://www.bilibili.com/video/BV1aimUzfEr4"
+    },
+    {
+      "pattern": "哈德逊",
+      "template": "哈德逊",
+      "note": "【守望淋锋】角色名。",
+      "scene": "角色称呼",
+      "examples": "是时候给你游新晋爸爸zaddy主人汇报一下S5竞。",
+      "src": "https://www.bilibili.com/video/BV1pLkSzeEGj"
+    },
+    {
+      "pattern": "zaddy|Zaddy",
+      "template": "Zaddy",
+      "note": "【守望淋锋】英文「daddy」变体。",
+      "scene": "角色称呼",
+      "examples": "哈德逊Zaddy的素材",
+      "src": "https://www.bilibili.com/video/BV14jywzLEod"
+    },
+    {
+      "pattern": "花男",
+      "template": "花男",
+      "note": "【守望淋锋】源氏黑话。",
+      "scene": "角色称呼",
+      "examples": "俩C：奶呢？花男：奶呢！",
+      "src": "https://www.bilibili.com/video/BV1jrkZzUEuJ"
+    },
+    {
+      "pattern": "甜双",
+      "template": "甜双",
+      "note": "【守望淋锋】甜蜜双排。",
+      "scene": "玩法",
+      "examples": "你们这里谁最会甜双？",
+      "src": "https://www.bilibili.com/video/BV1Gq1PzYEso"
+    },
+    {
+      "pattern": "摩西",
+      "template": "摩西",
+      "note": "【守望淋锋】天使 Mercy 的昵称。",
+      "scene": "角色称呼",
+      "examples": "善良是我摩的伪装",
+      "src": "https://www.bilibili.com/video/BV1jB1kzjEEk"
+    },
+    {
+      "pattern": "轮椅(?:男英雄)?",
+      "template": "轮椅男英雄",
+      "note": "【守望淋锋】操作简单的强势英雄。",
+      "scene": "吐槽",
+      "examples": "多出几个轮椅男英雄",
+      "src": "https://www.bilibili.com/video/BV1Gq1PzYEso"
+    },
+    {
+      "pattern": "魅如宅|媚如宅",
+      "template": "媚如宅",
+      "note": "【守望淋锋】「你游就这么继续媚如宅吧。",
+      "scene": "吐槽",
+      "examples": "你游就这么继续媚如宅吧",
+      "src": "https://www.bilibili.com/video/BV1GDCaz6Ehv"
+    },
+    {
+      "pattern": "微女主",
+      "template": "微女主",
+      "note": "【淋者荣耀】系列称呼「微女主小乔」。",
+      "scene": "角色称呼",
+      "examples": "微女主小乔是一个很好的版权",
+      "src": "https://www.bilibili.com/video/BV1fgycz8EDk"
+    },
+    {
+      "pattern": "媚男日记\\d?",
+      "template": "媚男日记",
+      "note": "【王者淋耀】系列栏目。",
+      "scene": "栏目",
+      "examples": "媚男日记6：二女共侍一夫",
+      "src": "https://www.bilibili.com/video/BV1pj1izTEvy"
+    },
+    {
+      "pattern": "超雄(?:边野射辅)?",
+      "template": "超雄边野射辅",
+      "note": "【淋者荣耀】「超雄边野射辅停止操控我们中路小蛋糕的人生」。",
+      "scene": "吐槽",
+      "examples": "超雄边野射辅停止操控我们中路小蛋糕的人生",
+      "src": "https://www.bilibili.com/video/BV1M2C2z6Epb"
+    },
+    {
+      "pattern": "中路小蛋糕",
+      "template": "中路小蛋糕",
+      "note": "【淋者荣耀】中单玩家爱称。",
+      "scene": "角色称呼",
+      "examples": "超雄边野射辅停止操控我们中路小蛋糕的人生",
+      "src": "https://www.bilibili.com/video/BV1M2C2z6Epb"
+    },
+    {
+      "pattern": "坏女人西施",
+      "template": "坏女人西施",
+      "note": "【淋耀】坏女人西施吸干龟男。",
+      "scene": "角色称呼",
+      "examples": "坏女人西施吸干龟男拿到A11大结果",
+      "src": "https://www.bilibili.com/video/BV12Q14zHEfT"
+    },
+    {
+      "pattern": "龟男",
+      "template": "龟男",
+      "note": "网络贬称，标题「吸干龟男」。",
+      "scene": "黑话",
+      "examples": "坏女人西施吸干龟男",
+      "src": "https://www.bilibili.com/video/BV12Q14zHEfT"
+    },
+    {
+      "pattern": "高山圣女",
+      "template": "高山圣女",
+      "note": "【王者淋耀】「高山圣女下凡，尔等难逃一吸」。",
+      "scene": "名场面",
+      "examples": "高山圣女下凡，尔等难逃一吸",
+      "src": "https://www.bilibili.com/video/BV1VY1izxE1j"
+    },
+    {
+      "pattern": "主人们?(?:！|!)?请吩咐",
+      "template": "主人们请吩咐",
+      "note": "【淋者荣耀】妲己台词改。",
+      "scene": "台词",
+      "examples": "主人们！请尽情吩咐——妲己吧！",
+      "src": "https://www.bilibili.com/video/BV12SSMzyEQo"
+    },
+    {
+      "pattern": "我娲|咱娲",
+      "template": "我娲",
+      "note": "【王者】女娲玩家自称。",
+      "scene": "角色自称",
+      "examples": "没人可以躲过我娲的眼睛",
+      "src": "https://www.bilibili.com/video/BV1LP1gznEAD"
+    },
+    {
+      "pattern": "我泔",
+      "template": "我泔",
+      "note": "【淋者荣耀】甄姬自称。",
+      "scene": "角色自称",
+      "examples": "我泔表示一切都素最好的安排",
+      "src": "https://www.bilibili.com/video/BV1dDUGziEoB"
+    },
+    {
+      "pattern": "我妲",
+      "template": "我妲",
+      "note": "【淋者荣耀】妲己自称。",
+      "scene": "角色自称",
+      "examples": "我妲释出一些零难度高美感的吊环动作",
+      "src": "https://www.bilibili.com/video/BV1qtUpzAEcY"
+    },
+    {
+      "pattern": "我鹅",
+      "template": "我鹅",
+      "note": "【王者】嫦娥自称。",
+      "scene": "角色自称",
+      "examples": "嫦娥控半图资源",
+      "src": "https://www.bilibili.com/video/BV1sxU6ztEYg"
+    },
+    {
+      "pattern": "我乔",
+      "template": "我乔",
+      "note": "【王者】大乔自称。",
+      "scene": "角色自称",
+      "examples": "我乔秒你你别笑",
+      "src": "https://www.bilibili.com/video/BV1VWyAz8E67"
+    },
+    {
+      "pattern": "我舞",
+      "template": "我舞",
+      "note": "【淋者荣耀】舞女自称。",
+      "scene": "角色自称",
+      "examples": "我舞化身致命女人寻找圣诞白袜",
+      "src": "https://www.bilibili.com/video/BV1v7SuzxE5Y"
+    },
+    {
+      "pattern": "狂赌之渊",
+      "template": "狂赌之渊",
+      "note": "【淋者荣耀】借动画名。",
+      "scene": "名场面",
+      "examples": "让我们一起陷入这狂赌之渊吧",
+      "src": "https://www.bilibili.com/video/BV1MLU6zNELx"
+    },
+    {
+      "pattern": "意中人霉姨",
+      "template": "意中人霉姨",
+      "note": "【淋者荣耀】霉霉 = 霉姨。",
+      "scene": "名场面",
+      "examples": "我只有我的意中人霉姨能带走",
+      "src": "https://www.bilibili.com/video/BV19PCXzaEzo"
+    },
+    {
+      "pattern": "贵妃(?:就能)?",
+      "template": "贵妃",
+      "note": "【淋者荣耀】杨玉环尊称。",
+      "scene": "角色称呼",
+      "examples": "杀了贵妃就能保的了大唐吗",
+      "src": "https://www.bilibili.com/video/BV1miyAznEYK"
+    },
+    {
+      "pattern": "五毛也罢八亿也好",
+      "template": "五毛也罢八亿也好",
+      "note": "【淋者荣耀】「五毛也罢八亿也好」固定。",
+      "scene": "台词",
+      "examples": "五毛也罢八亿也好，我只有我的意中人霉姨能带走",
+      "src": "https://www.bilibili.com/video/BV19PCXzaEzo"
+    },
+    {
+      "pattern": "知心沃|性情芙|巧思夜|大气心",
+      "template": "知心沃 性情芙",
+      "note": "【淋神】角色四字评语。",
+      "scene": "台词",
+      "examples": "【淋神】知心沃 性情芙 巧思夜 大气心",
+      "src": "https://www.bilibili.com/video/BV19L1qzdEMP"
+    },
+    {
+      "pattern": "恨如冰",
+      "template": "恨如冰",
+      "note": "【淋神】大至冬娜娜歌名。",
+      "scene": "台词",
+      "examples": "大至冬娜娜《恨如冰》MV泄露",
+      "src": "https://www.bilibili.com/video/BV15TCuzrEGi"
+    },
+    {
+      "pattern": "摇扔曲",
+      "template": "摇扔曲",
+      "note": "【淋神】淋天鹅角色PV曲名。",
+      "scene": "台词",
+      "examples": "淋天鹅角色PV——「摇扔曲」",
+      "src": "https://www.bilibili.com/video/BV1Hy1TzxEDK"
+    },
+    {
+      "pattern": "幽茎微绽",
+      "template": "幽茎微绽",
+      "note": "【淋神】7.3 标题词。",
+      "scene": "台词",
+      "examples": "7.3幽茎微绽n6 成男C莱菲法71秒",
+      "src": "https://www.bilibili.com/video/BV1XyUSzKEGn"
+    },
+    {
+      "pattern": "米天帝",
+      "template": "米天帝",
+      "note": "【淋神】米哈游系角色称呼。",
+      "scene": "角色称呼",
+      "examples": "新一代贝塔天后和米天帝独占榜首",
+      "src": "https://www.bilibili.com/video/BV1KJUQzwEQp"
+    },
+    {
+      "pattern": "雷龙王",
+      "template": "雷龙王",
+      "note": "【淋神】米提亚是不是雷龙王。",
+      "scene": "角色称呼",
+      "examples": "米提亚到底是不是雷龙王",
+      "src": "https://www.bilibili.com/video/BV1yzycz6En5"
+    },
+    {
+      "pattern": "至冬，我回来了",
+      "template": "至冬，我回来了",
+      "note": "【淋神7.2】回归台词。",
+      "scene": "台词",
+      "examples": "【淋神7.2】至冬，我回来了",
+      "src": "https://www.bilibili.com/video/BV12rCkz4Ei5"
+    },
+    {
+      "pattern": "抽丹恒",
+      "template": "抽丹恒爸爸",
+      "note": "【星淋铁道】抽卡梗。",
+      "scene": "抽卡",
+      "examples": "抽丹恒爸爸😋",
+      "src": "https://www.bilibili.com/video/BV1mikpzNEwk"
+    },
+    {
+      "pattern": "共享时代",
+      "template": "共享时代",
+      "note": "【β坏3】鸭鸭共享时代。",
+      "scene": "名场面",
+      "examples": "恭喜鸭鸭开辟全新的共享时代，2027年我就这样端。",
+      "src": "https://www.bilibili.com/video/BV1edSTzQEmm"
+    },
+    {
+      "pattern": "端水",
+      "template": "端水",
+      "note": "【β坏3】2027年我就这样端水。",
+      "scene": "名场面",
+      "examples": "2027年我就这样端水",
+      "src": "https://www.bilibili.com/video/BV1edSTzQEmm"
+    },
+    {
+      "pattern": "萤概念",
+      "template": "萤概念",
+      "note": "【β坏3】你鸭首谈萤概念。",
+      "scene": "台词",
+      "examples": "你鸭首谈鸭鸭也是萤概念",
+      "src": "https://www.bilibili.com/video/BV12sCRzdESr"
+    },
+    {
+      "pattern": "碎裂",
+      "template": "碎裂",
+      "note": "【β坏3】「记住这份碎裂，是你芽的荣幸」。",
+      "scene": "台词",
+      "examples": "记住这份碎裂，是你芽的荣幸",
+      "src": "https://www.bilibili.com/video/BV151SczNEc5"
+    },
+    {
+      "pattern": "升变天",
+      "template": "升变天",
+      "note": "【β坏3】升变天衍。",
+      "scene": "玩法",
+      "examples": "升变天再不补强放天气试试呢",
+      "src": "https://www.bilibili.com/video/BV15vkQzbEvG"
+    },
+    {
+      "pattern": "流变吼姆",
+      "template": "流变吼姆",
+      "note": "【β坏3】角色/怪物名。",
+      "scene": "角色称呼",
+      "examples": "这个流变吼姆也太洗脑了吧",
+      "src": "https://www.bilibili.com/video/BV15vkQzbEvG"
+    },
+    {
+      "pattern": "妓艺战场",
+      "template": "妓艺战场",
+      "note": "【β坏3】「2026年妓艺战场boss阴度排行」。",
+      "scene": "栏目",
+      "examples": "2026年妓艺战场boss阴度排行",
+      "src": "https://www.bilibili.com/video/BV1AzUWzyEqg"
+    },
+    {
+      "pattern": "阴度排行",
+      "template": "阴度排行",
+      "note": "【β坏3】强度排行谐音。",
+      "scene": "玩法",
+      "examples": "boss阴度排行",
+      "src": "https://www.bilibili.com/video/BV1AzUWzyEqg"
+    },
+    {
+      "pattern": "S2E\\d+",
+      "template": "S2E",
+      "note": "【淋明杀机】剧集编号。",
+      "scene": "栏目",
+      "examples": "【淋明杀机】S2E10 你还以为这只是一阵无害的。",
+      "src": "https://www.bilibili.com/video/BV1rx1hzREoY"
+    },
+    {
+      "pattern": "磨镜仙子",
+      "template": "磨镜仙子",
+      "note": "【淋明杀鸡】角色/名场面词。",
+      "scene": "名场面",
+      "examples": "磨镜仙子纳猪布",
+      "src": "https://www.bilibili.com/video/BV16s1bzmECc"
+    },
+    {
+      "pattern": "纳猪布",
+      "template": "纳猪布",
+      "note": "【淋明杀鸡】角色名。",
+      "scene": "名场面",
+      "examples": "磨镜仙子纳猪布",
+      "src": "https://www.bilibili.com/video/BV16s1bzmECc"
+    },
+    {
+      "pattern": "猪头肉加工厂",
+      "template": "猪头肉加工厂",
+      "note": "【淋明杀机】场景代称。",
+      "scene": "吐槽",
+      "examples": "大女主狂轰滥炸走地最讨厌的猪头肉加工厂",
+      "src": "https://www.bilibili.com/video/BV1LvUfzPECo"
+    },
+    {
+      "pattern": "蟒系特务",
+      "template": "蟒系特务",
+      "note": "【淋明杀机】阵营代称。",
+      "scene": "吐槽",
+      "examples": "狂暴军团大开良心模式打倒蟒系特务",
+      "src": "https://www.bilibili.com/video/BV1B8ULzmEQX"
+    },
+    {
+      "pattern": "姐妹你先鼠",
+      "template": "姐妹你先鼠",
+      "note": "【淋明杀鸡】「你先鼠」谐音。",
+      "scene": "台词",
+      "examples": "姐妹你先鼠，本可放心飞",
+      "src": "https://www.bilibili.com/video/BV1HmS3zyEys"
+    },
+    {
+      "pattern": "无害的火焰",
+      "template": "无害的火焰",
+      "note": "【淋明杀鸡】S2E10 标题。",
+      "scene": "台词",
+      "examples": "你还以为这只是一阵无害的火焰吗",
+      "src": "https://www.bilibili.com/video/BV1rx1hzREoY"
+    },
+    {
+      "pattern": "十月怀胎",
+      "template": "十月怀胎",
+      "note": "【淋明杀机】吐槽更新慢。",
+      "scene": "吐槽",
+      "examples": "发短视频就跟十月怀胎一样的，别叫",
+      "src": "https://www.bilibili.com/video/BV1tkS4zAEu4"
+    },
+    {
+      "pattern": "气得(?:小产|乳腺增生)",
+      "template": "气得小产",
+      "note": "【淋明杀机】生气夸张句。",
+      "scene": "吐槽",
+      "examples": "本女被队友气得小产",
+      "src": "https://www.bilibili.com/video/BV17n1ezdEMV"
+    },
+    {
+      "pattern": "圣诞Papi",
+      "template": "圣诞Papi",
+      "note": "【淋明杀鸡】圣诞限定角色。",
+      "scene": "角色称呼",
+      "examples": "Lick一下圣诞Papi的限定雪Balls",
+      "src": "https://www.bilibili.com/video/BV1dvUVziE8h"
+    },
+    {
+      "pattern": "圣诞液",
+      "template": "圣诞液",
+      "note": "【欢乐斗地才】圣诞谐音。",
+      "scene": "节日",
+      "examples": "圣诞液自我放纵",
+      "src": "https://www.bilibili.com/video/BV1wcSuzMEVV"
+    },
+    {
+      "pattern": "猪精队友",
+      "template": "猪精队友",
+      "note": "【欢乐斗地才】坑人队友。",
+      "scene": "吐槽",
+      "examples": "不料竟被猪精队友上身坑害",
+      "src": "https://www.bilibili.com/video/BV1wcSuzMEVV"
+    },
+    {
+      "pattern": "术男一",
+      "template": "术男一",
+      "note": "【淋日方舟】术师男干员第一。",
+      "scene": "称呼",
+      "examples": "【淋日方舟】术男一不会输",
+      "src": "https://www.bilibili.com/video/BV1CQSLz4EGd"
+    },
+    {
+      "pattern": "男六狙",
+      "template": "男六狙",
+      "note": "【淋日方舟】男六星狙击。",
+      "scene": "称呼",
+      "examples": "还以为是男六狙走出来",
+      "src": "https://www.bilibili.com/video/BV1sgk4zzEuk"
+    },
+    {
+      "pattern": "30[0-9]抽",
+      "template": "300抽",
+      "note": "【淋日方舟】保底抽数。",
+      "scene": "抽卡",
+      "examples": "300抽保底",
+      "src": "https://www.bilibili.com/video/BV1CQSLz4EGd"
+    },
+    {
+      "pattern": "外甥",
+      "template": "外甥",
+      "note": "【淋日方舟】「外甥」相关句式。",
+      "scene": "称呼",
+      "examples": "外甥来了",
+      "src": "https://www.bilibili.com/video/BV1sgk4zzEuk"
+    },
+    {
+      "pattern": "铃铃",
+      "template": "铃铃",
+      "note": "【洛克淋国】精灵名。",
+      "scene": "角色称呼",
+      "examples": "10能量的铃铃在绝境中毅然起舞",
+      "src": "https://www.bilibili.com/video/BV1ogUczNEAK"
+    },
+    {
+      "pattern": "幽系美妆蛋",
+      "template": "幽系美妆蛋",
+      "note": "【洛克淋国】「一坨幽系美妆蛋在闪耀大赛作威作福」。",
+      "scene": "吐槽",
+      "examples": "一坨幽系美妆蛋在闪耀大赛作威作福",
+      "src": "https://www.bilibili.com/video/BV1KTCYzfEPk"
+    },
+    {
+      "pattern": "闪耀大赛",
+      "template": "闪耀大赛",
+      "note": "【洛克淋国】赛事名。",
+      "scene": "玩法",
+      "examples": "一坨幽系美妆蛋在闪耀大赛作威作福",
+      "src": "https://www.bilibili.com/video/BV1KTCYzfEPk"
+    },
+    {
+      "pattern": "健康证批发",
+      "template": "健康证批发",
+      "note": "【洛克淋国】「健康证批发绝版娱乐阵容。",
+      "scene": "吐槽",
+      "examples": "健康证批发绝版娱乐阵容",
+      "src": "https://www.bilibili.com/video/BV1PuUazTEfy"
+    },
+    {
+      "pattern": "虫队",
+      "template": "虫队",
+      "note": "【洛克淋国】队伍体系。",
+      "scene": "玩法",
+      "examples": "虫队女孩理性评价一下虫队现在的强度",
+      "src": "https://www.bilibili.com/video/BV1xTSVzZE5G"
+    },
+    {
+      "pattern": "恶魔红钻",
+      "template": "恶魔红钻",
+      "note": "【洛克淋国】精灵名。",
+      "scene": "角色称呼",
+      "examples": "恶魔红钻我祝你星途璀璨",
+      "src": "https://www.bilibili.com/video/BV1cdUnzKE8c"
+    },
+    {
+      "pattern": "星途璀璨",
+      "template": "星途璀璨",
+      "note": "诅咒式祝福。",
+      "scene": "吐槽",
+      "examples": "恶魔红钻我祝你星途璀璨",
+      "src": "https://www.bilibili.com/video/BV1cdUnzKE8c"
+    },
+    {
+      "pattern": "闪画",
+      "template": "闪画",
+      "note": "【洛克淋国】栏目相关词。",
+      "scene": "玩法",
+      "examples": "闪画",
+      "src": "https://www.bilibili.com/video/BV1KTCYzfEPk"
+    },
+    {
+      "pattern": "蓝女王",
+      "template": "蓝女王",
+      "note": "【洛克淋国】精灵名。",
+      "scene": "角色称呼",
+      "examples": "雨天光队终究还素要让蓝女王这个feat扛下了所有",
+      "src": "https://www.bilibili.com/video/BV18WUvzWEc5"
+    },
+    {
+      "pattern": "我祸|祸津神",
+      "template": "祸津神",
+      "note": "【阴淋师】式神名。",
+      "scene": "角色称呼",
+      "examples": "我祸发文澄清抢铃彦姬老公绯闻",
+      "src": "https://www.bilibili.com/video/BV1VhkSzWEQC"
     }
   ]
 }
 ;
-window.LINYU_VERSION = "1.44.0";
-window.LINYU_CONTENT_HASH = "0b0fab27742a1021";
+window.LINYU_VERSION = "1.45.0";
+window.LINYU_CONTENT_HASH = "2df638dc1d22c9cd";
